@@ -1,22 +1,27 @@
 ---
 layout: layout
-description: "Jim Krider — GTM & Business Operations in Washington, D.C. Writing on operating systems, deterministic AI verification (Trip Sitter), primary-source market structure research (Schedule K), and archival data engineering."
+description: "Jim Krider — GTM & Business Operations in Washington, D.C. Operating trajectory, essays on deterministic AI verification (Trip Sitter), primary-source market research (Schedule K), and 14-generation archival data engineering."
 ---
 
 <section class="hero">
+  <p class="hero-kicker">GTM &amp; Business Operations &middot; Washington, D.C.</p>
   <h1>Jim Krider</h1>
   <p>
-    GTM &amp; Business Operations in Washington, D.C. Notes on building repeatable operating systems, deterministic AI verification (<a href="https://github.com/JimKrider/trip-sitter">Trip Sitter</a>), primary-source market research (<strong>Schedule K</strong>), and historical archival engineering.
+    I build operating systems that help fast-moving teams execute without losing their sense of humor. Currently managing GTM Systems at <strong>Peregrine</strong> in Washington, D.C. &mdash; following a decade building revenue, data, and integration architecture across <strong>Managed by Q</strong>, <strong>Marqii</strong>, <strong>Motive Digital</strong>, <strong>Kicksaw</strong>, and <strong>DataSyntax</strong> (<a href="/about.html">full operating trajectory &rarr;</a>).
+  </p>
+  <p>
+    Outside of work, I build open-source verification infrastructure (<a href="https://github.com/JimKrider/trip-sitter">Trip Sitter</a>), write primary-source market structure research (<a href="/research.html">Schedule K</a>), and maintain a <a href="/archive.html">14-generation (1625&ndash;2026) archival digitization &amp; knowledge-graph project</a>.
   </p>
 </section>
 
-<h2 class="section-heading">Essays &amp; Engineering Field Notes</h2>
+<h2 class="section-heading">Latest Writing &amp; Engineering Field Notes</h2>
 <ul class="post-list">
   {% for post in site.posts %}
   <li class="post-item">
     <div class="post-item-meta">
       <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time>
       {% if post.category_label %}&middot; {{ post.category_label }}{% endif %}
+      {% if post.reading_time %}&middot; {{ post.reading_time }}{% endif %}
     </div>
     <h3 class="post-item-title">
       <a href="{{ post.url }}">{{ post.title }}</a>
@@ -28,18 +33,22 @@ description: "Jim Krider — GTM & Business Operations in Washington, D.C. Writi
   {% endfor %}
 </ul>
 
-<h2 class="section-heading">Selected Open-Source &amp; Research Projects</h2>
+<h2 class="section-heading">Context &amp; Ongoing Work</h2>
 <div class="card-grid">
   <div class="project-card">
-    <h3><a href="https://github.com/JimKrider/trip-sitter">Trip Sitter</a> &middot; Two-Key Hallucination &amp; Grounding Engine</h3>
-    <p>Zero-dependency Python 3.9+ deterministic static gate paired with five context-isolated, task-tiered blind review agents for engineering specs, codebases, and quantitative models.</p>
+    <h3><a href="/about.html">About &amp; Operating Trajectory (`2016–2026`)</a></h3>
+    <p>From Temple University (BBA + CS Minor) and five years as a Havertown volunteer firefighter to NYC/NOLA startups, 40+ enterprise CRM/ERP deployments at Kicksaw, DataSyntax, and GTM Systems at Peregrine in D.C.</p>
   </div>
   <div class="project-card">
-    <h3>Schedule K &middot; Independent Primary-Source Research</h3>
-    <p>Primary-source research notebook tracking market structure, institutional regulatory filings, custody mechanics, and capital flows across sectors without social-media noise.</p>
+    <h3><a href="https://github.com/JimKrider/trip-sitter">Trip Sitter (`v0.2.0`)</a> &middot; Two-Key AI Verification</h3>
+    <p>Zero-dependency Python 3.9+ deterministic static gate, channel router, and Markdown section slicer paired with five context-isolated, cost-tiered blind review agents (`121` blockers caught across `35` runs).</p>
   </div>
   <div class="project-card">
-    <h3>Archival Knowledge Graph &amp; Historical Digitization</h3>
-    <p>14-generation (1625&ndash;2026) primary-source archival pipeline indexing 45,000+ digitized pages and 9.2M historical index records under deterministic Genealogical Proof Standard (GPS) and living-person privacy gates.</p>
+    <h3><a href="/research.html">Schedule K</a> &middot; Primary-Source Research</h3>
+    <p>Independent research archive tracking market structure, institutional SEC and global filings, custody mechanics, and regulation &mdash; starting with Series 1 (<em>In the Crypt</em>, Parts 1&ndash;5).</p>
+  </div>
+  <div class="project-card">
+    <h3><a href="/archive.html">1625&ndash;2026 Archival Knowledge Graph</a></h3>
+    <p>45,115 digitized PDF pages and 9.23M local historical passenger and land-survey rows spanning 14 generations &mdash; featuring John S. Krider Sr. in Sanford, FL and Vernon Krider's 1933 World's Fair garden.</p>
   </div>
 </div>
