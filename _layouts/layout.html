@@ -1,66 +1,111 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-	<meta name="author" content="{{ site.author }}" />
-    <meta name="description" content="{{ site.description }}">
-    <link rel="favicon" href="https://jimkrider.github.io/static/img/favicon.ico">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% assign seo_title = page.title | default: site.title %}
+  {% if page.title and page.title != site.title %}
+    {% assign full_title = page.title | append: " — " | append: site.author %}
+  {% else %}
+    {% assign full_title = site.author | append: " — " | append: site.tagline %}
+  {% endif %}
+  {% assign seo_desc = page.description | default: page.excerpt | strip_html | normalize_whitespace | truncate: 160 %}
+  {% if seo_desc == "" or seo_desc == nil %}
+    {% assign seo_desc = site.description %}
+  {% endif %}
+  <title>{{ full_title }}</title>
+  <meta name="author" content="{{ site.author }}">
+  <meta name="description" content="{{ seo_desc }}">
+  <link rel="canonical" href="{{ site.url }}{{ page.url | replace: 'index.html', '' }}">
+  <link rel="alternate" type="application/atom+xml" title="{{ site.author }} — Essays & Field Notes" href="{{ site.url }}/atom.xml">
 
-    {% if page.title %}
-      <title>{{ page.title }}</title>
-    {% else %}
-      <title>{{ site.title }}</title>
-    {% endif %}
-	
-    <!-- Bootstrap -->
-    <link href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/css/bootstrap.min.css" rel="stylesheet"
-    integrity="sha256-MfvZlkHCEqatNoGiOXveE8FIwMzZg4W85qfrfIFBfYc= sha512-dTfge/zgoMYpP7QbHy4gWMEGsbsdZeCXz7irItjcC3sPUFtf0kuFbDz/ixG7ArTxmDjLXDmezHubeNikyKGVyQ=="
-    crossorigin="anonymous">
+  <!-- OpenGraph & LinkedIn / X Card Metadata -->
+  <meta property="og:site_name" content="{{ site.author }}">
+  <meta property="og:title" content="{{ full_title }}">
+  <meta property="og:description" content="{{ seo_desc }}">
+  <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
+  <meta property="og:url" content="{{ site.url }}{{ page.url | replace: 'index.html', '' }}">
+  {% if page.date %}
+  <meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}">
+  <meta property="article:author" content="https://www.linkedin.com/in/{{ site.linkedin }}/">
+  {% endif %}
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="{{ full_title }}">
+  <meta name="twitter:description" content="{{ seo_desc }}">
 
-    <!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
-    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
-    <!--[if lt IE 9]>
-      <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
-      <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
-    <![endif]-->
+  <!-- Structured Data (JSON-LD) for Google Search Entity Graph -->
+  {% if page.layout == 'post' %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": {{ page.title | jsonify }},
+    "description": {{ seo_desc | jsonify }},
+    "datePublished": "{{ page.date | date_to_xmlschema }}",
+    "dateModified": "{{ page.last_modified_at | default: page.date | date_to_xmlschema }}",
+    "mainEntityOfPage": "{{ site.url }}{{ page.url }}",
+    "author": {
+      "@type": "Person",
+      "name": "Jim Krider",
+      "url": "{{ site.url }}/",
+      "sameAs": [
+        "https://www.linkedin.com/in/{{ site.linkedin }}/",
+        "https://github.com/{{ site.github }}"
+      ]
+    }
+  }
+  </script>
+  {% else %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Jim Krider",
+    "url": "{{ site.url }}/",
+    "jobTitle": "GTM & Business Operations Manager",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Washington",
+      "addressRegion": "DC"
+    },
+    "sameAs": [
+      "https://www.linkedin.com/in/{{ site.linkedin }}/",
+      "https://github.com/{{ site.github }}"
+    ]
+  }
+  </script>
+  {% endif %}
 
-	<!-- Custom styles for this template -->
-    <link rel="stylesheet" type="text/css" href="{{ site.baseurl }}static/css/main.css" />
-	<link rel="stylesheet" type="text/css" href="http://fonts.googleapis.com/css?family=Source+Sans+Pro:200,400,200bold,400old" />
-	<link rel="stylesheet" type="text/css" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.4.0/css/font-awesome.min.css" />
-	<link rel="stylesheet" type="text/css" href="{{ site.baseurl }}static/css/bootstrap.icon-large.min.css" />
-    <link rel="stylesheet" type="text/css" href="{{ site.baseurl }}static/css/syntax.css" />
+  <link rel="stylesheet" href="/assets/css/site.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/">{{ site.author }}</a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="/">Writing</a>
+        <a href="/projects.html">Projects</a>
+        <a href="/about.html">About</a>
+        <a href="https://github.com/{{ site.github }}" rel="me">GitHub</a>
+        <a href="https://www.linkedin.com/in/{{ site.linkedin }}/" rel="me">LinkedIn</a>
+      </nav>
+    </div>
+  </header>
 
-    <!-- Google Analytics -->
-    {% include analytics.html %}
-  </head>
-  <!-- Main Body-->
-  <body>
-  <!-- Wrap all page content here -->
-  <div id="wrap">
-    <!-- Navbar header -->
-    {% include header.html %}
-
+  <main class="wrap main-content">
     {{ content }}
+  </main>
 
-  </div>
-  <!-- Footer -->
-  {% include footer.html %}
-
-    
-
-    <!-- Bootstrap core JavaScript -->
-    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/js/bootstrap.min.js"
-    integrity="sha256-Sk3nkD6mLTMOF0EOpNtsIry+s1CsaqQC1rVLTAy+0yc= sha512-K1qjQ+NcF2TYO/eI3M6v8EiNYZfA95pQumfvcVrTHtwQVDG+aHRqLi/ETn2uB+1JqwYqVG3LIvdm9lj6imS/pQ=="
-    crossorigin="anonymous"></script>
-    <!-- jQuery (necessary for Bootstrap's JavaScript plugins) -->
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
-    <!-- Include all compiled plugins (below), or include individual files as needed -->
-	<script src="{{ site.baseurl }}static/js/docs.min.js"></script>
-    <script src="{{ site.baseurl }}static/js/main.js"></script>
-    <!-- IE10 viewport hack for Surface/desktop Windows 8 bug -->
-    <script src="{{ site.baseurl }}static/js/ie10-viewport-bug-workaround.js"></script>
-  </body>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>{{ site.author }} &middot; {{ site.location }}</span>
+      <span>
+        <a href="/atom.xml">RSS</a> &middot;
+        <a href="/sitemap.xml">Sitemap</a> &middot;
+        <a href="https://github.com/{{ site.github }}">GitHub</a> &middot;
+        <a href="https://www.linkedin.com/in/{{ site.linkedin }}/">LinkedIn</a>
+      </span>
+    </div>
+  </footer>
+</body>
 </html>

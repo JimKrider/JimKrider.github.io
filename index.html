@@ -1,17 +1,45 @@
 ---
-layout: home
+layout: layout
+description: "Jim Krider — GTM & Business Operations in Washington, D.C. Writing on operating systems, deterministic AI verification (Trip Sitter), primary-source market structure research (Schedule K), and archival data engineering."
 ---
 
-<section id="about">
-	<div class="container">
-	  <div class="avatar">
-		<img class="img-circle" src="{{ site.baseurl }}static/img/{{ site.avatar }}" alt="Responsive image">
-	  </div>
-	  <h3>I'm <strong>{{ site.author }}</strong>, a Temple University Graduate.</h3>
-	  <h3>I majored in Business Managment with a minor in Computer Science.</h3>
-	  <h3>Technology, Startups, and Working out are my passions.</h3>
-	<!--  <h3>Have a look at some of my working <a href="{{ site.baseurl }}/projects.html"> projects</a>.</h3> -->
-	  <h3>Contact me by <a href="mailto:{{ site.email }}">email</a>.</h3>
-	  {% include social.html %}
-	</div>
+<section class="hero">
+  <h1>Jim Krider</h1>
+  <p>
+    GTM &amp; Business Operations in Washington, D.C. Notes on building repeatable operating systems, deterministic AI verification (<a href="https://github.com/JimKrider/trip-sitter">Trip Sitter</a>), primary-source market research (<strong>Schedule K</strong>), and historical archival engineering.
+  </p>
 </section>
+
+<h2 class="section-heading">Essays &amp; Engineering Field Notes</h2>
+<ul class="post-list">
+  {% for post in site.posts %}
+  <li class="post-item">
+    <div class="post-item-meta">
+      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time>
+      {% if post.category_label %}&middot; {{ post.category_label }}{% endif %}
+    </div>
+    <h3 class="post-item-title">
+      <a href="{{ post.url }}">{{ post.title }}</a>
+    </h3>
+    {% if post.description %}
+    <p class="post-item-summary">{{ post.description }}</p>
+    {% endif %}
+  </li>
+  {% endfor %}
+</ul>
+
+<h2 class="section-heading">Selected Open-Source &amp; Research Projects</h2>
+<div class="card-grid">
+  <div class="project-card">
+    <h3><a href="https://github.com/JimKrider/trip-sitter">Trip Sitter</a> &middot; Two-Key Hallucination &amp; Grounding Engine</h3>
+    <p>Zero-dependency Python 3.9+ deterministic static gate paired with five context-isolated, task-tiered blind review agents for engineering specs, codebases, and quantitative models.</p>
+  </div>
+  <div class="project-card">
+    <h3>Schedule K &middot; Independent Primary-Source Research</h3>
+    <p>Primary-source research notebook tracking market structure, institutional regulatory filings, custody mechanics, and capital flows across sectors without social-media noise.</p>
+  </div>
+  <div class="project-card">
+    <h3>Archival Knowledge Graph &amp; Historical Digitization</h3>
+    <p>14-generation (1625&ndash;2026) primary-source archival pipeline indexing 45,000+ digitized pages and 9.2M historical index records under deterministic Genealogical Proof Standard (GPS) and living-person privacy gates.</p>
+  </div>
+</div>

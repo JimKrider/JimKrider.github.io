@@ -1,26 +1,27 @@
 ---
 layout: layout
-title: Blog
+title: Writing
+description: "Essays and engineering write-ups by Jim Krider on operating systems, AI verification harnesses, market structure, and primary-source datasets."
 ---
 
-<div class="container">
-<h3>Archive</h3>
-  <div class="panel panel-default">
-    <div class="panel-body">
-		{% for post in site.posts %}
-			<div class="row">
-				 <div class="col-sm-4 col-md-4 col-lg-4">
-					 <h5 style="text-align: right">
-					 	{{ post.date | date: "%B %e, %Y" }}
-					 </h5>
-				 </div>
-				 <div class="col-sm-8 col-md-8 col-lg-8">
-					 <h5 style="text-align: left">
-					 	<strong><a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a></strong>
-					 </h5>
-				 </div>
-			</div>
-	    {% endfor %}
-	</div>
-  </div>
-</div>
+<section class="hero">
+  <h1>Writing</h1>
+  <p>Technical field notes on deterministic AI verification, operating cadence, market plumbing, and primary-source datasets.</p>
+</section>
+
+<ul class="post-list">
+  {% for post in site.posts %}
+  <li class="post-item">
+    <div class="post-item-meta">
+      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time>
+      {% if post.category_label %}&middot; {{ post.category_label }}{% endif %}
+    </div>
+    <h3 class="post-item-title">
+      <a href="{{ post.url }}">{{ post.title }}</a>
+    </h3>
+    {% if post.description %}
+    <p class="post-item-summary">{{ post.description }}</p>
+    {% endif %}
+  </li>
+  {% endfor %}
+</ul>

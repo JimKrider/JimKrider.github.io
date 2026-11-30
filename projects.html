@@ -1,6 +1,31 @@
 ---
-layout: page
+layout: layout
 title: Projects
+description: "Open-source tools and independent primary-source research projects by Jim Krider."
 ---
 
-{% include projects.html %}
+<section class="hero">
+  <h1>Projects</h1>
+  <p>Open-source verification tooling and long-horizon primary-source research archives.</p>
+</section>
+
+<div class="card-grid">
+  <div class="project-card">
+    <h3><a href="https://github.com/JimKrider/trip-sitter">Trip Sitter (Apache 2.0)</a></h3>
+    <p>
+      Two-Key anti-hallucination and blind grounding engine for engineering specifications, codebases, documentation, and quantitative models. Pairs a zero-token Python 3.9+ static gate, channel router, and Markdown section slicer (<code>Key 1</code>) with five context-isolated, model-tiered read-only reviewers (<code>Key 2</code>: QUANT, PROOF, DOCS, OPS, SYNC) and SHA-256 hash-chained resolution ledgers.
+    </p>
+  </div>
+  <div class="project-card">
+    <h3>Schedule K (Independent Research Archive)</h3>
+    <p>
+      Independent primary-source research and data collection covering market structure, institutional SEC and global filings, regulatory rulemaking, and historical market case studies. Built to separate primary-source filings from commentary across sectors, starting with Series 1 (<em>In the Crypt</em>, a bounded 5-part historical review of digital-asset custody, leverage failures, and TradFi integration).
+    </p>
+  </div>
+  <div class="project-card">
+    <h3>Krider / Kreider / Crider Archival Digitization &amp; Knowledge Graph</h3>
+    <p>
+      Multi-year archival digitization and GEDCOM-X knowledge-graph pipeline spanning 14 generations (1625&ndash;2026), 4,010+ physical files (45,115 PDF pages), and 9.2M local historical passenger and land-survey rows, verified by deterministic Python proof gates with automated living-person PII redaction.
+    </p>
+  </div>
+</div>

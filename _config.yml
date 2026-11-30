@@ -1,31 +1,24 @@
-# top level stuff you probably don't need to touch
-#highlighter: pygments
-#markdown: rdiscount
-rdiscount:
-  extensions: [smart]
-permalink: /:title.html
-paginate: 5
-gems: [jekyll-paginate]
-port: 3000
-safe: true
+title: "Jim Krider"
+tagline: "Systems, Operations & Primary-Source Engineering"
+description: "Jim Krider — GTM & Business Operations in Washington, D.C. Writing on operating systems, deterministic AI verification (Trip Sitter), primary-source market research (Schedule K), and archival data engineering."
+url: "https://jimkrider.github.io"
+baseurl: ""
+author: "Jim Krider"
+location: "Washington, D.C."
+github: "JimKrider"
+linkedin: "jameskrider"
 
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
 
-# edit here to achieve your personal greatness
-url: http://JimKrider.github.io/
-baseurl:  /
-title: Jim Krider
-author: Jim Krider
-description: Personal blog and resume
-avatar: profile.png
-email: JamesKrider@temple.edu
-github: JimKrider
-#twitter: username
-linkedin: jameskrider
-#stackoverflow: username   #e.g: users/2735833/proton1h1
-#Comment out if you don't want disqus 
-#disqus: username
-#google_analytics: UA-69391421-1
+permalink: /:year/:month/:day/:title/
+timezone: America/New_York
 
-#http://JimKrider.github.io/
-# needed for travis-ci build
-exclude: [vendor]
+exclude:
+  - vendor
+  - README.md
+  - LICENSE
+  - Resume.pdf
+  - scripts

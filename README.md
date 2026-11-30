@@ -1,18 +1,21 @@
+# Jim Krider — Writing & Projects (`jimkrider.github.io`)
 
-# Sustain
+Minimalist, Google-SEO-indexed Jekyll blog and project hub hosted on GitHub Pages at **[https://jimkrider.github.io](https://jimkrider.github.io)**.
 
-[![Build Status](https://travis-ci.org/JimKrider/JimKrider.github.io.svg?branch=master)](https://travis-ci.org/JimKrider/JimKrider.github.io)
-[![Ruby](https://img.shields.io/badge/ruby-2.1,_2.2-blue.svg?style=flat)](https://travis-ci.org/JimKrider/JimKrider.github.io)
-[![Jekyll](https://img.shields.io/badge/jekyll-2.4.0,_3.0.0-blue.svg?style=flat)](https://travis-ci.org/JimKrider/JimKrider.github.io)
+## Publish a New Essay in 3 Steps
 
-
-## Copyright & License
-
-Copyright (C) 2015 - Released under the MIT License.
-
-Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
-NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+1. **Scaffold a post**:
+   ```bash
+   python3 scripts/new_post.py "Your Essay Title" \
+     --category "Primary-Source Research" \
+     --description "One-sentence summary for Google Search and LinkedIn OpenGraph cards."
+   ```
+2. **Audit with Trip Sitter (Key 1)**:
+   ```bash
+   python3 ../trip-sitter/scripts/grounding_check.py --audit-doc _posts/YYYY-MM-DD-your-essay-title.md
+   ```
+3. **Commit & Push (`master`)**:
+   ```bash
+   git add -A && git commit -m "post: publish <title>" && git push origin master
+   ```
+   GitHub Pages builds automatically in ~30 seconds, updating `/sitemap.xml`, `/atom.xml`, and `Person`/`TechArticle` JSON-LD metadata. Then post a `180–220` word native takeaway on LinkedIn with the canonical post URL in the **first comment**.
