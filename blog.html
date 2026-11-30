@@ -1,26 +1,28 @@
 ---
 layout: layout
-title: Writing
-description: "Essays and engineering write-ups by Jim Krider on operating systems, AI verification harnesses, market structure, and primary-source datasets."
+title: "Writing & Engineering Field Notes"
+description: "Essays and field notes by Jim Krider on operating systems, deterministic AI verification (Trip Sitter), market structure (Schedule K), and primary-source datasets."
 ---
 
-<section class="hero">
-  <h1>Writing</h1>
-  <p>Technical field notes on deterministic AI verification, operating cadence, market plumbing, and primary-source datasets.</p>
-</section>
+<header class="post-header">
+  <p class="kicker">Index // Essays &amp; Field Notes</p>
+  <h1 class="post-title">Writing</h1>
+  <p class="post-subtitle">Technical field notes on deterministic AI verification, operating cadence, market plumbing, and primary-source datasets.</p>
+</header>
 
 <ul class="post-list">
   {% for post in site.posts %}
   <li class="post-item">
-    <div class="post-item-meta">
-      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time>
-      {% if post.category_label %}&middot; {{ post.category_label }}{% endif %}
+    <div class="essay-date">
+      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y-%m-%d" }}</time>
+      {% if post.category_label %} &middot; {{ post.category_label }}{% endif %}
+      {% if post.reading_time %} &middot; {{ post.reading_time }}{% endif %}
     </div>
-    <h3 class="post-item-title">
+    <h2 class="essay-title">
       <a href="{{ post.url }}">{{ post.title }}</a>
-    </h3>
+    </h2>
     {% if post.description %}
-    <p class="post-item-summary">{{ post.description }}</p>
+    <p class="essay-excerpt">{{ post.description }}</p>
     {% endif %}
   </li>
   {% endfor %}
