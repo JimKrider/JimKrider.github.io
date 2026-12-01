@@ -441,6 +441,17 @@ a:hover {
   color: var(--muted);
 }
 
+.project-context {
+  padding: 14px 18px;
+  margin: 0 0 20px;
+  background: var(--surface);
+  border-left: 3px solid var(--rule-strong);
+  border-radius: 4px;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--body);
+}
+
 .sources-ledger {
   margin-top: 36px;
   padding-top: 20px;

@@ -1,62 +1,17 @@
 ---
-layout: layout
-title: "Projects"
-description: "Research projects and open-source tools by Jim Krider: Schedule K, the 1625–2026 genealogy archive, and the Python utilities built to run them."
+layout: null
+sitemap: false
 ---
-
-<header class="post-header">
-  <h1 class="post-title">Projects</h1>
-  <p class="post-subtitle">Two long-running research projects and the open-source tools I've built to help run them.</p>
-</header>
-
-<h2 class="section-heading">Research &amp; Archival Projects</h2>
-
-<div class="theme-list">
-  <div class="theme-card">
-    <div class="theme-label">Market Data &amp; Entity Graph</div>
-    <h3 class="theme-name"><a href="{{ '/research/' | relative_url }}">Schedule K</a></h3>
-    <p class="theme-copy">
-      A multi-domain data collection and entity-graph system (200M+ rows) connecting 6,126 U.S. ETFs, 5,000+ SEC 13F filers, Federal Reserve liquidity, derivatives, regional power grids, and multi-century macro datasets (1789&ndash;2026). The public writing starts with a five-part history of crypto (<em>In the Crypt</em>) before covering other sectors in the dataset.
-    </p>
-  </div>
-
-  <div class="theme-card">
-    <div class="theme-label">Genealogy &amp; Historical Records</div>
-    <h3 class="theme-name"><a href="{{ '/archive/' | relative_url }}">The 1625&ndash;2026 Krider / Kreider / Crider Archive</a></h3>
-    <p class="theme-copy">
-      What started as scanning old family photos turned into a 14-generation historical database: 45,115 pages of county wills, deeds, church registers, and Family Bibles cross-referenced against 9.23 million passenger arrival and colonial land-survey records.
-    </p>
-  </div>
-</div>
-
-<h2 class="section-heading">Open-Source Tools (Built to Help Run Both Projects)</h2>
-
-<p>
-  I don't really enjoy building demo apps in a vacuum. All of my open-source work comes out of specific headaches I hit while pulling filings for Schedule K or cleaning historical records for the genealogy archive:
-</p>
-
-<div class="theme-list">
-  <div class="theme-card">
-    <div class="theme-label">Spec &amp; Code Verification &middot; Shipped</div>
-    <h3 class="theme-name"><a href="https://github.com/JimKrider/trip-sitter">Trip Sitter</a></h3>
-    <p class="theme-copy">
-      Long AI coding sessions drift &mdash; inventing CLI flags, mangling unit math, or updating one file while forgetting the rest. Asking the same chat window to check its own work rarely catches it. Trip Sitter runs a fast, zero-token Python static check first, then hands slices of a spec or codebase to fresh read-only review agents with zero chat history. Apache 2.0, Python 3.9+ stdlib only.
-    </p>
-  </div>
-
-  <div class="theme-card">
-    <div class="theme-label">Entity Matching &amp; Crosswalks &middot; In Progress</div>
-    <h3 class="theme-name">Deterministic Crosswalk &amp; Record-Linking Utilities</h3>
-    <p class="theme-copy">
-      Matching corporate issuers across <code>CIK</code>, <code>LEI</code>, and fund share classes has the exact same trap as matching two men named Jacob Kreider on 1750s Pennsylvania tax rolls: fuzzy string matching creates terrible false merges. I'm extracting the join-key and record-linking scripts from both projects into small standalone Python tools.
-    </p>
-  </div>
-
-  <div class="theme-card">
-    <div class="theme-label">Citations &amp; Privacy Redaction &middot; In Progress</div>
-    <h3 class="theme-name">Archival Publishing &amp; Redaction Scripts</h3>
-    <p class="theme-copy">
-      Small utilities for keeping filing dates and source citations tied to every number in a draft, and automatically stripping living relatives' personal details before exporting family history pages to the web.
-    </p>
-  </div>
-</div>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Redirecting to Projects &amp; Research — Jim Krider</title>
+  <link rel="canonical" href="{{ '/' | absolute_url }}">
+  <meta http-equiv="refresh" content="0; url={{ '/' | relative_url }}">
+  <script>window.location.replace("{{ '/' | relative_url }}" + window.location.hash);</script>
+</head>
+<body>
+  <p>Redirecting to <a href="{{ '/' | relative_url }}">Projects &amp; Research</a>&hellip;</p>
+</body>
+</html>

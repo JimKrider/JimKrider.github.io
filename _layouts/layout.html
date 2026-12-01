@@ -105,18 +105,14 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="{{ '/assets/css/site.css?v=3' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/site.css?v=4' | relative_url }}">
 </head>
 <body>
   <div class="page-shell">
     <header class="masthead">
       <a class="masthead-brand" href="{{ '/' | relative_url }}">{{ site.author }}</a>
       <nav class="masthead-nav" aria-label="Main navigation">
-        <a href="{{ '/' | relative_url }}" {% if page.url == "/" or page.url == "/index.html" %}class="active"{% endif %}>Home</a>
-        <a href="{{ '/blog/' | relative_url }}" {% if page.url == "/blog/" or page.layout == "post" %}class="active"{% endif %}>Writing</a>
-        <a href="{{ '/research/' | relative_url }}" {% if page.url == "/research/" %}class="active"{% endif %}>Schedule K</a>
-        <a href="{{ '/archive/' | relative_url }}" {% if page.url == "/archive/" %}class="active"{% endif %}>Genealogy</a>
-        <a href="{{ '/projects/' | relative_url }}" {% if page.url == "/projects/" %}class="active"{% endif %}>Projects</a>
+        <a href="{{ '/' | relative_url }}" {% unless page.url == "/about/" %}class="active"{% endunless %}>Projects</a>
         <a href="{{ '/about/' | relative_url }}" {% if page.url == "/about/" %}class="active"{% endif %}>About</a>
       </nav>
     </header>
