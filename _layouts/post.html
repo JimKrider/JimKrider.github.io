@@ -14,6 +14,7 @@ layout: layout
     {% endif %}
     <div class="post-byline">
       <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
+      {% if page.last_modified_at %} &middot; Updated <time datetime="{{ page.last_modified_at | date_to_xmlschema }}">{{ page.last_modified_at | date: "%B %-d, %Y" }}</time>{% endif %}
       {% if page.category_label %} &middot; {{ page.category_label }}{% endif %}
       {% if page.reading_time %} &middot; {{ page.reading_time }}{% endif %}
     </div>

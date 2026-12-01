@@ -10,11 +10,12 @@ Minimalist, Google-SEO-indexed Jekyll blog and project hub hosted on GitHub Page
      --track schedule-k \
      --description "One-sentence summary for RSS, Google Search, and post previews."
    ```
-2. **Audit with Trip Sitter (Key 1 + Telemetry Log)**:
+2. **Audit with Trip Sitter (Key 1 Gate + Full `/trip-check` before publish)**:
    ```bash
    python3 ../trip-sitter/scripts/grounding_check.py \
-     --audit-doc _posts/YYYY-MM-DD-your-essay-title.md --log-run
+     --audit-doc _posts/YYYY-MM-DD-your-essay-title.md --abort-on-key1-fail
    ```
+   *(Standalone `--log-run` records `DRIFTING -- REVISE` while Key 2 is pending; run `/trip-check` to log the full Two-Key verdict.)*
 3. **Commit & Push (`master`)**:
    ```bash
    git add -A && git commit -m "post: publish <title>" && git push origin master
