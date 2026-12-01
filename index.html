@@ -1,18 +1,26 @@
 ---
 layout: layout
-description: "Jim Krider — Writing on market plumbing (Schedule K), 14-generation archival data, and open-source tools in Washington, D.C."
+description: "Jim Krider — Writing on public filings and market data (Schedule K), a 14-generation family archive, and open-source tools in Washington, D.C."
 ---
 
 <h1 class="hero-title">Hi, I'm Jim Krider.</h1>
 <p class="hero-lead">
-  I live in Washington, D.C., where I manage GTM Systems at <strong>Peregrine</strong>. Outside of work, I write about how markets and institutions actually work from primary filings (<a href="{{ '/research/' | relative_url }}">Schedule K</a>), maintain a <a href="{{ '/archive/' | relative_url }}">14-generation family archive</a> going back to 1625, and release small <a href="{{ '/projects/' | relative_url }}">open-source tools</a> built to solve problems I run into on those two projects.
+  I live in Washington, D.C., where I manage GTM Systems at <strong>Peregrine</strong>. Outside of work, I pull primary filings and datasets to see how markets actually work (<a href="{{ '/research/' | relative_url }}">Schedule K</a>), maintain a <a href="{{ '/archive/' | relative_url }}">14-generation family archive</a> going back to 1625, and release <a href="{{ '/projects/' | relative_url }}">open-source tools</a> built to solve problems I run into along the way.
 </p>
 
-<h2 class="section-heading">Recent Writing</h2>
+<h2 class="section-heading">Writing</h2>
 
-<ul class="post-list">
-  {% for post in site.posts limit:5 %}
-  <li class="post-item">
+<div class="filter-bar" role="tablist" aria-label="Filter essays by topic">
+  <button class="filter-btn active" type="button" data-filter="all">All</button>
+  <button class="filter-btn" type="button" data-filter="schedule-k">Schedule K</button>
+  <button class="filter-btn" type="button" data-filter="genealogy">Genealogy</button>
+  <button class="filter-btn" type="button" data-filter="open-source">Open Source</button>
+  <button class="filter-btn" type="button" data-filter="operations">Operations</button>
+</div>
+
+<ul class="post-list" id="home-essay-list">
+  {% for post in site.posts %}
+  <li class="post-item" data-track="{{ post.track | default: 'open-source' }}">
     <div class="essay-meta">
       <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time>
       {% if post.category_label %} &middot; {{ post.category_label }}{% endif %}
@@ -28,30 +36,28 @@ description: "Jim Krider — Writing on market plumbing (Schedule K), 14-generat
   {% endfor %}
 </ul>
 
-<h2 class="section-heading">What I Spend Time On</h2>
+<p id="home-filter-empty" class="empty-track-note" hidden>
+  First posts in this category are on the way &mdash; see <a href="{{ '/research/' | relative_url }}">Schedule K</a> and <a href="{{ '/archive/' | relative_url }}">Genealogy</a> for what is coming next.
+</p>
 
-<div class="theme-list">
-  <div class="theme-card">
-    <div class="theme-label">Public Filings &amp; Market Data</div>
-    <h3 class="theme-name"><a href="{{ '/research/' | relative_url }}">Schedule K</a></h3>
-    <p class="theme-copy">
-      A research and data project built from public filings, court dockets, and government datasets. Starting with a five-part history of crypto markets and regulation (<em>In the Crypt</em>) before moving into other sectors.
-    </p>
-  </div>
-
-  <div class="theme-card">
-    <div class="theme-label">Genealogy &amp; Historical Data</div>
-    <h3 class="theme-name"><a href="{{ '/archive/' | relative_url }}">The 1625&ndash;2026 Krider / Kreider / Crider Archive</a></h3>
-    <p class="theme-copy">
-      Fourteen generations of handwritten parish books, county probate files, 19th-century Family Bibles, and 9.23 million passenger and colonial land-survey rows indexed locally in Python and SQL.
-    </p>
-  </div>
-
-  <div class="theme-card">
-    <div class="theme-label">Open-Source Tools</div>
-    <h3 class="theme-name"><a href="{{ '/projects/' | relative_url }}">Tools Built for Research &amp; Archives</a></h3>
-    <p class="theme-copy">
-      Whenever I get stuck verifying specs, matching messy entity names, or cleaning archival text on the two projects above, I pull the fix out into a small open-source CLI &mdash; starting with <a href="https://github.com/JimKrider/trip-sitter">Trip Sitter</a>.
-    </p>
-  </div>
-</div>
+<script>
+  (function () {
+    var buttons = document.querySelectorAll('.filter-bar .filter-btn');
+    var items = document.querySelectorAll('#home-essay-list .post-item');
+    var emptyNote = document.getElementById('home-filter-empty');
+    buttons.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var target = btn.getAttribute('data-filter');
+        buttons.forEach(function (b) { b.classList.remove('active'); });
+        btn.classList.add('active');
+        var shown = 0;
+        items.forEach(function (li) {
+          var match = (target === 'all') || (li.getAttribute('data-track') === target);
+          li.hidden = !match;
+          if (match) shown += 1;
+        });
+        if (emptyNote) emptyNote.hidden = (shown > 0);
+      });
+    });
+  })();
+</script>
