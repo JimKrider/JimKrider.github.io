@@ -6,27 +6,37 @@ description: "Research projects and open-source tools by Jim Krider: Schedule K,
 
 <header class="post-header">
   <h1 class="post-title">Projects &amp; Research</h1>
-  <p class="post-subtitle">Filter across <a href="{{ '/research/' | relative_url }}">Schedule K</a>, the <a href="{{ '/archive/' | relative_url }}">1625&ndash;2026 genealogy archive</a>, and the open-source tools built to run both.</p>
+  <p class="post-subtitle">Primary-source datasets, family history, and open-source verification tools &mdash; jump into <a href="{{ '/research/' | relative_url }}">Schedule K</a>, the <a href="{{ '/archive/' | relative_url }}">1625&ndash;2026 genealogy archive</a>, or <a href="#open-source">open-source tools</a>.</p>
 </header>
 
-<div class="filter-bar" role="tablist" aria-label="Filter projects and writing">
-  <button class="filter-btn active" type="button" data-filter="all">All Projects</button>
-  <button class="filter-btn" type="button" data-filter="schedule-k">Schedule K</button>
-  <button class="filter-btn" type="button" data-filter="genealogy">Genealogy</button>
-  <button class="filter-btn" type="button" data-filter="open-source">Open Source</button>
+<div class="filter-bar" role="group" aria-label="Filter projects and writing">
+  <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">All Projects</button>
+  <button class="filter-btn" type="button" data-filter="schedule-k" aria-pressed="false">Schedule K</button>
+  <button class="filter-btn" type="button" data-filter="genealogy" aria-pressed="false">Genealogy</button>
+  <button class="filter-btn" type="button" data-filter="open-source" aria-pressed="false">Open Source</button>
 </div>
 
-<div class="project-context" id="ctx-schedule-k" hidden>
-  <strong>Schedule K</strong> &mdash; Ongoing 200M+ row market-wide data and entity-graph system spanning 6,126 U.S. ETFs, 5,000+ SEC 13F filers, Fed liquidity, derivatives, and regional power grids. <a href="{{ '/research/' | relative_url }}">Dataset overview &amp; 5-part <em>In the Crypt</em> roadmap &rarr;</a>
+<div class="theme-list" id="project-cards">
+  <div class="theme-card" data-track="schedule-k">
+    <div class="theme-label">Market &amp; Regulatory Data</div>
+    <h2 class="theme-name"><a href="{{ '/research/' | relative_url }}">Schedule K</a></h2>
+    <p class="theme-copy">Ongoing 200M+ row market-wide dataset and entity graph spanning 6,126 U.S. ETFs, 5,000+ SEC 13F filers, Fed liquidity, derivatives, and regional power grids. <a href="{{ '/research/' | relative_url }}">Dataset &amp; 5-part roadmap &rarr;</a></p>
+  </div>
+
+  <div class="theme-card" data-track="genealogy">
+    <div class="theme-label">Historical Archive</div>
+    <h2 class="theme-name"><a href="{{ '/archive/' | relative_url }}">1625&ndash;2026 Genealogy Archive</a></h2>
+    <p class="theme-copy">Fourteen generations of the Krider, Kreider, and Crider lines reconstructed from 45,115 digitized archival pages and 9.23M passenger and land-survey records. <a href="{{ '/archive/' | relative_url }}">Archive overview &rarr;</a></p>
+  </div>
+
+  <div class="theme-card" data-track="open-source">
+    <div class="theme-label">Python Utilities</div>
+    <h2 class="theme-name"><a href="https://github.com/JimKrider/trip-sitter">Trip Sitter &amp; Open-Source Tools</a></h2>
+    <p class="theme-copy">Standalone Python tools extracted from real verification, entity-matching, and grounding headaches hit while building Schedule K and the archive. <a href="https://github.com/JimKrider/trip-sitter">GitHub repo &rarr;</a></p>
+  </div>
 </div>
 
-<div class="project-context" id="ctx-genealogy" hidden>
-  <strong>1625&ndash;2026 Genealogy Archive</strong> &mdash; Fourteen generations of the Krider, Kreider, and Crider lines built from 45,115 digitized archival pages and 9.23M passenger and colonial land-survey records. <a href="{{ '/archive/' | relative_url }}">Archive overview &amp; stories &rarr;</a>
-</div>
-
-<div class="project-context" id="ctx-open-source" hidden>
-  <strong>Open-Source Tools</strong> &mdash; Standalone Python utilities extracted from real verification, entity-matching, and redaction headaches hit while building Schedule K and the genealogy archive &mdash; starting with <a href="https://github.com/JimKrider/trip-sitter">Trip Sitter</a> on GitHub.
-</div>
+<h2 class="section-heading">Essays &amp; Field Notes</h2>
 
 <ul class="post-list" id="unified-list">
   {% for post in site.posts %}
@@ -36,9 +46,9 @@ description: "Research projects and open-source tools by Jim Krider: Schedule K,
       {% if post.category_label %} &middot; {{ post.category_label }}{% endif %}
       {% if post.reading_time %} &middot; {{ post.reading_time }}{% endif %}
     </div>
-    <h2 class="essay-title">
+    <h3 class="essay-title">
       <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
-    </h2>
+    </h3>
     {% if post.description %}
     <p class="essay-excerpt">{{ post.description }}</p>
     {% endif %}
@@ -47,26 +57,25 @@ description: "Research projects and open-source tools by Jim Krider: Schedule K,
 </ul>
 
 <p id="unified-empty" class="empty-track-note" hidden>
-  Articles for this track are currently in research &mdash; open the overview link above to see the dataset scope and upcoming parts.
+  First essays for this track are in progress &mdash; explore the project overview card above for dataset scope and upcoming parts.
 </p>
 
 <script>
   (function () {
     var buttons = document.querySelectorAll('.filter-bar .filter-btn');
+    var cards = document.querySelectorAll('#project-cards .theme-card');
     var items = document.querySelectorAll('#unified-list .post-item');
     var emptyNote = document.getElementById('unified-empty');
-    var contexts = {
-      'schedule-k': document.getElementById('ctx-schedule-k'),
-      'genealogy': document.getElementById('ctx-genealogy'),
-      'open-source': document.getElementById('ctx-open-source')
-    };
+    var validTracks = { 'schedule-k': true, 'genealogy': true, 'open-source': true };
 
     function applyFilter(target) {
       buttons.forEach(function (b) {
-        b.classList.toggle('active', b.getAttribute('data-filter') === target);
+        var isMatch = (b.getAttribute('data-filter') === target);
+        b.classList.toggle('active', isMatch);
+        b.setAttribute('aria-pressed', isMatch ? 'true' : 'false');
       });
-      Object.keys(contexts).forEach(function (k) {
-        if (contexts[k]) contexts[k].hidden = (k !== target);
+      cards.forEach(function (card) {
+        card.hidden = (target !== 'all') && (card.getAttribute('data-track') !== target);
       });
       var shown = 0;
       items.forEach(function (li) {
@@ -87,7 +96,12 @@ description: "Research projects and open-source tools by Jim Krider: Schedule K,
       });
     });
 
-    var hash = (window.location.hash || '').replace('#', '');
-    if (contexts[hash]) applyFilter(hash);
+    function syncFromHash() {
+      var hash = (window.location.hash || '').replace('#', '');
+      applyFilter(validTracks[hash] ? hash : 'all');
+    }
+
+    window.addEventListener('hashchange', syncFromHash);
+    syncFromHash();
   })();
 </script>

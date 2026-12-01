@@ -8,16 +8,18 @@
   --surface: #f8fafc;
   --surface-alt: #f1f5f9;
   --code-bg: #f1f5f9;
-  --border: #e2e8f0;
-  --border-strong: #cbd5e1;
+  --border: #cbd5e1;
+  --border-strong: #94a3b8;
   --rule-strong: #1b365d;
   --ink: #0f172a;
   --body: #1e293b;
-  --muted: #64748b;
+  --muted: #475569;
+  --link: #1d4ed8;
+  --link-hover: #1e40af;
   --accent: #1b365d;
   --accent-hover: #0f294a;
-  --badge-bg: #eef2f7;
-  --badge-ink: #1b365d;
+  --badge-bg: #eff6ff;
+  --badge-ink: #1d4ed8;
 
   --heading-font: "Newsreader", Georgia, "Iowan Old Style", "Charter", serif;
   --body-font: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
@@ -51,17 +53,26 @@ html, body {
 }
 
 a {
-  color: var(--accent);
+  color: var(--link);
+  font-weight: 500;
   text-decoration: underline;
-  text-decoration-color: #94a3b8;
-  text-decoration-thickness: 1px;
+  text-decoration-color: rgba(29, 78, 216, 0.55);
+  text-decoration-thickness: 1.5px;
   text-underline-offset: 3px;
   transition: color 0.15s ease, text-decoration-color 0.15s ease;
 }
 
 a:hover {
-  color: var(--accent-hover);
-  text-decoration-color: var(--accent-hover);
+  color: var(--link-hover);
+  text-decoration-color: var(--link-hover);
+  text-decoration-thickness: 2px;
+}
+
+a:focus-visible,
+button:focus-visible,
+[role="button"]:focus-visible {
+  outline: 2px solid var(--link);
+  outline-offset: 2px;
 }
 
 /* ==========================================================================
@@ -88,29 +99,34 @@ a:hover {
 }
 
 .masthead-brand:hover {
-  color: var(--accent);
+  color: var(--link);
+  text-decoration: none;
 }
 
 .masthead-nav {
   display: flex;
   flex-wrap: wrap;
   gap: 22px;
-  font-size: 0.94rem;
+  font-size: 0.95rem;
 }
 
 .masthead-nav a {
-  color: var(--muted);
+  color: #334155;
   text-decoration: none;
   font-weight: 500;
 }
 
-.masthead-nav a:hover,
+.masthead-nav a:hover {
+  color: var(--link);
+  text-decoration: none;
+}
+
 .masthead-nav a.active {
   color: var(--ink);
-  font-weight: 600;
+  font-weight: 700;
   text-decoration: underline;
-  text-decoration-color: var(--rule-strong);
-  text-decoration-thickness: 1.5px;
+  text-decoration-color: var(--link);
+  text-decoration-thickness: 2px;
   text-underline-offset: 6px;
 }
 
@@ -421,11 +437,15 @@ a:hover {
 
 .essay-title a {
   color: var(--ink);
+  font-weight: 600;
   text-decoration: none;
 }
 
 .essay-title a:hover {
-  color: var(--accent);
+  color: var(--link);
+  text-decoration: underline;
+  text-decoration-color: rgba(29, 78, 216, 0.55);
+  text-decoration-thickness: 1.5px;
 }
 
 .essay-excerpt {
@@ -434,6 +454,10 @@ a:hover {
   color: var(--muted);
   max-width: 960px;
   margin: 0;
+}
+
+[hidden] {
+  display: none !important;
 }
 
 /* ==========================================================================
@@ -450,33 +474,44 @@ a:hover {
   padding: 22px 24px;
   background: var(--surface);
   border: 1px solid var(--border);
-  border-radius: 6px;
+  border-radius: 8px;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.theme-card:hover {
+  border-color: var(--border-strong);
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
 }
 
 .theme-label {
-  font-size: 0.78rem;
+  font-family: var(--mono-font);
+  font-size: 0.74rem;
   font-weight: 600;
-  color: var(--accent);
-  margin-bottom: 4px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--link);
+  margin-bottom: 6px;
 }
 
 .theme-name {
   font-family: var(--heading-font);
-  font-size: 1.24rem;
+  font-size: 1.28rem;
   font-weight: 600;
   color: var(--ink);
-  margin: 0 0 6px;
+  margin: 0 0 8px;
   line-height: 1.3;
 }
 
 .theme-name a {
   color: var(--ink);
+  font-weight: 600;
   text-decoration: none;
 }
 
 .theme-name a:hover {
-  color: var(--accent);
+  color: var(--link);
   text-decoration: underline;
+  text-decoration-color: rgba(29, 78, 216, 0.55);
 }
 
 .theme-copy {
@@ -640,33 +675,36 @@ a:hover {
 .filter-bar {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
-  margin: 0 0 24px;
+  gap: 10px;
+  margin: 0 0 26px;
 }
 
 .filter-btn {
   appearance: none;
   font-family: var(--body-font);
-  font-size: 0.82rem;
-  font-weight: 500;
-  padding: 6px 12px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  padding: 8px 16px;
   border-radius: 999px;
-  border: 1px solid var(--border);
-  background: var(--surface);
-  color: var(--muted);
+  border: 1.5px solid #94a3b8;
+  background: #ffffff;
+  color: var(--ink);
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.05);
   cursor: pointer;
   transition: all 0.15s ease;
 }
 
 .filter-btn:hover {
-  border-color: var(--border-strong);
-  color: var(--ink);
+  border-color: var(--link);
+  background: #eff6ff;
+  color: var(--link);
 }
 
 .filter-btn.active {
-  background: var(--ink);
-  border-color: var(--ink);
+  background: var(--link);
+  border-color: var(--link-hover);
   color: #ffffff;
+  box-shadow: 0 2px 6px rgba(29, 78, 216, 0.25);
 }
 
 .empty-track-note {

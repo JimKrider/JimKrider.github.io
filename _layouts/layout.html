@@ -1,6 +1,9 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="google-site-verification" content="h8ajNI0e_o4Td8InV7YvauAd9dcGnHhWHxaxVWu22-4">
   {% if site.google_tag_id and site.google_tag_id != "" %}
   <script async src="https://www.googletagmanager.com/gtm.js?id={{ site.google_tag_id }}"></script>
   <script>
@@ -9,8 +12,6 @@
     gtag('js', new Date());
   </script>
   {% endif %}
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
   {% if page.title and page.title != site.title %}
     {% assign full_title = page.title | append: " — " | append: site.author %}
   {% else %}
@@ -111,7 +112,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="{{ '/assets/css/site.css?v=7' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/site.css?v=8' | relative_url }}">
 </head>
 <body>
   <div class="page-shell">
