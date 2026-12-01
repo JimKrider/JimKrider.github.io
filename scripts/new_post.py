@@ -32,7 +32,7 @@ def main() -> int:
         default="schedule-k",
         help="Topic filter (schedule-k, genealogy, open-source, operations)",
     )
-    parser.add_argument("--series-name", default="", help="Optional series title (e.g., 'In the Crypt')")
+    parser.add_argument("--series-name", default="", help="Optional series title (e.g., 'Into the Crypt')")
     parser.add_argument("--series-part", default="", help="Optional series part label (e.g., 'Part 1 of 5')")
     parser.add_argument("--description", default="", help="Short summary for RSS, Google, and post list")
     parser.add_argument("--date", default=dt.date.today().isoformat(), help="YYYY-MM-DD publish date")
