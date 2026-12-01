@@ -12,7 +12,7 @@ layout: null
   </url>
   {% endfor %}
   {% for page in site.html_pages %}
-  {% unless page.url contains '404' or page.sitemap == false %}
+  {% unless page.url contains '404' or page.url contains 'google' or page.sitemap == false %}
   <url>
     <loc>{{ page.url | replace: 'index.html', '' | absolute_url }}</loc>
     <lastmod>{{ site.time | date_to_xmlschema }}</lastmod>
