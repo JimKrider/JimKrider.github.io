@@ -115,6 +115,226 @@ a:hover {
 }
 
 /* ==========================================================================
+   Homepage Split Hero & Interactive Animated Tabby Cat
+   ========================================================================== */
+.home-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(280px, 380px);
+  gap: 44px;
+  align-items: center;
+  margin: 8px 0 48px;
+}
+
+.home-intro p {
+  font-size: 1.06rem;
+  line-height: 1.74;
+  color: var(--body);
+  margin: 0 0 16px;
+}
+
+.home-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  align-items: center;
+  margin-top: 24px;
+}
+
+.btn-primary {
+  display: inline-block;
+  padding: 9px 18px;
+  background: var(--rule-strong);
+  color: #ffffff;
+  font-size: 0.92rem;
+  font-weight: 600;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: background 0.15s ease, transform 0.12s ease;
+}
+
+.btn-primary:hover {
+  background: var(--accent-hover);
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.btn-secondary {
+  display: inline-block;
+  padding: 8px 16px;
+  background: var(--surface);
+  color: var(--ink);
+  border: 1px solid var(--border-strong);
+  font-size: 0.92rem;
+  font-weight: 500;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.btn-secondary:hover {
+  background: var(--surface-alt);
+  border-color: var(--rule-strong);
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.cat-stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+}
+
+.cat-card {
+  position: relative;
+  width: 100%;
+  max-width: 355px;
+  padding: 0;
+  background: #efece5;
+  border: 1px solid #dfd8cc;
+  border-radius: 13px;
+  overflow: hidden;
+  box-shadow: 0 10px 28px rgba(15, 23, 42, 0.06);
+  cursor: pointer;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cat-card:hover {
+  border-color: #cfc5b4;
+  box-shadow: 0 14px 34px rgba(15, 23, 42, 0.08);
+}
+
+.cat-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.cat-caption {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  max-width: 350px;
+  margin-top: 9px;
+  padding: 0 4px;
+  font-family: var(--mono-font);
+  font-size: 0.74rem;
+  color: var(--muted);
+}
+
+.cat-hint {
+  opacity: 0.8;
+}
+
+/* Subtle organic idle animations */
+@keyframes catBreathe {
+  0%, 100% { transform: translateY(0) scaleY(1); }
+  50% { transform: translateY(-1.6px) scaleY(1.012); }
+}
+
+@keyframes tailSwish {
+  0%, 100% { transform: rotate(-6deg); }
+  50% { transform: rotate(9deg); }
+}
+
+@keyframes pawBob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(2.2px); }
+}
+
+@keyframes purrVibe {
+  0%, 100% { transform: translate(0, 0); }
+  25% { transform: translate(-0.8px, 0.5px); }
+  75% { transform: translate(0.8px, -0.5px); }
+}
+
+@keyframes earTwitchLeft {
+  0%, 86%, 100% { transform: rotate(0deg); }
+  89% { transform: rotate(-7deg); }
+  93% { transform: rotate(2deg); }
+}
+
+@keyframes earTwitchRight {
+  0%, 62%, 100% { transform: rotate(0deg); }
+  65% { transform: rotate(6deg); }
+  69% { transform: rotate(-2deg); }
+}
+
+#cat-torso-group {
+  transform-origin: 180px 215px;
+  animation: catBreathe 4.2s ease-in-out infinite;
+}
+
+#cat-tail {
+  transform-origin: 274px 232px;
+  animation: tailSwish 4.8s ease-in-out infinite;
+}
+
+#cat-ear-left {
+  transform-origin: 126px 96px;
+  animation: earTwitchLeft 9s ease-in-out infinite;
+}
+
+#cat-ear-right {
+  transform-origin: 234px 96px;
+  animation: earTwitchRight 11s ease-in-out infinite;
+}
+
+#cat-paw-left {
+  transform-origin: 132px 236px;
+}
+
+#cat-paw-right {
+  transform-origin: 226px 236px;
+}
+
+.cat-card.is-purring #cat-head-group {
+  animation: purrVibe 0.14s linear infinite;
+}
+
+.cat-card.is-purring #cat-paw-left {
+  animation: pawBob 0.55s ease-in-out infinite;
+}
+
+.cat-card.is-purring #cat-paw-right {
+  animation: pawBob 0.55s ease-in-out 0.27s infinite;
+}
+
+#cat-purr-notes {
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+
+.cat-card.is-purring #cat-purr-notes {
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #cat-torso-group,
+  #cat-tail,
+  #cat-ear-left,
+  #cat-ear-right,
+  .cat-card.is-purring #cat-head-group,
+  .cat-card.is-purring #cat-paw-left,
+  .cat-card.is-purring #cat-paw-right {
+    animation: none !important;
+  }
+}
+
+@media (max-width: 820px) {
+  .home-hero {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  .cat-stage {
+    order: -1;
+  }
+}
+
+/* ==========================================================================
    Intro & Section Headings
    ========================================================================== */
 .hero-title {

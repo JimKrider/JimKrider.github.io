@@ -1,17 +1,93 @@
 ---
-layout: null
-sitemap: false
+layout: layout
+title: "Projects & Research"
+description: "Research projects and open-source tools by Jim Krider: Schedule K, a 14-generation family archive, and Python verification utilities."
 ---
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <title>Redirecting to Projects &amp; Research — Jim Krider</title>
-  <link rel="canonical" href="{{ '/' | absolute_url }}">
-  <meta http-equiv="refresh" content="0; url={{ '/' | relative_url }}">
-  <script>window.location.replace("{{ '/' | relative_url }}" + window.location.hash);</script>
-</head>
-<body>
-  <p>Redirecting to <a href="{{ '/' | relative_url }}">Projects &amp; Research</a>&hellip;</p>
-</body>
-</html>
+
+<header class="post-header">
+  <h1 class="post-title">Projects &amp; Research</h1>
+  <p class="post-subtitle">Filter across <a href="{{ '/research/' | relative_url }}">Schedule K</a>, the <a href="{{ '/archive/' | relative_url }}">1625&ndash;2026 genealogy archive</a>, and the open-source tools built to run both.</p>
+</header>
+
+<div class="filter-bar" role="tablist" aria-label="Filter projects and writing">
+  <button class="filter-btn active" type="button" data-filter="all">All Projects</button>
+  <button class="filter-btn" type="button" data-filter="schedule-k">Schedule K</button>
+  <button class="filter-btn" type="button" data-filter="genealogy">Genealogy</button>
+  <button class="filter-btn" type="button" data-filter="open-source">Open Source</button>
+</div>
+
+<div class="project-context" id="ctx-schedule-k" hidden>
+  <strong>Schedule K</strong> &mdash; Ongoing 200M+ row market-wide data and entity-graph system spanning 6,126 U.S. ETFs, 5,000+ SEC 13F filers, Fed liquidity, derivatives, and regional power grids. <a href="{{ '/research/' | relative_url }}">Dataset overview &amp; 5-part <em>In the Crypt</em> roadmap &rarr;</a>
+</div>
+
+<div class="project-context" id="ctx-genealogy" hidden>
+  <strong>1625&ndash;2026 Genealogy Archive</strong> &mdash; Fourteen generations of the Krider, Kreider, and Crider lines built from 45,115 digitized archival pages and 9.23M passenger and colonial land-survey records. <a href="{{ '/archive/' | relative_url }}">Archive overview &amp; stories &rarr;</a>
+</div>
+
+<div class="project-context" id="ctx-open-source" hidden>
+  <strong>Open-Source Tools</strong> &mdash; Standalone Python utilities extracted from real verification, entity-matching, and redaction headaches hit while building Schedule K and the genealogy archive &mdash; starting with <a href="https://github.com/JimKrider/trip-sitter">Trip Sitter</a> on GitHub.
+</div>
+
+<ul class="post-list" id="unified-list">
+  {% for post in site.posts %}
+  <li class="post-item" data-track="{{ post.track | default: 'open-source' }}">
+    <div class="essay-meta">
+      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time>
+      {% if post.category_label %} &middot; {{ post.category_label }}{% endif %}
+      {% if post.reading_time %} &middot; {{ post.reading_time }}{% endif %}
+    </div>
+    <h2 class="essay-title">
+      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+    </h2>
+    {% if post.description %}
+    <p class="essay-excerpt">{{ post.description }}</p>
+    {% endif %}
+  </li>
+  {% endfor %}
+</ul>
+
+<p id="unified-empty" class="empty-track-note" hidden>
+  Articles for this track are currently in research &mdash; open the overview link above to see the dataset scope and upcoming parts.
+</p>
+
+<script>
+  (function () {
+    var buttons = document.querySelectorAll('.filter-bar .filter-btn');
+    var items = document.querySelectorAll('#unified-list .post-item');
+    var emptyNote = document.getElementById('unified-empty');
+    var contexts = {
+      'schedule-k': document.getElementById('ctx-schedule-k'),
+      'genealogy': document.getElementById('ctx-genealogy'),
+      'open-source': document.getElementById('ctx-open-source')
+    };
+
+    function applyFilter(target) {
+      buttons.forEach(function (b) {
+        b.classList.toggle('active', b.getAttribute('data-filter') === target);
+      });
+      Object.keys(contexts).forEach(function (k) {
+        if (contexts[k]) contexts[k].hidden = (k !== target);
+      });
+      var shown = 0;
+      items.forEach(function (li) {
+        var match = (target === 'all') || (li.getAttribute('data-track') === target);
+        li.hidden = !match;
+        if (match) shown += 1;
+      });
+      if (emptyNote) emptyNote.hidden = (shown > 0);
+    }
+
+    buttons.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var target = btn.getAttribute('data-filter');
+        applyFilter(target);
+        if (history.replaceState) {
+          history.replaceState(null, '', target === 'all' ? window.location.pathname : '#' + target);
+        }
+      });
+    });
+
+    var hash = (window.location.hash || '').replace('#', '');
+    if (contexts[hash]) applyFilter(hash);
+  })();
+</script>
