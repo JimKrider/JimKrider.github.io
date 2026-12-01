@@ -1,83 +1,71 @@
 ---
 layout: layout
-title: "1625–2026 Archival Digitization & Knowledge Graph"
-description: "How Jim Krider applied enterprise data engineering, multi-agent archival pipelines, and deterministic proof standards to 45,115 pages and 14 generations of primary records."
+title: "Genealogy & Historical Archive (1625–2026)"
+description: "Fourteen generations of Krider, Kreider, and Crider family history built from 45,115 digitized archival pages and 9.23M historical records."
 ---
 
 <article class="post-article">
   <header class="post-header">
-    <p class="kicker">Theme 02 // Historical &amp; Genealogical Knowledge Graph</p>
-    <h1 class="post-title">The 14-Generation Krider / Kreider / Crider Archive (1625&ndash;2026)</h1>
-    <p class="post-subtitle">Turning 10.29 GB of family Bibles, municipal dockets, land surveys, and 9.23M passenger rows into a deterministically verified knowledge graph.</p>
+    <h1 class="post-title">The 1625&ndash;2026 Genealogy Archive</h1>
+    <p class="post-subtitle">Tracing fourteen generations of the Krider, Kreider, and Crider lines through county probate packets, Family Bibles, and 9.23 million passenger and land records.</p>
   </header>
 
   <div class="post-body">
     <p>
-      Untangling four centuries of handwritten parish registers, county probate packets, and faded newspaper clippings requires the exact same discipline as modern business operations: primary-source provenance, strict entity resolution, and refusal to merge two records just because the names look similar.
+      A few years ago I started scanning aging family documents so they wouldn't get lost in a closet. Anyone who has tried doing serious genealogy knows what happens next: one faded handwritten name on an 1840 deed turns into six months of reading county court dockets, church marriage books, and colonial land warrants.
     </p>
     <p>
-      What started as a personal effort to preserve aging family documents grew into a full-scale archival engineering and GEDCOM-X knowledge-graph pipeline spanning <strong>14 generations (1625&ndash;2026)</strong> across Pennsylvania, Florida, Indiana, New Jersey, Georgia, South Carolina, Alsace/Baden, Württemberg, Prussia, Lancashire, and Montpellier.
+      Over time, I started treating the archive like a real data-engineering problem &mdash; indexing local historical datasets in SQL and Python, refusing to merge two people just because they shared a spelling in the same county, and keeping page-level citations for every link across <strong>14 generations (1625&ndash;2026)</strong>.
     </p>
 
-    <div class="sec-header">
-      <h2 class="sec-title">Verified Corpus &amp; Pipeline Scale</h2>
-      <span class="sec-num">CORPUS // VERIFIED</span>
-    </div>
+    <h2>What Is in the Archive Today</h2>
 
     <table class="ledger-table">
       <thead>
         <tr>
-          <th>Archival Layer</th>
-          <th>Verified Metric</th>
-          <th>Engineering &amp; Provenance Treatment</th>
+          <th>Collection</th>
+          <th>Scale</th>
+          <th>Notes</th>
         </tr>
       </thead>
       <tbody>
         <tr>
-          <td><strong>Physical &amp; Digital Corpus</strong></td>
-          <td class="mono">4,010+ files (10.29 GB)</td>
-          <td><code>382</code> archival PDFs totaling <code>45,115</code> searchable pages plus <code>1,035</code> raw 12MP captures of 1818/1867/1907 Family Bibles, deeds, and tombstones.</td>
+          <td><strong>Scanned &amp; Digitized Files</strong></td>
+          <td class="mono">45,115 pages</td>
+          <td>382 searchable archival PDFs plus 1,035 high-resolution photos of 1818, 1867, and 1907 Family Bibles, original deeds, and gravestones (10.29 GB).</td>
         </tr>
         <tr>
-          <td><strong>Local Historical Indexes</strong></td>
-          <td class="mono">9,229,563 rows</td>
-          <td>Local deterministic queries across <code>4.83M</code> German arrivals, <code>3.44M</code> UK/Irish arrivals, <code>835K</code> Eastern European arrivals, <code>113K</code> PA Colonial Land Surveys (<code>RG-17</code>), and <code>16</code> NARA exports.</td>
+          <td><strong>Local Reference Indexes</strong></td>
+          <td class="mono">9.23M rows</td>
+          <td>4.83M German arrival records, 3.44M UK/Irish arrivals, 835K Eastern European arrivals, and 113K Pennsylvania colonial land surveys (<code>RG-17</code>).</td>
         </tr>
         <tr>
-          <td><strong>Knowledge Graph</strong></td>
-          <td class="mono">411 people / 623 edges</td>
-          <td><code>259</code> direct-spine ancestors governed by the Genealogical Proof Standard (<code>GPS</code>) with zero unverified homonym merges.</td>
-        </tr>
-        <tr>
-          <td><strong>Privacy &amp; Proof Gates</strong></td>
-          <td class="mono">4 Python verifiers</td>
-          <td>Automated living-person PII redaction (<code>24</code> living relatives masked), zero dangling entity keys, and zero timeline paradoxes before static web export.</td>
+          <td><strong>Verified Family Tree</strong></td>
+          <td class="mono">411 people</td>
+          <td>259 direct-line ancestors verified under the Genealogical Proof Standard, with automated scripts masking details for living relatives before anything goes online.</td>
         </tr>
       </tbody>
     </table>
 
-    <div class="sec-header">
-      <h2 class="sec-title">Operating Case Studies from the Primary Record</h2>
-      <span class="sec-num">DOSSIERS // 01&ndash;02</span>
-    </div>
+    <h2>Two Favorite Stories from the Files</h2>
 
-    <h3>01 // John S. Krider Sr. (Sanford, Florida &middot; 1936&ndash;1981) &mdash; From Minor League Pitcher to Post-Base-Closure Civic Builder</h3>
+    <h3>John S. Krider Sr. in Sanford, Florida (1936&ndash;1981)</h3>
     <p>
-      For years, family lore remembered John S. Krider Sr. primarily as a minor league pitcher who played at historic parks like Macon's 1929 Luther Williams Field. Pulling municipal minutes, chamber ledgers, and county records from Sanford, Florida revealed that baseball was only his opening chapter.
+      Growing up, the family story about John S. Krider Sr. was mostly that he had been a minor league pitcher who played at parks like Macon's 1929 Luther Williams Field. When I pulled old city minutes, newspaper archives, and Chamber of Commerce records from Sanford, Florida, baseball turned out to be just how he got to town.
     </p>
     <p>
-      After settling in Sanford in 1936, he helped negotiate the 1947 deal bringing the New York Giants' spring training headquarters to town, served as President of the Florida State League, chaired the Seminole County Commission, led the Chamber of Commerce for 19 years, and spent the late 1960s and 1970s recruiting manufacturing employers to rebuild the local tax base after Naval Air Station Sanford closed in 1968.
+      After settling in Sanford in 1936, he helped negotiate the 1947 deal that brought the New York Giants' spring training headquarters to Sanford, served as President of the Florida State League, chaired the Seminole County Commission, ran the Chamber of Commerce for 19 years, and spent the late 1960s recruiting manufacturers to rebuild the local economy after Naval Air Station Sanford closed in 1968.
     </p>
 
-    <h3>02 // Vernon Krider &amp; The 1933 Chicago World's Fair (Middlebury, Indiana) &mdash; Counter-Cyclical Distribution</h3>
+    <h3>Vernon Krider's $10,000 Bet at the 1933 Chicago World's Fair</h3>
     <p>
-      At the depth of the Great Depression in 1933, when competitors were slashing spend, Vernon Krider committed <code>$10,000</code> to construct an exhibition garden at the Chicago World's Fair (<em>A Century of Progress</em>). More than <code>250,000</code> visitors walked the grounds and signed the guest register &mdash; creating a proprietary direct-mail ledger that turned Krider Nurseries (founded 1906) into the largest mail-order nursery operation in the United States, while leaving behind a public garden in Middlebury, Indiana that still stands today.
+      At the bottom of the Great Depression in 1933, while other nurseries were cutting every expense to survive, Vernon Krider spent $10,000 building a full exhibition garden at the Chicago World's Fair (<em>A Century of Progress</em>). More than 250,000 visitors walked through and signed the guest book &mdash; handing Krider Nurseries a mailing list that turned a small Middlebury, Indiana business into the largest mail-order nursery in the country. The public garden they built back home in Middlebury is still open today.
     </p>
 
-    <div class="callout">
+    <blockquote>
       <p>
-        <strong>Shared Surname Bridge:</strong> Alongside the historical archive, connecting with modern-day Krider, Kreider, Crider, and Kryder operators across <code>116</code> companies has been one of the most unexpected joys of the project. If we share a branch on the tree, reach out anytime on <a href="https://www.linkedin.com/in/jameskrider/">LinkedIn</a>.
+        If we share a branch on the Krider, Kreider, Crider, or Kryder tree &mdash; or if you have old family letters or Bible pages sitting in a drawer &mdash; I'd love to hear from you on <a href="https://www.linkedin.com/in/jameskrider/">LinkedIn</a>.
       </p>
-    </div>
+    </blockquote>
   </div>
 </article>

@@ -102,17 +102,14 @@
 <body>
   <div class="page-shell">
     <header class="masthead">
-      <div>
-        <a class="masthead-brand" href="{{ '/' | relative_url }}">{{ site.author }}</a>
-        <span class="masthead-loc">{{ site.location }}</span>
-      </div>
+      <a class="masthead-brand" href="{{ '/' | relative_url }}">{{ site.author }}</a>
       <nav class="masthead-nav" aria-label="Main navigation">
-        <a href="{{ '/' | relative_url }}" {% if page.url == "/" or page.url == "/index.html" %}class="active"{% endif %}>Overview</a>
+        <a href="{{ '/' | relative_url }}" {% if page.url == "/" or page.url == "/index.html" %}class="active"{% endif %}>Home</a>
         <a href="{{ '/blog/' | relative_url }}" {% if page.url == "/blog/" or page.layout == "post" %}class="active"{% endif %}>Writing</a>
         <a href="{{ '/research/' | relative_url }}" {% if page.url == "/research/" %}class="active"{% endif %}>Schedule K</a>
         <a href="{{ '/archive/' | relative_url }}" {% if page.url == "/archive/" %}class="active"{% endif %}>Genealogy</a>
         <a href="{{ '/projects/' | relative_url }}" {% if page.url == "/projects/" %}class="active"{% endif %}>Projects</a>
-        <a href="{{ '/about/' | relative_url }}" {% if page.url == "/about/" %}class="active"{% endif %}>Background</a>
+        <a href="{{ '/about/' | relative_url }}" {% if page.url == "/about/" %}class="active"{% endif %}>About</a>
       </nav>
     </header>
 
@@ -121,12 +118,9 @@
     </main>
 
     <footer class="site-footer">
-      <span class="footer-stamp">{{ site.author }} // {{ site.location }}</span>
+      <span>{{ site.author }} &middot; {{ site.location }}</span>
       <span>
-        <a href="{{ '/projects/' | relative_url }}">Projects</a> &middot;
-        <a href="{{ '/about/' | relative_url }}">Background</a> &middot;
         <a href="{{ '/atom.xml' | relative_url }}">RSS</a> &middot;
-        <a href="{{ '/sitemap.xml' | relative_url }}">Sitemap</a> &middot;
         <a href="https://github.com/{{ site.github }}" rel="me">GitHub</a> &middot;
         <a href="https://www.linkedin.com/in/{{ site.linkedin }}/" rel="me">LinkedIn</a>
       </span>

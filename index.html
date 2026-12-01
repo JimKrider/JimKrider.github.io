@@ -1,106 +1,57 @@
 ---
 layout: layout
-description: "Jim Krider — Systems, primary-source market research (Schedule K), 14-generation archival knowledge graphs, and open-source verification tooling (Trip Sitter) in Washington, D.C."
+description: "Jim Krider — Writing on market plumbing (Schedule K), 14-generation archival data, and open-source tools in Washington, D.C."
 ---
 
-<p class="kicker">Primary-Source Research &middot; Historical Graphs &middot; Open-Source Tooling</p>
-<h1 class="hero-title">Primary-source research, messy historical archives, and the open-source tools built to verify them.</h1>
+<h1 class="hero-title">Hi, I'm Jim Krider.</h1>
 <p class="hero-lead">
-  I manage GTM Systems at <strong>Peregrine</strong> in Washington, D.C. Outside of work, I spend my evenings and weekends pulling primary documents across two long-running research projects &mdash; <a href="{{ '/research/' | relative_url }}">Schedule K</a> (market structure, institutional filings, and regulatory history) and a <a href="{{ '/archive/' | relative_url }}">14-generation genealogical knowledge graph</a> (<code>1625&ndash;2026</code>) &mdash; and open-sourcing the verification and data tools built along the way.
+  I live in Washington, D.C., where I manage GTM Systems at <strong>Peregrine</strong>. Outside of work, I write about how markets and institutions actually work from primary filings (<a href="{{ '/research/' | relative_url }}">Schedule K</a>), maintain a <a href="{{ '/archive/' | relative_url }}">14-generation family archive</a> going back to 1625, and release small <a href="{{ '/projects/' | relative_url }}">open-source tools</a> built to solve problems I run into on those two projects.
 </p>
 
-<div class="meta-strip">
-  <div>
-    <div class="meta-cell-label">01 / Market Research</div>
-    <div class="meta-cell-val"><a href="{{ '/research/' | relative_url }}">Schedule K &middot; Series 1 (Crypto)</a></div>
+<h2 class="section-heading">Recent Writing</h2>
+
+<ul class="post-list">
+  {% for post in site.posts limit:5 %}
+  <li class="post-item">
+    <div class="essay-meta">
+      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time>
+      {% if post.category_label %} &middot; {{ post.category_label }}{% endif %}
+      {% if post.reading_time %} &middot; {{ post.reading_time }}{% endif %}
+    </div>
+    <h3 class="essay-title">
+      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+    </h3>
+    {% if post.description %}
+    <p class="essay-excerpt">{{ post.description }}</p>
+    {% endif %}
+  </li>
+  {% endfor %}
+</ul>
+
+<h2 class="section-heading">What I Spend Time On</h2>
+
+<div class="theme-list">
+  <div class="theme-card">
+    <div class="theme-label">Market Plumbing &amp; Filings</div>
+    <h3 class="theme-name"><a href="{{ '/research/' | relative_url }}">Schedule K</a></h3>
+    <p class="theme-copy">
+      A research notebook built directly from SEC filings, court dockets, and regulatory notices. Starting with a five-part history of how crypto markets, custody, and regulation actually developed (<em>In the Crypt</em>) before moving into broader market infrastructure.
+    </p>
   </div>
-  <div>
-    <div class="meta-cell-label">02 / Genealogy &amp; Archive</div>
-    <div class="meta-cell-val"><a href="{{ '/archive/' | relative_url }}">14 Generations &middot; 9.23M Rows</a></div>
+
+  <div class="theme-card">
+    <div class="theme-label">Genealogy &amp; Historical Data</div>
+    <h3 class="theme-name"><a href="{{ '/archive/' | relative_url }}">The 1625&ndash;2026 Krider / Kreider / Crider Archive</a></h3>
+    <p class="theme-copy">
+      Fourteen generations of handwritten parish books, county probate files, 19th-century Family Bibles, and 9.23 million passenger and colonial land-survey rows indexed locally in Python and SQL.
+    </p>
   </div>
-  <div>
-    <div class="meta-cell-label">03 / Open-Source Tooling</div>
-    <div class="meta-cell-val"><a href="https://github.com/JimKrider/trip-sitter">Trip Sitter v0.2.0</a></div>
-  </div>
-  <div>
-    <div class="meta-cell-label">Location &amp; Day Job</div>
-    <div class="meta-cell-val"><a href="{{ '/about/' | relative_url }}">GTM Systems @ Peregrine (D.C.)</a></div>
+
+  <div class="theme-card">
+    <div class="theme-label">Open-Source Tools</div>
+    <h3 class="theme-name"><a href="{{ '/projects/' | relative_url }}">Tools Built for Research &amp; Archives</a></h3>
+    <p class="theme-copy">
+      Whenever I get stuck verifying specs, matching messy entity names, or cleaning archival text on the two projects above, I pull the fix out into a small open-source CLI &mdash; starting with <a href="https://github.com/JimKrider/trip-sitter">Trip Sitter</a>.
+    </p>
   </div>
 </div>
-
-{% assign latest = site.posts.first %}
-{% if latest %}
-<div class="sec-header">
-  <h2 class="sec-title">Latest Essay &amp; Field Note</h2>
-  <span class="sec-num">WRITING // LATEST</span>
-</div>
-
-<div class="essay-feature">
-  <div class="essay-date">
-    <time datetime="{{ latest.date | date_to_xmlschema }}">{{ latest.date | date: "%Y-%m-%d" }}</time>
-    {% if latest.category_label %} &middot; {{ latest.category_label }}{% endif %}
-    {% if latest.reading_time %} &middot; {{ latest.reading_time }}{% endif %}
-  </div>
-  <h3 class="essay-title">
-    <a href="{{ latest.url | relative_url }}">{{ latest.title }}</a>
-  </h3>
-  {% if latest.description %}
-  <p class="essay-excerpt">{{ latest.description }}</p>
-  {% endif %}
-</div>
-{% endif %}
-
-<div class="sec-header">
-  <h2 class="sec-title">Project Themes &amp; Research Tracks</h2>
-  <span class="sec-num">THEMES // 01&ndash;03</span>
-</div>
-
-<div class="pillars">
-  <div class="pillar-box">
-    <div class="pillar-code">01 / Market Structure &amp; Filings</div>
-    <h3 class="pillar-name"><a href="{{ '/research/' | relative_url }}">Schedule K</a></h3>
-    <p class="pillar-copy">Primary-source research on SEC and global filings, custody rails, and rulemaking &mdash; starting with <em>In the Crypt</em> (a 5-part historical review of digital-asset market structure) before rotating to subsequent sectors.</p>
-  </div>
-  <div class="pillar-box">
-    <div class="pillar-code">02 / Genealogy &amp; Historical Graph</div>
-    <h3 class="pillar-name"><a href="{{ '/archive/' | relative_url }}">1625&ndash;2026 Archive</a></h3>
-    <p class="pillar-copy"><code>45,115</code> digitized archival pages, 19th-century Family Bibles, and <code>9.23M</code> passenger and colonial land-survey rows across <code>14</code> generations of the Krider / Kreider / Crider lines.</p>
-  </div>
-  <div class="pillar-box">
-    <div class="pillar-code">03 / Open-Source Research Tooling</div>
-    <h3 class="pillar-name"><a href="{{ '/projects/' | relative_url }}">Verification &amp; Data Tools</a></h3>
-    <p class="pillar-copy">Standalone Apache-2.0 tools built to solve bottlenecks in Tracks 01 &amp; 02 &mdash; starting with <a href="https://github.com/JimKrider/trip-sitter">Trip Sitter</a> (<code>121</code> blockers caught across <code>35</code> audits).</p>
-  </div>
-</div>
-
-<div class="sec-header">
-  <h2 class="sec-title">How the Ecosystem Fits Together</h2>
-  <span class="sec-num">FLYWHEEL // ARCHITECTURE</span>
-</div>
-
-<table class="ledger-table">
-  <thead>
-    <tr>
-      <th>Theme</th>
-      <th>Domain &amp; Primary Sources</th>
-      <th>Engineering Output</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td class="mono">01 / SCHEDULE K</td>
-      <td><strong>Market Plumbing &amp; Regulatory Filings</strong> &middot; Starting with digital-asset market history (<code>1980s&ndash;2026</code>), bankruptcy dockets, ETP rails, and SEC/CFTC/FinCEN notices.</td>
-      <td>Citation-locked essays, sector datasets, and entity crosswalks (<a href="{{ '/research/' | relative_url }}">roadmap &rarr;</a>).</td>
-    </tr>
-    <tr>
-      <td class="mono">02 / GENEALOGY</td>
-      <td><strong>Multi-Century Archival Records</strong> &middot; Probate packets, church registers, colonial land warrants (<code>RG-17</code>), passenger manifests, and surname graphs.</td>
-      <td><code>411</code>-person GEDCOM-X graph, <code>9.23M</code>-row local DuckDB/SQL index, and family case studies (<a href="{{ '/archive/' | relative_url }}">archive &rarr;</a>).</td>
-    </tr>
-    <tr>
-      <td class="mono">03 / OPEN SOURCE</td>
-      <td><strong>Tools Extracted from Real Research Bottlenecks</strong> &mdash; built whenever AI drift, entity collisions, or provenance gaps slow down Tracks 01 &amp; 02.</td>
-      <td><a href="https://github.com/JimKrider/trip-sitter">Trip Sitter</a> (Two-Key verification) + upcoming ingestion, crosswalk, and publishing tools (<a href="{{ '/projects/' | relative_url }}">all themes &rarr;</a>).</td>
-    </tr>
-  </tbody>
-</table>

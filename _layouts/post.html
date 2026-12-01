@@ -3,21 +3,20 @@ layout: layout
 ---
 <article class="post-article">
   <header class="post-header">
-    <p class="kicker">
-      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y-%m-%d" }}</time>
-      {% if page.category_label %} &middot; {{ page.category_label }}{% endif %}
-      {% if page.reading_time %} &middot; {{ page.reading_time }}{% endif %}
-    </p>
     {% if page.series_name %}
-    <div class="series-banner">
-      <span class="series-label">SERIES // {{ page.series_name }}</span>
-      {% if page.series_part %}<span class="series-part">{{ page.series_part }}</span>{% endif %}
+    <div class="series-note">
+      {{ page.series_name }}{% if page.series_part %} &middot; {{ page.series_part }}{% endif %}
     </div>
     {% endif %}
     <h1 class="post-title">{{ page.title }}</h1>
     {% if page.subtitle %}
     <p class="post-subtitle">{{ page.subtitle }}</p>
     {% endif %}
+    <div class="post-byline">
+      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
+      {% if page.category_label %} &middot; {{ page.category_label }}{% endif %}
+      {% if page.reading_time %} &middot; {{ page.reading_time }}{% endif %}
+    </div>
   </header>
 
   <div class="post-body">
@@ -25,11 +24,8 @@ layout: layout
   </div>
 
   {% if page.primary_sources %}
-  <section class="sources-ledger" aria-label="Primary sources referenced">
-    <div class="sec-header">
-      <h2 class="sec-title">Primary Sources &amp; Artifacts Referenced</h2>
-      <span class="sec-num">PROVENANCE</span>
-    </div>
+  <section class="sources-ledger" aria-label="Sources and code referenced">
+    <h3>Sources &amp; Notes</h3>
     <ul class="sources-list">
       {% for src in page.primary_sources %}
       <li>{{ src }}</li>
@@ -40,8 +36,7 @@ layout: layout
 
   <footer class="post-footer">
     <p>
-      <strong>Jim Krider</strong> &middot; Washington, D.C.
-      Explore <a href="{{ '/research/' | relative_url }}">Schedule K</a>, the <a href="{{ '/archive/' | relative_url }}">1625&ndash;2026 Genealogy Archive</a>, and <a href="{{ '/projects/' | relative_url }}">Open-Source Tooling</a>, or subscribe via <a href="{{ '/atom.xml' | relative_url }}">RSS</a>.
+      Written by <strong>Jim Krider</strong> in Washington, D.C. More essays in <a href="{{ '/blog/' | relative_url }}">Writing</a>, <a href="{{ '/research/' | relative_url }}">Schedule K</a>, and <a href="{{ '/archive/' | relative_url }}">Genealogy</a>, or via <a href="{{ '/atom.xml' | relative_url }}">RSS</a>.
     </p>
   </footer>
 </article>

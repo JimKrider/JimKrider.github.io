@@ -1,90 +1,62 @@
 ---
 layout: layout
-title: "Projects & Open-Source Themes"
-description: "Project categories and open-source software by Jim Krider: primary-source market research (Schedule K), 14-generation genealogical knowledge graphs, and deterministic research tooling (Trip Sitter)."
+title: "Projects"
+description: "Research projects and open-source tools by Jim Krider: Schedule K, the 1625–2026 genealogy archive, and the Python utilities built to run them."
 ---
 
 <header class="post-header">
-  <p class="kicker">Index // Research Themes &amp; Open-Source Infrastructure</p>
-  <h1 class="post-title">Projects &amp; Open-Source Tooling</h1>
-  <p class="post-subtitle">Organized by theme rather than isolated side repos: two long-horizon primary-source research programs and the open-source tools built to run them.</p>
+  <h1 class="post-title">Projects</h1>
+  <p class="post-subtitle">Two long-running research projects and the open-source tools I've built to help run them.</p>
 </header>
 
-<div class="callout">
-  <p>
-    <strong>Design Principle:</strong> Every open-source tool listed here was built to solve a concrete verification, entity-resolution, or publishing bottleneck encountered while working on <a href="{{ '/research/' | relative_url }}">Schedule K</a> and the <a href="{{ '/archive/' | relative_url }}">1625&ndash;2026 Genealogy Archive</a> &mdash; never as a standalone toy demo.
-  </p>
-</div>
+<h2 class="section-heading">Research &amp; Archival Projects</h2>
 
-<div class="sec-header">
-  <h2 class="sec-title">Part I &mdash; Primary-Source Research Themes</h2>
-  <span class="sec-num">PROGRAMS // 01&ndash;02</span>
-</div>
-
-<div class="card-stack">
-  <div class="pillar-box">
-    <div class="pillar-code">THEME 01 // Market Structure, Filings &amp; Regulatory History</div>
-    <h3 class="pillar-name"><a href="{{ '/research/' | relative_url }}">Schedule K</a></h3>
-    <p class="pillar-copy">
-      Independent primary-source research examining how markets, custody plumbing, corporate filings, and regulatory frameworks develop in the real record &mdash; SEC <code>13F-HR</code> / <code>N-PORT</code> / <code>S-1</code> / <code>19b-4</code> filings, court dockets, liquidity series, and federal rulemaking notices. Opens with <strong>Series 1: <em>In the Crypt</em></strong> (a bounded 5-part history of digital-asset market structure from early cryptographic primitives through bankruptcy contagion, spot ETP rails, and current federal supervision) before rotating into broader market-plumbing and infrastructure datasets.
-    </p>
-    <div class="tag-row" style="margin: 12px 0 0;">
-      <span class="tag-pill">SERIES 1: CRYPTO &amp; CUSTODY</span>
-      <span class="tag-pill">SEC &amp; BANKRUPTCY FILINGS</span>
-      <span class="tag-pill">MARKET MICROSTRUCTURE</span>
-    </div>
-  </div>
-
-  <div class="pillar-box">
-    <div class="pillar-code">THEME 02 // Historical Digitization &amp; Genealogical Knowledge Graphs</div>
-    <h3 class="pillar-name"><a href="{{ '/archive/' | relative_url }}">The 1625&ndash;2026 Krider / Kreider / Crider Archive</a></h3>
-    <p class="pillar-copy">
-      Four centuries of handwritten church registers, county probate packets, 19th-century Family Bibles, colonial Pennsylvania land warrants (<code>RG-17</code>), and <code>9.23M</code> passenger arrival rows reconciled into a <code>411</code>-person GEDCOM-X knowledge graph governed by the Genealogical Proof Standard (<code>GPS</code>), alongside modern surname distribution research across <code>116</code> companies.
-    </p>
-    <div class="tag-row" style="margin: 12px 0 0;">
-      <span class="tag-pill">45,115 DIGITIZED PAGES</span>
-      <span class="tag-pill">9.23M HISTORICAL ROWS</span>
-      <span class="tag-pill">GENEALOGICAL PROOF STANDARD</span>
-    </div>
-  </div>
-</div>
-
-<div class="sec-header">
-  <h2 class="sec-title">Part II &mdash; Open-Source Tooling Categories (Built for Themes 01 &amp; 02)</h2>
-  <span class="sec-num">TOOLING // CAT-01..03</span>
-</div>
-
-<div class="card-stack">
-  <div class="pillar-box">
-    <div class="pillar-code">CAT-01 // Deterministic AI Verification &amp; Blind Grounding</div>
-    <h3 class="pillar-name"><a href="https://github.com/JimKrider/trip-sitter">Trip Sitter</a> &amp; Specification Audit Harnesses</h3>
-    <p class="pillar-copy">
-      <strong>Origin in Research:</strong> Long coding and research-agent sessions on Schedule K quantitative specs and multi-generation genealogical dossiers repeatedly drifted &mdash; inventing CLI flags, mixing units, or desynchronizing manifests while same-window self-review missed the bugs.
-    </p>
-    <p class="pillar-copy" style="margin-top: 8px;">
-      <strong>Open-Source Release:</strong> <a href="https://github.com/JimKrider/trip-sitter">Trip Sitter (v0.2.0, Apache 2.0)</a> pairs a zero-token Python static gate, channel router, and Markdown section slicer (<code>Key 1</code>, <code>&lt;0.2s</code>) with five context-isolated, model-tiered read-only review channels (<code>Key 2</code>: <code>QUANT</code>, <code>PROOF</code>, <code>DOCS</code>, <code>OPS</code>, <code>SYNC</code>). Caught <code>121</code> deduplicated ship-blocking defects across its first <code>35</code> audits.
+<div class="theme-list">
+  <div class="theme-card">
+    <div class="theme-label">Markets, Custody &amp; Regulation</div>
+    <h3 class="theme-name"><a href="{{ '/research/' | relative_url }}">Schedule K</a></h3>
+    <p class="theme-copy">
+      An independent research notebook where I read primary filings &mdash; SEC disclosures, bankruptcy dockets, trust indentures, and federal rulemaking notices &mdash; to understand how financial plumbing actually works. Series 1 (<em>In the Crypt</em>) covers the history of crypto markets, custody failures, and regulation from the 1980s to today before moving on to other sectors.
     </p>
   </div>
 
-  <div class="pillar-box">
-    <div class="pillar-code">CAT-02 // Entity Resolution, Crosswalks &amp; Primary-Source Ingestion</div>
-    <h3 class="pillar-name">Crosswalk Registries &amp; Archival Index Tooling</h3>
-    <p class="pillar-copy">
-      <strong>Origin in Research:</strong> Both institutional market filings (mapping registrants across <code>CIK</code>, <code>LEI</code>, <code>Series/Class</code>, and <code>CUSIP</code>) and 18th-century genealogy (separating identically named contemporaries across ship lists, tax rolls, and deeds) fail immediately if two entities are merged on fuzzy string similarity alone.
+  <div class="theme-card">
+    <div class="theme-label">Genealogy &amp; Historical Records</div>
+    <h3 class="theme-name"><a href="{{ '/archive/' | relative_url }}">The 1625&ndash;2026 Krider / Kreider / Crider Archive</a></h3>
+    <p class="theme-copy">
+      What started as scanning old family photos turned into a 14-generation historical database: 45,115 pages of county wills, deeds, church registers, and Family Bibles cross-referenced against 9.23 million passenger arrival and colonial land-survey records.
     </p>
-    <p class="pillar-copy" style="margin-top: 8px;">
-      <strong>Tooling Focus:</strong> Deterministic join-key crosswalk validators, local DuckDB/SQLite FTS5 corpus indexers, and primary-filing/docket parsers extracted into reusable Python CLI utilities as internal pipelines stabilize.
+  </div>
+</div>
+
+<h2 class="section-heading">Open-Source Tools (Built to Help Run Both Projects)</h2>
+
+<p>
+  I don't really enjoy building demo apps in a vacuum. All of my open-source work comes out of specific headaches I hit while pulling filings for Schedule K or cleaning historical records for the genealogy archive:
+</p>
+
+<div class="theme-list">
+  <div class="theme-card">
+    <div class="theme-label">Spec &amp; Code Verification &middot; Shipped</div>
+    <h3 class="theme-name"><a href="https://github.com/JimKrider/trip-sitter">Trip Sitter</a></h3>
+    <p class="theme-copy">
+      Long AI coding sessions drift &mdash; inventing CLI flags, mangling unit math, or updating one file while forgetting three others. Asking the same chat window to check its own work rarely catches it. Trip Sitter runs a fast, zero-token Python static check first, then hands slices of a spec or codebase to fresh read-only review agents with zero chat history. Apache 2.0, Python 3.9+ stdlib only.
     </p>
   </div>
 
-  <div class="pillar-box">
-    <div class="pillar-code">CAT-03 // Provenance Ledgers, Monograph Publishing &amp; Privacy Gates</div>
-    <h3 class="pillar-name">Citation-Locked Publishing &amp; Redaction Pipelines</h3>
-    <p class="pillar-copy">
-      <strong>Origin in Research:</strong> Publishing dense historical dossiers and market-structure ledgers requires preserving exact document vintages (<code>As_Of_Filing_Date</code>), reproducible figures, and automatic masking of living relatives' PII before any static export or cloud sync runs.
+  <div class="theme-card">
+    <div class="theme-label">Entity Matching &amp; Crosswalks &middot; In Progress</div>
+    <h3 class="theme-name">Deterministic Crosswalk &amp; Record-Linking Utilities</h3>
+    <p class="theme-copy">
+      Matching corporate issuers across <code>CIK</code>, <code>LEI</code>, and fund share classes has the exact same trap as matching two men named Jacob Kreider on 1750s Pennsylvania tax rolls: fuzzy string matching creates terrible false merges. I'm extracting the join-key and record-linking scripts from both projects into small standalone Python tools.
     </p>
-    <p class="pillar-copy" style="margin-top: 8px;">
-      <strong>Tooling Focus:</strong> CommonMark AST-to-monograph builders, <code>SHA-256</code> hash-chained audit ledgers, and automated PII/provenance preflight verifiers.
+  </div>
+
+  <div class="theme-card">
+    <div class="theme-label">Citations &amp; Privacy Redaction &middot; In Progress</div>
+    <h3 class="theme-name">Archival Publishing &amp; Redaction Scripts</h3>
+    <p class="theme-copy">
+      Small utilities for keeping filing dates and source citations tied to every number in a draft, and automatically stripping living relatives' personal details before exporting family history pages to the web.
     </p>
   </div>
 </div>
