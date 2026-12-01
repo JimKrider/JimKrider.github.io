@@ -1,18 +1,26 @@
 ---
 layout: layout
-title: "Writing & Engineering Field Notes"
-description: "Essays and field notes by Jim Krider on operating systems, deterministic AI verification (Trip Sitter), market structure (Schedule K), and primary-source datasets."
+title: "Writing & Field Notes"
+description: "Essays and primary-source research notes by Jim Krider across Schedule K (market structure & crypto history), 14-generation genealogy, and open-source verification tooling."
 ---
 
 <header class="post-header">
-  <p class="kicker">Index // Essays &amp; Field Notes</p>
+  <p class="kicker">Index // Essays &amp; Primary-Source Notes</p>
   <h1 class="post-title">Writing</h1>
-  <p class="post-subtitle">Technical field notes on deterministic AI verification, operating cadence, market plumbing, and primary-source datasets.</p>
+  <p class="post-subtitle">Long-form notes across primary-source market structure (<a href="{{ '/research/' | relative_url }}">Schedule K</a>), multi-century genealogy (<a href="{{ '/archive/' | relative_url }}">1625&ndash;2026 Archive</a>), and the open-source tools built to power both.</p>
 </header>
 
-<ul class="post-list">
+<div class="filter-bar" role="tablist" aria-label="Filter essays by track">
+  <button class="filter-btn active" type="button" data-filter="all">All Notes</button>
+  <button class="filter-btn" type="button" data-filter="schedule-k">01 / Schedule K (Markets &amp; Crypto)</button>
+  <button class="filter-btn" type="button" data-filter="genealogy">02 / Genealogy &amp; Archives</button>
+  <button class="filter-btn" type="button" data-filter="open-source">03 / Open-Source Tooling</button>
+  <button class="filter-btn" type="button" data-filter="operations">Systems &amp; Operations</button>
+</div>
+
+<ul class="post-list" id="essay-list">
   {% for post in site.posts %}
-  <li class="post-item">
+  <li class="post-item" data-track="{{ post.track | default: 'open-source' }}">
     <div class="essay-date">
       <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y-%m-%d" }}</time>
       {% if post.category_label %} &middot; {{ post.category_label }}{% endif %}
@@ -27,3 +35,29 @@ description: "Essays and field notes by Jim Krider on operating systems, determi
   </li>
   {% endfor %}
 </ul>
+
+<p id="filter-empty" class="empty-track-note" hidden>
+  Upcoming essays in this track are currently in primary-source verification &mdash; see the <a href="{{ '/research/' | relative_url }}">Schedule K Series 1 Roadmap</a> and <a href="{{ '/archive/' | relative_url }}">1625&ndash;2026 Archive</a>.
+</p>
+
+<script>
+  (function () {
+    var buttons = document.querySelectorAll('.filter-btn');
+    var items = document.querySelectorAll('#essay-list .post-item');
+    var emptyNote = document.getElementById('filter-empty');
+    buttons.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var target = btn.getAttribute('data-filter');
+        buttons.forEach(function (b) { b.classList.remove('active'); });
+        btn.classList.add('active');
+        var shown = 0;
+        items.forEach(function (li) {
+          var match = (target === 'all') || (li.getAttribute('data-track') === target);
+          li.hidden = !match;
+          if (match) shown += 1;
+        });
+        if (emptyNote) emptyNote.hidden = (shown > 0);
+      });
+    });
+  })();
+</script>

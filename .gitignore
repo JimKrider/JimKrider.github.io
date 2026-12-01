@@ -11,3 +11,7 @@ Gemfile.lock
 
 # others
 *.swp
+
+# Trip Sitter local state
+.tripsitter/
+.tripsitter.json

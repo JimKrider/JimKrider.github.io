@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Scaffold a new Jekyll blog post + LinkedIn native takeaway skeleton for jimkrider.github.io."""
+"""Scaffold a new Jekyll essay across Schedule K, Genealogy, Open-Source Tooling, or Operations."""
 
 from __future__ import annotations
 
@@ -10,6 +10,13 @@ from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 
+TRACK_LABELS = {
+    "schedule-k": "01 / Schedule K",
+    "genealogy": "02 / Genealogy & Archives",
+    "open-source": "03 / Open-Source Tooling",
+    "operations": "Systems & Operations",
+}
+
 
 def slugify(title: str) -> str:
     slug = re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")
@@ -19,7 +26,14 @@ def slugify(title: str) -> str:
 def main() -> int:
     parser = argparse.ArgumentParser(description="Create a new Markdown essay in _posts/.")
     parser.add_argument("title", help="Post title")
-    parser.add_argument("--category", default="Systems & Operations", help="Category label")
+    parser.add_argument(
+        "--track",
+        choices=sorted(TRACK_LABELS.keys()),
+        default="schedule-k",
+        help="Primary content track (schedule-k, genealogy, open-source, operations)",
+    )
+    parser.add_argument("--series-name", default="", help="Optional series title (e.g., 'In the Crypt')")
+    parser.add_argument("--series-part", default="", help="Optional series part label (e.g., 'Part 1 of 5')")
     parser.add_argument("--description", default="", help="150-char SEO meta description")
     parser.add_argument("--date", default=dt.date.today().isoformat(), help="YYYY-MM-DD publish date")
     args = parser.parse_args()
@@ -29,33 +43,43 @@ def main() -> int:
     if post_path.exists():
         raise SystemExit(f"Post already exists: {post_path}")
 
-    desc = args.description or f"{args.title} — field notes by Jim Krider."
+    category_label = TRACK_LABELS[args.track]
+    desc = args.description or f"{args.title} — primary-source notes by Jim Krider."
+    series_block = ""
+    if args.series_name:
+        series_block = f'series_name: "{args.series_name}"\n'
+        if args.series_part:
+            series_block += f'series_part: "{args.series_part}"\n'
+
     template = f"""---
 layout: post
 title: "{args.title}"
+subtitle: ""
 date: {args.date} 09:00:00 -0500
-category_label: "{args.category}"
-reading_time: "5 min read"
+track: "{args.track}"
+category_label: "{category_label}"
+{series_block}reading_time: "6 min read"
 description: "{desc}"
+primary_sources:
+  - "Cite primary filing, court docket, archival record, or open-source release here"
 tags:
-  - Operations
-  - Systems
+  - Primary Sources
 ---
 
-Write your opening hook here (plain, direct first-person English: why you looked at this problem and what the primary record or telemetry shows).
+Write your opening hook here in direct first-person English: why you pulled the primary record and what it shows compared to conventional headlines.
 
-## 1. The Operational Bottleneck
+## 1. What the Primary Record Shows
 
-Detail the failure mode or primary-source question.
+Ground the central question in specific filings, dates, dockets, or archival ledgers.
 
-## 2. Architecture & Controls
+## 2. Structural Mechanics & Failure Modes
 
-Explain the system, data pipeline, or governance mechanism.
+Walk through how the custody rail, regulatory rule, historical timeline, or software verification gate actually operates.
 
-## 3. Verified Results & Takeaways
+## 3. Verified Takeaways
 
-- **Takeaway 1**: Concrete metric or primary-source finding.
-- **Takeaway 2**: Concrete metric or primary-source finding.
+- **Primary Finding**: Concrete takeaway backed by exact citations.
+- **Operational Lesson**: What builders or researchers can take from the record.
 """
     post_path.parent.mkdir(parents=True, exist_ok=True)
     post_path.write_text(template, encoding="utf-8")
@@ -64,7 +88,10 @@ Explain the system, data pipeline, or governance mechanism.
     print(f"[CREATED] {post_path.relative_to(REPO_ROOT)}")
     print(f"[CANONICAL URL] {live_url}")
     print("\nPublishing Checklist:")
-    print("  1. Draft & verify numbers with Trip Sitter: python3 <trip-sitter>/scripts/grounding_check.py --audit-doc " + str(post_path.relative_to(REPO_ROOT)))
+    print(
+        "  1. Audit with Trip Sitter Key 1: python3 ../trip-sitter/scripts/grounding_check.py --audit-doc "
+        + str(post_path.relative_to(REPO_ROOT))
+    )
     print("  2. Commit & push to master -> GitHub Pages deploys automatically in ~30s.")
     print("  3. Post a 180-220 word native takeaway on LinkedIn (paste canonical URL in First Comment).")
     return 0

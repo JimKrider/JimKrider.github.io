@@ -1,79 +1,90 @@
 ---
 layout: layout
-title: "Projects & Unsolicited R&D"
-description: "Open-source AI verification software (Trip Sitter), primary-source research pipelines (Schedule K), archival graphs, and workplace operations R&D by Jim Krider."
+title: "Projects & Open-Source Themes"
+description: "Project categories and open-source software by Jim Krider: primary-source market research (Schedule K), 14-generation genealogical knowledge graphs, and deterministic research tooling (Trip Sitter)."
 ---
 
 <header class="post-header">
-  <p class="kicker">Index // Open Source &amp; Field Experiments</p>
-  <h1 class="post-title">Projects &amp; Unsolicited R&amp;D</h1>
-  <p class="post-subtitle">Open-source verification harnesses, primary-source data pipelines, and occasional workplace hardware specs.</p>
+  <p class="kicker">Index // Research Themes &amp; Open-Source Infrastructure</p>
+  <h1 class="post-title">Projects &amp; Open-Source Tooling</h1>
+  <p class="post-subtitle">Organized by theme rather than isolated side repos: two long-horizon primary-source research programs and the open-source tools built to run them.</p>
 </header>
 
+<div class="callout">
+  <p>
+    <strong>Design Principle:</strong> Every open-source tool listed here was built to solve a concrete verification, entity-resolution, or publishing bottleneck encountered while working on <a href="{{ '/research/' | relative_url }}">Schedule K</a> and the <a href="{{ '/archive/' | relative_url }}">1625&ndash;2026 Genealogy Archive</a> &mdash; never as a standalone toy demo.
+  </p>
+</div>
+
 <div class="sec-header">
-  <h2 class="sec-title">Open-Source Software &amp; Primary-Source Infrastructure</h2>
-  <span class="sec-num">SYSTEMS // 01&ndash;04</span>
+  <h2 class="sec-title">Part I &mdash; Primary-Source Research Themes</h2>
+  <span class="sec-num">PROGRAMS // 01&ndash;02</span>
 </div>
 
 <div class="card-stack">
   <div class="pillar-box">
-    <div class="pillar-code">01 / Apache 2.0 &middot; Python 3.9+ Stdlib</div>
-    <h3 class="pillar-name"><a href="https://github.com/JimKrider/trip-sitter">Trip Sitter (v0.2.0)</a></h3>
-    <p class="pillar-copy">
-      Zero-dependency Two-Key anti-hallucination and blind grounding engine for engineering specs, codebases, docs, and quantitative models. Pairs a <code>&lt;0.2s</code> zero-token static gate, deterministic channel router, and Markdown section slicer (<code>Key 1</code>) with five context-isolated, cost-tiered read-only review agents (<code>Key 2</code>: <code>QUANT</code>, <code>PROOF</code>, <code>DOCS</code>, <code>OPS</code>, <code>SYNC</code>). Caught <code>121</code> deduplicated ship-blocking defects across its first <code>35</code> production runs.
-    </p>
-  </div>
-
-  <div class="pillar-box">
-    <div class="pillar-code">02 / Market Structure &amp; Filings</div>
+    <div class="pillar-code">THEME 01 // Market Structure, Filings &amp; Regulatory History</div>
     <h3 class="pillar-name"><a href="{{ '/research/' | relative_url }}">Schedule K</a></h3>
     <p class="pillar-copy">
-      Independent research archive tracking market structure, institutional SEC and global regulatory filings, custody rails, and fiscal/power-grid plumbing directly from primary documents.
+      Independent primary-source research examining how markets, custody plumbing, corporate filings, and regulatory frameworks develop in the real record &mdash; SEC <code>13F-HR</code> / <code>N-PORT</code> / <code>S-1</code> / <code>19b-4</code> filings, court dockets, liquidity series, and federal rulemaking notices. Opens with <strong>Series 1: <em>In the Crypt</em></strong> (a bounded 5-part history of digital-asset market structure from early cryptographic primitives through bankruptcy contagion, spot ETP rails, and current federal supervision) before rotating into broader market-plumbing and infrastructure datasets.
     </p>
+    <div class="tag-row" style="margin: 12px 0 0;">
+      <span class="tag-pill">SERIES 1: CRYPTO &amp; CUSTODY</span>
+      <span class="tag-pill">SEC &amp; BANKRUPTCY FILINGS</span>
+      <span class="tag-pill">MARKET MICROSTRUCTURE</span>
+    </div>
   </div>
 
   <div class="pillar-box">
-    <div class="pillar-code">03 / GEDCOM-X &amp; Proof Standard</div>
-    <h3 class="pillar-name"><a href="{{ '/archive/' | relative_url }}">1625&ndash;2026 Archival Digitization &amp; Knowledge Graph</a></h3>
+    <div class="pillar-code">THEME 02 // Historical Digitization &amp; Genealogical Knowledge Graphs</div>
+    <h3 class="pillar-name"><a href="{{ '/archive/' | relative_url }}">The 1625&ndash;2026 Krider / Kreider / Crider Archive</a></h3>
     <p class="pillar-copy">
-      Multi-agent archival pipeline and deterministic Python verifier governing <code>45,115</code> digitized PDF pages, <code>9.23M</code> historical passenger and land-survey index rows, and <code>14</code> generations of primary records with automated living-person privacy redaction.
+      Four centuries of handwritten church registers, county probate packets, 19th-century Family Bibles, colonial Pennsylvania land warrants (<code>RG-17</code>), and <code>9.23M</code> passenger arrival rows reconciled into a <code>411</code>-person GEDCOM-X knowledge graph governed by the Genealogical Proof Standard (<code>GPS</code>), alongside modern surname distribution research across <code>116</code> companies.
     </p>
-  </div>
-
-  <div class="pillar-box">
-    <div class="pillar-code">04 / Utilities &amp; Early Archives</div>
-    <h3 class="pillar-name"><a href="https://github.com/JimKrider/copy-host">copy-host</a> &amp; Earlier Open-Source Repos</h3>
-    <p class="pillar-copy">
-      Lightweight browser and workflow utilities built over the years &mdash; from one-click hostname clipboard extensions (<a href="https://github.com/JimKrider/copy-host">copy-host</a>) to early Temple University civic and academic web archives (<a href="https://github.com/JimKrider/FoxBizEthics">FoxBizEthics</a>).
-    </p>
+    <div class="tag-row" style="margin: 12px 0 0;">
+      <span class="tag-pill">45,115 DIGITIZED PAGES</span>
+      <span class="tag-pill">9.23M HISTORICAL ROWS</span>
+      <span class="tag-pill">GENEALOGICAL PROOF STANDARD</span>
+    </div>
   </div>
 </div>
 
 <div class="sec-header">
-  <h2 class="sec-title">Unsolicited Office R&amp;D (Workplace Operations Satire)</h2>
-  <span class="sec-num">SPECS // R&amp;D-001..003</span>
+  <h2 class="sec-title">Part II &mdash; Open-Source Tooling Categories (Built for Themes 01 &amp; 02)</h2>
+  <span class="sec-num">TOOLING // CAT-01..03</span>
 </div>
 
-<div class="pillars">
+<div class="card-stack">
   <div class="pillar-box">
-    <div class="pillar-code">SPEC // R&amp;D-001</div>
-    <h3 class="pillar-name">Tactical Hallway Periscopes</h3>
+    <div class="pillar-code">CAT-01 // Deterministic AI Verification &amp; Blind Grounding</div>
+    <h3 class="pillar-name"><a href="https://github.com/JimKrider/trip-sitter">Trip Sitter</a> &amp; Specification Audit Harnesses</h3>
     <p class="pillar-copy">
-      Wall-mounted mirror optics engineered to eliminate the universal "conference room squat" when checking occupancy below frosted glass sightlines.
+      <strong>Origin in Research:</strong> Long coding and research-agent sessions on Schedule K quantitative specs and multi-generation genealogical dossiers repeatedly drifted &mdash; inventing CLI flags, mixing units, or desynchronizing manifests while same-window self-review missed the bugs.
+    </p>
+    <p class="pillar-copy" style="margin-top: 8px;">
+      <strong>Open-Source Release:</strong> <a href="https://github.com/JimKrider/trip-sitter">Trip Sitter (v0.2.0, Apache 2.0)</a> pairs a zero-token Python static gate, channel router, and Markdown section slicer (<code>Key 1</code>, <code>&lt;0.2s</code>) with five context-isolated, model-tiered read-only review channels (<code>Key 2</code>: <code>QUANT</code>, <code>PROOF</code>, <code>DOCS</code>, <code>OPS</code>, <code>SYNC</code>). Caught <code>121</code> deduplicated ship-blocking defects across its first <code>35</code> audits.
     </p>
   </div>
+
   <div class="pillar-box">
-    <div class="pillar-code">SPEC // R&amp;D-002</div>
-    <h3 class="pillar-name">Three-Panel Monitor Curtains</h3>
+    <div class="pillar-code">CAT-02 // Entity Resolution, Crosswalks &amp; Primary-Source Ingestion</div>
+    <h3 class="pillar-name">Crosswalk Registries &amp; Archival Index Tooling</h3>
     <p class="pillar-copy">
-      Overhanging rod assembly with center-bezel crack curtains to neutralize accidental eye contact through the 0.5-inch gap between dual monitors.
+      <strong>Origin in Research:</strong> Both institutional market filings (mapping registrants across <code>CIK</code>, <code>LEI</code>, <code>Series/Class</code>, and <code>CUSIP</code>) and 18th-century genealogy (separating identically named contemporaries across ship lists, tax rolls, and deeds) fail immediately if two entities are merged on fuzzy string similarity alone.
+    </p>
+    <p class="pillar-copy" style="margin-top: 8px;">
+      <strong>Tooling Focus:</strong> Deterministic join-key crosswalk validators, local DuckDB/SQLite FTS5 corpus indexers, and primary-filing/docket parsers extracted into reusable Python CLI utilities as internal pipelines stabilize.
     </p>
   </div>
+
   <div class="pillar-box">
-    <div class="pillar-code">SPEC // R&amp;D-003</div>
-    <h3 class="pillar-name">Indoor "Desk Winkers"</h3>
+    <div class="pillar-code">CAT-03 // Provenance Ledgers, Monograph Publishing &amp; Privacy Gates</div>
+    <h3 class="pillar-name">Citation-Locked Publishing &amp; Redaction Pipelines</h3>
     <p class="pillar-copy">
-      Spring-clip frame shields establishing a forward focus tunnel in open-office seating without ever telling a colleague you are busy.
+      <strong>Origin in Research:</strong> Publishing dense historical dossiers and market-structure ledgers requires preserving exact document vintages (<code>As_Of_Filing_Date</code>), reproducible figures, and automatic masking of living relatives' PII before any static export or cloud sync runs.
+    </p>
+    <p class="pillar-copy" style="margin-top: 8px;">
+      <strong>Tooling Focus:</strong> CommonMark AST-to-monograph builders, <code>SHA-256</code> hash-chained audit ledgers, and automated PII/provenance preflight verifiers.
     </p>
   </div>
 </div>

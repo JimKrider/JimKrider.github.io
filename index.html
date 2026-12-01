@@ -1,38 +1,38 @@
 ---
 layout: layout
-description: "Jim Krider — GTM & Business Operations in Washington, D.C. Operating trajectory, essays on deterministic AI verification (Trip Sitter), primary-source market research (Schedule K), and 14-generation archival data engineering."
+description: "Jim Krider — Systems, primary-source market research (Schedule K), 14-generation archival knowledge graphs, and open-source verification tooling (Trip Sitter) in Washington, D.C."
 ---
 
-<p class="kicker">GTM &amp; Business Operations &middot; Primary-Source Systems</p>
-<h1 class="hero-title">Operating systems for fast-moving teams, primary-source markets, and messy archives.</h1>
+<p class="kicker">Primary-Source Research &middot; Historical Graphs &middot; Open-Source Tooling</p>
+<h1 class="hero-title">Primary-source research, messy historical archives, and the open-source tools built to verify them.</h1>
 <p class="hero-lead">
-  I manage GTM Systems at <strong>Peregrine</strong> in Washington, D.C., where our team builds the operational workflows, CRM architecture, and executive telemetry supporting public safety deployments. Over the past decade across NYC, New Orleans, Lancaster, and D.C., my work has centered on turning ambiguous cross-functional bottlenecks into clean data models and repeatable execution (<a href="{{ '/about/' | relative_url }}">full trajectory &rarr;</a>).
+  I manage GTM Systems at <strong>Peregrine</strong> in Washington, D.C. Outside of work, I spend my evenings and weekends pulling primary documents across two long-running research projects &mdash; <a href="{{ '/research/' | relative_url }}">Schedule K</a> (market structure, institutional filings, and regulatory history) and a <a href="{{ '/archive/' | relative_url }}">14-generation genealogical knowledge graph</a> (<code>1625&ndash;2026</code>) &mdash; and open-sourcing the verification and data tools built along the way.
 </p>
 
 <div class="meta-strip">
   <div>
-    <div class="meta-cell-label">Current Role</div>
-    <div class="meta-cell-val"><a href="{{ '/about/' | relative_url }}">GTM Systems @ Peregrine (D.C.)</a></div>
+    <div class="meta-cell-label">01 / Market Research</div>
+    <div class="meta-cell-val"><a href="{{ '/research/' | relative_url }}">Schedule K &middot; Series 1 (Crypto)</a></div>
   </div>
   <div>
-    <div class="meta-cell-label">Open Source</div>
+    <div class="meta-cell-label">02 / Genealogy &amp; Archive</div>
+    <div class="meta-cell-val"><a href="{{ '/archive/' | relative_url }}">14 Generations &middot; 9.23M Rows</a></div>
+  </div>
+  <div>
+    <div class="meta-cell-label">03 / Open-Source Tooling</div>
     <div class="meta-cell-val"><a href="https://github.com/JimKrider/trip-sitter">Trip Sitter v0.2.0</a></div>
   </div>
   <div>
-    <div class="meta-cell-label">Market Research</div>
-    <div class="meta-cell-val"><a href="{{ '/research/' | relative_url }}">Schedule K (Primary Filings)</a></div>
-  </div>
-  <div>
-    <div class="meta-cell-label">Historical Graph</div>
-    <div class="meta-cell-val"><a href="{{ '/archive/' | relative_url }}">14 Generations &middot; 9.23M Rows</a></div>
+    <div class="meta-cell-label">Location &amp; Day Job</div>
+    <div class="meta-cell-val"><a href="{{ '/about/' | relative_url }}">GTM Systems @ Peregrine (D.C.)</a></div>
   </div>
 </div>
 
 {% assign latest = site.posts.first %}
 {% if latest %}
 <div class="sec-header">
-  <h2 class="sec-title">Featured Essay &amp; Field Note</h2>
-  <span class="sec-num">ESSAY // 001</span>
+  <h2 class="sec-title">Latest Essay &amp; Field Note</h2>
+  <span class="sec-num">WRITING // LATEST</span>
 </div>
 
 <div class="essay-feature">
@@ -51,61 +51,56 @@ description: "Jim Krider — GTM & Business Operations in Washington, D.C. Opera
 {% endif %}
 
 <div class="sec-header">
-  <h2 class="sec-title">Three Connected Tracks</h2>
-  <span class="sec-num">INDEX // 01&ndash;03</span>
+  <h2 class="sec-title">Project Themes &amp; Research Tracks</h2>
+  <span class="sec-num">THEMES // 01&ndash;03</span>
 </div>
 
 <div class="pillars">
   <div class="pillar-box">
-    <div class="pillar-code">01 / Open Source</div>
-    <h3 class="pillar-name"><a href="https://github.com/JimKrider/trip-sitter">Trip Sitter</a></h3>
-    <p class="pillar-copy">Two-Key anti-hallucination engine for specs, codebases, and quantitative models. Zero pip dependencies; <code>121</code> blockers caught across <code>35</code> audits.</p>
-  </div>
-  <div class="pillar-box">
-    <div class="pillar-code">02 / Market Plumbing</div>
+    <div class="pillar-code">01 / Market Structure &amp; Filings</div>
     <h3 class="pillar-name"><a href="{{ '/research/' | relative_url }}">Schedule K</a></h3>
-    <p class="pillar-copy">Independent primary-source research on SEC and global filings, custody mechanics, capital flows, and federal rulemaking.</p>
+    <p class="pillar-copy">Primary-source research on SEC and global filings, custody rails, and rulemaking &mdash; starting with <em>In the Crypt</em> (a 5-part historical review of digital-asset market structure) before rotating to subsequent sectors.</p>
   </div>
   <div class="pillar-box">
-    <div class="pillar-code">03 / Archival Graph</div>
+    <div class="pillar-code">02 / Genealogy &amp; Historical Graph</div>
     <h3 class="pillar-name"><a href="{{ '/archive/' | relative_url }}">1625&ndash;2026 Archive</a></h3>
-    <p class="pillar-copy"><code>45,115</code> digitized PDF pages &amp; <code>9.23M</code> passenger and land-survey rows governed by deterministic Python proof gates.</p>
+    <p class="pillar-copy"><code>45,115</code> digitized archival pages, 19th-century Family Bibles, and <code>9.23M</code> passenger and colonial land-survey rows across <code>14</code> generations of the Krider / Kreider / Crider lines.</p>
+  </div>
+  <div class="pillar-box">
+    <div class="pillar-code">03 / Open-Source Research Tooling</div>
+    <h3 class="pillar-name"><a href="{{ '/projects/' | relative_url }}">Verification &amp; Data Tools</a></h3>
+    <p class="pillar-copy">Standalone Apache-2.0 tools built to solve bottlenecks in Tracks 01 &amp; 02 &mdash; starting with <a href="https://github.com/JimKrider/trip-sitter">Trip Sitter</a> (<code>121</code> blockers caught across <code>35</code> audits).</p>
   </div>
 </div>
 
 <div class="sec-header">
-  <h2 class="sec-title">Operating Trajectory (Summary)</h2>
-  <span class="sec-num">LEDGER // 2016&ndash;2026</span>
+  <h2 class="sec-title">How the Ecosystem Fits Together</h2>
+  <span class="sec-num">FLYWHEEL // ARCHITECTURE</span>
 </div>
 
 <table class="ledger-table">
   <thead>
     <tr>
-      <th>Window</th>
-      <th>Role &amp; Organization</th>
-      <th>Systems &amp; Operating Scope</th>
+      <th>Theme</th>
+      <th>Domain &amp; Primary Sources</th>
+      <th>Engineering Output</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td class="mono">2025 &ndash; Pres.</td>
-      <td><strong>GTM Systems Manager</strong> &middot; Peregrine (D.C.)</td>
-      <td>CRM architecture, cross-functional GTM workflows, and executive telemetry for public safety deployments.</td>
+      <td class="mono">01 / SCHEDULE K</td>
+      <td><strong>Market Plumbing &amp; Regulatory Filings</strong> &middot; Starting with digital-asset market history (<code>1980s&ndash;2026</code>), bankruptcy dockets, ETP rails, and SEC/CFTC/FinCEN notices.</td>
+      <td>Citation-locked essays, sector datasets, and entity crosswalks (<a href="{{ '/research/' | relative_url }}">roadmap &rarr;</a>).</td>
     </tr>
     <tr>
-      <td class="mono">2024 &ndash; 2025</td>
-      <td><strong>Founder</strong> &middot; DataSyntax (Lancaster, PA)</td>
-      <td>Salesforce &amp; HubSpot partner consultancy; custom Apex test frameworks and <code>23+</code> internal TypeScript/React tools.</td>
+      <td class="mono">02 / GENEALOGY</td>
+      <td><strong>Multi-Century Archival Records</strong> &middot; Probate packets, church registers, colonial land warrants (<code>RG-17</code>), passenger manifests, and surname graphs.</td>
+      <td><code>411</code>-person GEDCOM-X graph, <code>9.23M</code>-row local DuckDB/SQL index, and family case studies (<a href="{{ '/archive/' | relative_url }}">archive &rarr;</a>).</td>
     </tr>
     <tr>
-      <td class="mono">2021 &ndash; 2024</td>
-      <td><strong>Technical PM &amp; Sales Ops</strong> &middot; Kicksaw</td>
-      <td><code>40+</code> enterprise CRM, ERP (<code>NetSuite</code>, <code>SAP</code>, <code>Workday</code>), healthcare, and <code>AWS</code>/<code>Azure</code> deployments.</td>
-    </tr>
-    <tr>
-      <td class="mono">2016 &ndash; 2021</td>
-      <td><strong>RevOps, Head of Ops &amp; AE</strong> &middot; Managed by Q, Marqii, Motive</td>
-      <td>Founding NYC SDR cohort &rarr; RevOps (<code>32</code> reps) through WeWork/Eden; 15-person two-shift ops (<code>$3.50</code> to <code>$1.20</code> CPL).</td>
+      <td class="mono">03 / OPEN SOURCE</td>
+      <td><strong>Tools Extracted from Real Research Bottlenecks</strong> &mdash; built whenever AI drift, entity collisions, or provenance gaps slow down Tracks 01 &amp; 02.</td>
+      <td><a href="https://github.com/JimKrider/trip-sitter">Trip Sitter</a> (Two-Key verification) + upcoming ingestion, crosswalk, and publishing tools (<a href="{{ '/projects/' | relative_url }}">all themes &rarr;</a>).</td>
     </tr>
   </tbody>
 </table>

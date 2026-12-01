@@ -63,7 +63,7 @@
     "name": "Jim Krider",
     "alternateName": "James Krider",
     "url": "{{ '/' | absolute_url }}",
-    "jobTitle": "GTM & Business Operations Manager",
+    "jobTitle": "GTM Systems Manager",
     "worksFor": {
       "@type": "Organization",
       "name": "Peregrine"
@@ -78,12 +78,11 @@
       "addressRegion": "DC"
     },
     "knowsAbout": [
-      "Business Operations",
-      "GTM Systems Architecture",
-      "Strategic Initiatives",
-      "AI Verification & Deterministic Grounding",
-      "Market Structure & Primary-Source Research",
-      "Enterprise CRM & ERP Integrations"
+      "GTM & Revenue Systems",
+      "Primary-Source Market Research",
+      "Historical & Genealogical Knowledge Graphs",
+      "Deterministic AI Verification",
+      "Enterprise CRM & ERP Architecture"
     ],
     "sameAs": [
       "https://www.linkedin.com/in/{{ site.linkedin }}/",
@@ -109,11 +108,11 @@
       </div>
       <nav class="masthead-nav" aria-label="Main navigation">
         <a href="{{ '/' | relative_url }}" {% if page.url == "/" or page.url == "/index.html" %}class="active"{% endif %}>Overview</a>
-        <a href="{{ '/about/' | relative_url }}" {% if page.url == "/about/" %}class="active"{% endif %}>Trajectory</a>
         <a href="{{ '/blog/' | relative_url }}" {% if page.url == "/blog/" or page.layout == "post" %}class="active"{% endif %}>Writing</a>
         <a href="{{ '/research/' | relative_url }}" {% if page.url == "/research/" %}class="active"{% endif %}>Schedule K</a>
-        <a href="{{ '/archive/' | relative_url }}" {% if page.url == "/archive/" %}class="active"{% endif %}>1625&ndash;2026 Archive</a>
-        <a href="{{ '/projects/' | relative_url }}" {% if page.url == "/projects/" %}class="active"{% endif %}>Projects &amp; R&amp;D</a>
+        <a href="{{ '/archive/' | relative_url }}" {% if page.url == "/archive/" %}class="active"{% endif %}>Genealogy</a>
+        <a href="{{ '/projects/' | relative_url }}" {% if page.url == "/projects/" %}class="active"{% endif %}>Projects</a>
+        <a href="{{ '/about/' | relative_url }}" {% if page.url == "/about/" %}class="active"{% endif %}>Background</a>
       </nav>
     </header>
 
@@ -124,7 +123,8 @@
     <footer class="site-footer">
       <span class="footer-stamp">{{ site.author }} // {{ site.location }}</span>
       <span>
-        <a href="{{ '/about/' | relative_url }}">Trajectory</a> &middot;
+        <a href="{{ '/projects/' | relative_url }}">Projects</a> &middot;
+        <a href="{{ '/about/' | relative_url }}">Background</a> &middot;
         <a href="{{ '/atom.xml' | relative_url }}">RSS</a> &middot;
         <a href="{{ '/sitemap.xml' | relative_url }}">Sitemap</a> &middot;
         <a href="https://github.com/{{ site.github }}" rel="me">GitHub</a> &middot;

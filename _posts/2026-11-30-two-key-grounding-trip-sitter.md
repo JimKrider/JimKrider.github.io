@@ -3,9 +3,14 @@ layout: post
 title: "Why Same-Context AI Self-Review Fails (And What 35 Two-Key Audits Caught)"
 subtitle: "How pairing a zero-token Python static gate with context-isolated, model-tiered blind reviewers caught 121 ship-blocking defects across 24 engineering and quantitative specs."
 date: 2026-11-30 12:00:00 -0500
-category_label: "Systems & Verification"
+category_label: "03 / Open-Source Tooling"
+track: "open-source"
 reading_time: "6 min read"
 description: "Across 35 real specification and codebase audits, Trip Sitter caught 121 deduplicated blockers that same-window AI self-review missed. Here is the Two-Key architecture and 5-layer token discipline behind it."
+primary_sources:
+  - "JimKrider/trip-sitter v0.2.0 (Apache 2.0) — scripts/grounding_check.py & scripts/telemetry_ledger.py"
+  - "Empirical Audit Ledger — 35 Two-Key /trip-check runs across 24 engineering, governance, and quantitative specifications (194 channel evaluations)"
+  - "Planted-Hallucination Benchmark Suite — examples/flawed_system_spec.md & examples/eval_expected_findings.json"
 tags:
   - AI Verification
   - Systems Engineering

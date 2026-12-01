@@ -8,6 +8,12 @@ layout: layout
       {% if page.category_label %} &middot; {{ page.category_label }}{% endif %}
       {% if page.reading_time %} &middot; {{ page.reading_time }}{% endif %}
     </p>
+    {% if page.series_name %}
+    <div class="series-banner">
+      <span class="series-label">SERIES // {{ page.series_name }}</span>
+      {% if page.series_part %}<span class="series-part">{{ page.series_part }}</span>{% endif %}
+    </div>
+    {% endif %}
     <h1 class="post-title">{{ page.title }}</h1>
     {% if page.subtitle %}
     <p class="post-subtitle">{{ page.subtitle }}</p>
@@ -18,10 +24,24 @@ layout: layout
     {{ content }}
   </div>
 
+  {% if page.primary_sources %}
+  <section class="sources-ledger" aria-label="Primary sources referenced">
+    <div class="sec-header">
+      <h2 class="sec-title">Primary Sources &amp; Artifacts Referenced</h2>
+      <span class="sec-num">PROVENANCE</span>
+    </div>
+    <ul class="sources-list">
+      {% for src in page.primary_sources %}
+      <li>{{ src }}</li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+
   <footer class="post-footer">
     <p>
-      <strong>Jim Krider</strong> &middot; GTM &amp; Business Operations in Washington, D.C.
-      Read more in <a href="{{ '/about/' | relative_url }}">Operating Trajectory</a>, <a href="{{ '/research/' | relative_url }}">Schedule K</a>, or follow via <a href="{{ '/atom.xml' | relative_url }}">RSS</a>, <a href="https://www.linkedin.com/in/{{ site.linkedin }}/">LinkedIn</a>, and <a href="https://github.com/{{ site.github }}">GitHub</a>.
+      <strong>Jim Krider</strong> &middot; Washington, D.C.
+      Explore <a href="{{ '/research/' | relative_url }}">Schedule K</a>, the <a href="{{ '/archive/' | relative_url }}">1625&ndash;2026 Genealogy Archive</a>, and <a href="{{ '/projects/' | relative_url }}">Open-Source Tooling</a>, or subscribe via <a href="{{ '/atom.xml' | relative_url }}">RSS</a>.
     </p>
   </footer>
 </article>
