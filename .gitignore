@@ -15,3 +15,6 @@ Gemfile.lock
 # Trip Sitter local state
 .tripsitter/
 .tripsitter.json
+trip_check_report.md
+trip_drift_report.md
+concepts_brief.md
