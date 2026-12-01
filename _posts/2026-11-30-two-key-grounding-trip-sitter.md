@@ -1,34 +1,34 @@
 ---
 layout: post
-title: "Why Asking an AI to Double-Check Its Own Work Rarely Works"
-subtitle: "Working notes from building Trip Sitter: starting with Google's Elephant-Goldfish workflow, parsing specs like tree-sitter, keeping Cloud and local Antigravity agents on the same skills, and logging every run."
+title: "Building Trip Sitter: Notes from 42 Runs Grounding AI Specs and Code"
+subtitle: "How a riff on Google's Elephant-Goldfish workflow grew into a Python AST claim parser, fresh-context reviewers, and shared skills across Cloud and local Antigravity projects."
 date: 2026-11-30 12:00:00 -0500
 category_label: "Open Source"
 track: "open-source"
 reading_time: "14 min read"
-description: "Working notes from building Trip Sitter (v0.3.0): parsing specs and Python AST ahead of fresh reviewers, syncing skills across Cloud and local Antigravity projects, and logging every audit run."
+description: "A build write-up on Trip Sitter (v0.3.0): evolving from Google's Elephant-Goldfish plugin into a Python AST claim parser, fresh reviewers, and shared Antigravity skills across 42 runs."
 primary_sources:
   - "Dave Rensin, 'Elephants, Goldfish, and the New Golden Age of Software Engineering' & google/elephant-goldfish-model (Apache 2.0)"
   - "Trip Sitter v0.3.0 source, AST claim categorizer, cross-surface sync & telemetry ledger — github.com/JimKrider/trip-sitter"
-  - "Sanitized audit log across 35 runs on 24 engineering and quantitative specs (194 channel checks, As_Of 2026-11-30)"
+  - "Live Trip Sitter telemetry ledger across 42 runs on 26 specs and docs (210 channel checks, As_Of 2026-12-01; 35-run repo snapshot in evals/production_telemetry_summary.json)"
 tags:
   - Open Source
   - Python
   - Software Engineering
 ---
 
-A few months ago, while writing Python pipelines and technical docs for [Schedule K](https://jimkrider.github.io/research/) — a `200M+`-row market and regulatory dataset — and my [1625–2026 genealogy archive](https://jimkrider.github.io/archive/), I kept hitting the same ninety-minute wall in long AI coding sessions.
+Over the past few weeks, while writing Python pipelines and technical docs for [Schedule K](https://jimkrider.github.io/research/) — a `200M+`-row market and regulatory dataset — and my [1625–2026 genealogy archive](https://jimkrider.github.io/archive/), I built **[Trip Sitter](https://github.com/JimKrider/trip-sitter)** (`v0.3.0`, `Apache 2.0`, pure Python `3.9+` standard library) to verify specs, code, and documentation before changes land on `main`.
 
-For the first twenty minutes, a good coding model feels like cheating. Ninety minutes in, once a session spans dozens of files, schemas, and formulas, things start slipping in quiet ways. The model will hand over a clean, confident spec or pull request while:
+The itch started about ninety minutes into long AI coding sessions. For the first twenty minutes, a strong coding model feels like cheating; ninety minutes in, once a session spans dozens of files, schemas, and formulas, quiet bugs start slipping through:
 
 - Inventing a CLI flag (`--verify-sync`) that does not exist in `argparse`,
 - Adding `500ms` of parse time to a `30s` timeout and writing `"530s"` in a summary table,
 - Trusting a client-supplied header across an auth boundary, or
 - Updating a schema in one script while forgetting three manifests and a GitHub Action downstream.
 
-The obvious move is to ask the same chat window to double-check its work before you commit. Almost everyone tries that first. At turn 60, with fifty-nine turns of compromises and half-abandoned ideas still sitting in context, the model mostly reads what it *meant* to write rather than what is sitting on disk.
+Asking the same chat window to review its own draft at turn 60 rarely catches those mistakes — with fifty-nine turns of compromises sitting in context, the model mostly reads what it *meant* to write rather than what is sitting on disk.
 
-This post is not a pitch for a master solution to AI reliability. It is a set of working notes from building **[Trip Sitter](https://github.com/JimKrider/trip-sitter)** (`v0.3.0`, `Apache 2.0`, pure Python `3.9+` standard library) — where the idea started, how the automation grew, how I keep local and cloud agents reading the exact same instructions, and enough detail to either run it on your own repo or build a lighter version yourself.
+This post is a write-up of how I built Trip Sitter and what it has been like using it across **`42` logged runs** so far: how it started from Google's Elephant-Goldfish plugin, how a `tree-sitter` pun turned into a deterministic claim parser, how Cloud and local Antigravity projects stay on the exact same skills, and how each batch of runs has steadily cleaned up the next one.
 
 ## Starting with Elephants, Goldfish, and a copyright problem
 
@@ -78,7 +78,9 @@ Today Trip Sitter ships **seven slash commands** (`<= 8,192 B` per `SKILL.md`, e
 
 Once those commands were running regularly, I wired [`telemetry_ledger.py`](https://github.com/JimKrider/trip-sitter/blob/main/scripts/telemetry_ledger.py) and `--log-run` into `/trip-check` (including `0`-token Key 1 aborts), `/trip-drift`, `/trip-build`, and standalone Key 1 runs. Every pass writes an append-only record locally to `.tripsitter/runs.jsonl`. Across multiple machines or CI, it can also stream runs and benchmark scores (`--append-eval`, with offline replay via `--sync-pending` and zero hardcoded IDs in Git) through an optional [Apps Script Webhook](https://github.com/JimKrider/trip-sitter/blob/main/scripts/trip_sitter_sheet_webhook.gs), the Google Sheets REST v4 API, or Antigravity's `gsheets` CLI into four auto-bootstrapped tabs: `00_Summary_Dashboard`, `Trip_Sitter_Runs`, `Channel_Breakdown`, and `Eval_Calibration` (tracking Recall and False Discovery Rate (`FDR`) against [`planted_hallucinations.json`](https://github.com/JimKrider/trip-sitter/blob/main/evals/planted_hallucinations.json)).
 
-Across my first **`35` logged `/trip-check` runs** on **`24` production specs** (`194` channel checks, published in sanitized form in [`production_telemetry_summary.json`](https://github.com/JimKrider/trip-sitter/blob/main/evals/production_telemetry_summary.json)), the harness caught **`121` deduplicated ship-blocking bugs** and **`170` major issues** — stopping `26` broken drafts before clearing `9` clean releases.
+Across **`42` logged runs** on **`26` specs and docs** (`210` total Key 1 + Key 2 channel checks as of December 1, building on the `35`-run repo snapshot in [`production_telemetry_summary.json`](https://github.com/JimKrider/trip-sitter/blob/main/evals/production_telemetry_summary.json)), the harness has caught **`149` ship-blocking bugs** and **`193` major issues** — stopping `28` `NO-GO` drafts and `3` `REVISE` passes while clearing `11` clean `GO` releases.
+
+What stands out most in the ledger is the improvement curve as catches fed back into the workflow. Across runs `1–21`, drafts averaged **`4.95` blockers per run** (`104` blockers total, with just `3` clean `GO` passes). Across runs `22–42` — once recurring failures moved into Key 1 checks and reusable preflight skills — blockers dropped by more than half to **`2.14` per run** (`45` blockers total, with `8` clean `GO` passes).
 
 My favorite sanity check happened right before tagging `v0.2.0`, when I pointed Trip Sitter at **Trip Sitter's own repository**. My coding session had already written unit tests and declared everything ready to publish. The fresh reviewers came back with **`8` real blockers**:
 
@@ -158,7 +160,7 @@ You do not need my repo to borrow the workflow. Five small building blocks do al
 
 ## What I still want to test next
 
-Thirty-five production audits, the `v0.3.0` AST claim categorizer, Cloud-to-local skill parity, live telemetry streaming, and a `13`-defect calibration fixture ([`planted_hallucinations.json`](https://github.com/JimKrider/trip-sitter/blob/main/evals/planted_hallucinations.json)) are enough to convince me that deterministic pre-parsing plus shared skill feedback catches bugs I used to miss — and nowhere near enough to call the tool finished.
+Forty-two logged runs, the `v0.3.0` AST claim categorizer, Cloud-to-local skill parity, live telemetry streaming, and a `13`-defect calibration fixture ([`planted_hallucinations.json`](https://github.com/JimKrider/trip-sitter/blob/main/evals/planted_hallucinations.json)) are enough to convince me that deterministic pre-parsing plus shared skill feedback steadily cleans up each next run — and nowhere near enough to call the build finished.
 
 Over the next stretch of Schedule K and archive builds, three things sit at the top of my list: expanding `evals/` from single-file specs into messy multi-file refactors, extending Key 1's symbol parser beyond Python `ast` into `TypeScript`, `SQL`, and `Go` contracts, and watching `Eval_Calibration` Recall and `FDR` across both local and cloud runs as more checks move out of prompts and into code.
 
