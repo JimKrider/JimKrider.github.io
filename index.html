@@ -6,13 +6,13 @@ description: "Jim Krider — GTM & Business Operations in Washington, D.C. Opera
 <p class="kicker">GTM &amp; Business Operations &middot; Primary-Source Systems</p>
 <h1 class="hero-title">Operating systems for fast-moving teams, primary-source markets, and messy archives.</h1>
 <p class="hero-lead">
-  I manage GTM Systems at <strong>Peregrine</strong> in Washington, D.C., where our team builds the operational workflows, CRM architecture, and executive telemetry supporting public safety deployments. Over the past decade across NYC, New Orleans, Lancaster, and D.C., my work has centered on turning ambiguous cross-functional bottlenecks into clean data models and repeatable execution (<a href="/about.html">full trajectory &rarr;</a>).
+  I manage GTM Systems at <strong>Peregrine</strong> in Washington, D.C., where our team builds the operational workflows, CRM architecture, and executive telemetry supporting public safety deployments. Over the past decade across NYC, New Orleans, Lancaster, and D.C., my work has centered on turning ambiguous cross-functional bottlenecks into clean data models and repeatable execution (<a href="{{ '/about.html' | relative_url }}">full trajectory &rarr;</a>).
 </p>
 
 <div class="meta-strip">
   <div>
     <div class="meta-cell-label">Current Role</div>
-    <div class="meta-cell-val"><a href="/about.html">GTM Systems @ Peregrine (D.C.)</a></div>
+    <div class="meta-cell-val"><a href="{{ '/about.html' | relative_url }}">GTM Systems @ Peregrine (D.C.)</a></div>
   </div>
   <div>
     <div class="meta-cell-label">Open Source</div>
@@ -20,11 +20,11 @@ description: "Jim Krider — GTM & Business Operations in Washington, D.C. Opera
   </div>
   <div>
     <div class="meta-cell-label">Market Research</div>
-    <div class="meta-cell-val"><a href="/research.html">Schedule K (Primary Filings)</a></div>
+    <div class="meta-cell-val"><a href="{{ '/research.html' | relative_url }}">Schedule K (Primary Filings)</a></div>
   </div>
   <div>
     <div class="meta-cell-label">Historical Graph</div>
-    <div class="meta-cell-val"><a href="/archive.html">14 Generations &middot; 9.23M Rows</a></div>
+    <div class="meta-cell-val"><a href="{{ '/archive.html' | relative_url }}">14 Generations &middot; 9.23M Rows</a></div>
   </div>
 </div>
 
@@ -42,7 +42,7 @@ description: "Jim Krider — GTM & Business Operations in Washington, D.C. Opera
     {% if latest.reading_time %} &middot; {{ latest.reading_time }}{% endif %}
   </div>
   <h3 class="essay-title">
-    <a href="{{ latest.url }}">{{ latest.title }}</a>
+    <a href="{{ latest.url | relative_url }}">{{ latest.title }}</a>
   </h3>
   {% if latest.description %}
   <p class="essay-excerpt">{{ latest.description }}</p>
@@ -63,12 +63,12 @@ description: "Jim Krider — GTM & Business Operations in Washington, D.C. Opera
   </div>
   <div class="pillar-box">
     <div class="pillar-code">02 / Market Plumbing</div>
-    <h3 class="pillar-name"><a href="/research.html">Schedule K</a></h3>
+    <h3 class="pillar-name"><a href="{{ '/research.html' | relative_url }}">Schedule K</a></h3>
     <p class="pillar-copy">Independent primary-source research on SEC and global filings, custody mechanics, capital flows, and federal rulemaking.</p>
   </div>
   <div class="pillar-box">
     <div class="pillar-code">03 / Archival Graph</div>
-    <h3 class="pillar-name"><a href="/archive.html">1625&ndash;2026 Archive</a></h3>
+    <h3 class="pillar-name"><a href="{{ '/archive.html' | relative_url }}">1625&ndash;2026 Archive</a></h3>
     <p class="pillar-copy"><code>45,115</code> digitized PDF pages &amp; <code>9.23M</code> passenger and land-survey rows governed by deterministic Python proof gates.</p>
   </div>
 </div>
