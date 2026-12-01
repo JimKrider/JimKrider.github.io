@@ -7,6 +7,7 @@ author: "Jim Krider"
 location: "Washington, D.C."
 github: "JimKrider"
 linkedin: "jameskrider"
+google_analytics: "" # Paste GA4 Measurement ID (e.g. G-XXXXXXXXXX) to enable gtag.js
 
 markdown: kramdown
 kramdown:
