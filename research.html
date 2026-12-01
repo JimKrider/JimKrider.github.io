@@ -1,26 +1,58 @@
 ---
 layout: layout
 title: "Schedule K"
-description: "Schedule K is a research and data project by Jim Krider built from public filings, court records, and government datasets."
+description: "Schedule K is a market-wide data collection and entity-graph project by Jim Krider spanning SEC filings, macro liquidity, derivatives, power grids, federal spending, and historical datasets."
 ---
 
 <article class="post-article">
   <header class="post-header">
     <h1 class="post-title">Schedule K</h1>
-    <p class="post-subtitle">Digging through public filings, court records, and government datasets to see how markets actually work.</p>
+    <p class="post-subtitle">A personal market-wide data system connecting public filings, macro series, physical infrastructure, and historical archives.</p>
   </header>
 
   <div class="post-body">
     <p>
-      <strong>Schedule K</strong> is where I log the data and writing from a simple habit: whenever a market story gets loud, I try to go look at the actual paper behind it &mdash; SEC filings, bankruptcy dockets, Federal Reserve data, and agency rules &mdash; instead of relying on second-hand summaries.
+      <strong>Schedule K</strong> is an ongoing data-engineering and research system I've been building across the corners of the market I find most interesting. Rather than treating each topic as a one-off spreadsheet, the goal has been to collect and structure a deep, reusable dataset where companies, funds, custodians, regulators, and physical infrastructure all link together cleanly.
     </p>
     <p>
-      Like most things I start pulling a thread on, checking a few filings quickly turned into pulling full datasets and building scripts to see how all the pieces connect. Each series picks one corner of the market, works through what the records show, and then moves on to the next dataset.
+      Under the hood, the database brings together more than 200 million rows of primary records &mdash; spanning 6,126 U.S. ETFs and 5,000+ institutional SEC 13F filers, corporate disclosures, options and derivatives positioning, Federal Reserve liquidity and multi-century macro panels (1789&ndash;2026), federal contract awards, regional power-grid pricing (<code>ERCOT</code>, <code>PJM</code>, <code>MISO</code>), FX regimes, and on-chain wallet clusters &mdash; tied together with deterministic entity crosswalks (<code>CIK</code>, <code>LEI</code>, <code>FIGI</code>, <code>CUSIP</code>, <code>UEI</code>).
+    </p>
+    <p>
+      The essays I publish here are just the surface layer of that work. As major market stories pop up &mdash; or as I finish building out a new slice of the dataset &mdash; I pull from those underlying records to write up what the primary data actually shows.
     </p>
 
-    <h2>Series 1: <em>In the Crypt</em></h2>
+    <h2>What the Dataset Covers</h2>
+
+    <table class="ledger-table">
+      <thead>
+        <tr>
+          <th>Domain</th>
+          <th>Primary Sources &amp; Scope</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>SEC Filings &amp; Fund Ownership</strong></td>
+          <td><code>13F-HR</code>, <code>N-PORT</code>, <code>N-CEN</code>, <code>Form 4</code>, and <code>S-1</code> disclosures across 5,000+ institutional filers, 6,126 U.S. ETFs, fund-of-funds look-through weights, and authorized participant flows.</td>
+        </tr>
+        <tr>
+          <td><strong>Macro, FX &amp; Historical Regimes</strong></td>
+          <td>Federal Reserve balance-sheet liquidity (<code>WALCL</code>, <code>TGA</code>, <code>RRP</code>), H.15 yields, 23 currency pairs, and historical boom-bust, clearinghouse, and press-panic datasets back to 1789.</td>
+        </tr>
+        <tr>
+          <td><strong>Derivatives &amp; Digital Assets</strong></td>
+          <td>Perpetual funding and open interest, CME futures basis, CFTC Commitments of Traders, options gamma exposure (<code>GEX</code>), and labeled on-chain custody clusters.</td>
+        </tr>
+        <tr>
+          <td><strong>Fiscal Outlays &amp; Power Grids</strong></td>
+          <td>Treasury outlays, USAspending federal contract awards, and regional power-grid nodal pricing across <code>ERCOT</code>, <code>PJM</code>, <code>MISO</code>, and <code>CAISO</code>.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>First Writing Series: <em>In the Crypt</em></h2>
     <p>
-      The first five posts trace how crypto got from early e-cash experiments to Wall Street ETFs and federal oversight. Most of what gets written about crypto is just noise about token prices, when the much more interesting story is sitting in the court dockets, bankruptcy filings, and SEC paperwork.
+      The first five public essays on Schedule K walk through the history of crypto markets &mdash; from early e-cash experiments and exchange failures to stablecoin leverage, spot ETFs, and federal oversight &mdash; before moving on to other sectors in the dataset.
     </p>
 
     <table class="ledger-table">
