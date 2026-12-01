@@ -752,6 +752,56 @@ a:hover {
   margin: 0;
 }
 
+/* About Page Intro & Headshot Portrait */
+.about-article {
+  max-width: 980px;
+}
+
+.about-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 264px;
+  gap: 44px;
+  align-items: start;
+  margin-bottom: 12px;
+}
+
+.about-bio p:last-child {
+  margin-bottom: 0;
+}
+
+.about-portrait {
+  margin: 0;
+}
+
+.about-portrait img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+}
+
+.about-portrait-caption {
+  margin-top: 8px;
+  font-family: var(--mono-font);
+  font-size: 0.74rem;
+  color: #475569;
+  text-align: center;
+}
+
+@media (max-width: 760px) {
+  .about-intro {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .about-portrait {
+    max-width: 240px;
+  }
+}
+
 /* Footer */
 .site-footer {
   margin-top: 64px;

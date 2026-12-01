@@ -28,11 +28,14 @@
   <link rel="alternate" type="application/atom+xml" title="{{ site.author }} — Writing & Field Notes" href="{{ '/atom.xml' | absolute_url }}">
 
   <!-- OpenGraph & LinkedIn / X Card Metadata -->
+  {% assign social_image = page.image | default: '/assets/img/jim-krider-herman.jpg' | absolute_url %}
   <meta property="og:site_name" content="{{ site.author }}">
   <meta property="og:title" content="{{ full_title }}">
   <meta property="og:description" content="{{ seo_desc }}">
   <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
   <meta property="og:url" content="{{ site.url }}{{ canonical_path }}">
+  <meta property="og:image" content="{{ social_image }}">
+  <meta property="og:image:alt" content="Jim Krider">
   {% if page.date %}
   <meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}">
   <meta property="article:author" content="https://www.linkedin.com/in/{{ site.linkedin }}/">
@@ -40,6 +43,7 @@
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="{{ full_title }}">
   <meta name="twitter:description" content="{{ seo_desc }}">
+  <meta name="twitter:image" content="{{ social_image }}">
 
   <!-- Structured Data (JSON-LD) for Google Search Entity Graph -->
   {% if page.layout == 'post' %}
@@ -56,6 +60,7 @@
       "@type": "Person",
       "name": "Jim Krider",
       "url": "{{ '/' | absolute_url }}",
+      "image": "{{ '/assets/img/jim-krider-herman.jpg' | absolute_url }}",
       "sameAs": [
         "https://www.linkedin.com/in/{{ site.linkedin }}/",
         "https://github.com/{{ site.github }}"
@@ -71,6 +76,7 @@
     "name": "Jim Krider",
     "alternateName": "James Krider",
     "url": "{{ '/' | absolute_url }}",
+    "image": "{{ '/assets/img/jim-krider-herman.jpg' | absolute_url }}",
     "jobTitle": "GTM Systems Manager",
     "worksFor": {
       "@type": "Organization",
@@ -105,7 +111,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="{{ '/assets/css/site.css?v=6' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/site.css?v=7' | relative_url }}">
 </head>
 <body>
   <div class="page-shell">
