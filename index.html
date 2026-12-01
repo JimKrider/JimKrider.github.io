@@ -56,6 +56,21 @@ description: "Jim Krider — GTM Systems in Washington, D.C. Building market-wid
             <stop offset="0%" stop-color="#BCA097"/>
             <stop offset="100%" stop-color="#E7E0D9"/>
           </linearGradient>
+          <pattern id="sagePlaid" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(8)">
+            <rect width="6" height="6" fill="#B5C892"/>
+            <rect width="6" height="2.4" fill="#88A163" opacity="0.55"/>
+            <rect width="2.4" height="6" fill="#738D50" opacity="0.5"/>
+          </pattern>
+          <linearGradient id="goldBuckle" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#F6E3BE"/>
+            <stop offset="45%" stop-color="#D8B57C"/>
+            <stop offset="100%" stop-color="#AE874D"/>
+          </linearGradient>
+          <radialGradient id="goldBell" cx="36%" cy="34%" r="64%">
+            <stop offset="0%" stop-color="#FFF4DC"/>
+            <stop offset="45%" stop-color="#DFBC84"/>
+            <stop offset="100%" stop-color="#9A733C"/>
+          </radialGradient>
 
           <!-- Clip Card Bottom Rounded Corners for Full-Bleed Desk Ledge -->
           <clipPath id="sceneClip">
@@ -223,6 +238,36 @@ description: "Jim Krider — GTM Systems in Washington, D.C. Building market-wid
                 </g>
               </g>
             </g>
+
+            <!-- Sage-Green Plaid Collar, Engraved Gold 'Herman' Buckle & Hanging Gold Bell (IMG_9444) -->
+            <g id="cat-collar">
+              <!-- Soft Shadow Under Collar Over White Bib -->
+              <path d="M 126 190 Q 180 206 234 190 L 231 203 Q 180 218 129 203 Z" fill="#D5CEC2" opacity="0.55"/>
+              <!-- Sage-Green Woven Gingham Strap Matching His Eyes -->
+              <path d="M 127 187 Q 180 202 233 187 L 230 200 Q 180 215 130 200 Z"
+                    fill="url(#sagePlaid)" stroke="#556B38" stroke-width="1.6" stroke-linejoin="round"/>
+              <!-- Fluffy White Neck Ruff Overlapping Top Edge of Collar (Like IMG_9444) -->
+              <path d="M 134 185 Q 180 196 226 185" fill="none" stroke="#FFFFFF" stroke-width="4.2" stroke-linecap="round"/>
+
+              <!-- Brushed Champagne-Gold Center Buckle Clasp -->
+              <rect x="148" y="191" width="9" height="12" rx="2" fill="url(#goldBuckle)" stroke="#6E5023" stroke-width="1.4"/>
+              <rect x="155" y="189" width="50" height="16.5" rx="3" fill="url(#goldBuckle)" stroke="#6E5023" stroke-width="1.5"/>
+              <line x1="162" y1="190" x2="162" y2="204.5" stroke="#8C6833" stroke-width="1.2"/>
+              <line x1="199" y1="190" x2="199" y2="204.5" stroke="#8C6833" stroke-width="1.2"/>
+              <!-- Engraved 'Herman' Nameplate -->
+              <text x="180.5" y="200.3" text-anchor="middle" font-family="Inter, -apple-system, sans-serif"
+                    font-size="9.4" font-weight="700" letter-spacing="0.01em" fill="#463114">Herman</text>
+
+              <!-- Hanging Gold Jump-Ring & Round Bell -->
+              <g id="cat-bell">
+                <path d="M 211 190 L 211 205" stroke="#7A5928" stroke-width="2.4" stroke-linecap="round"/>
+                <path d="M 211 190 L 211 205" stroke="#F1D9AF" stroke-width="1.1" stroke-linecap="round"/>
+                <circle cx="211" cy="212" r="7.8" fill="url(#goldBell)" stroke="#6E5023" stroke-width="1.4"/>
+                <line x1="204" y1="210.5" x2="218" y2="210.5" stroke="#85612D" stroke-width="1"/>
+                <path d="M 211 212.5 L 211 218.5" stroke="#3B2810" stroke-width="1.8" stroke-linecap="round"/>
+                <circle cx="211" cy="213" r="1.6" fill="#3B2810"/>
+              </g>
+            </g>
           </g>
 
           <!-- Full-Width Warm Oak Desk / Chair Ledge Grounding the Scene -->
@@ -263,8 +308,8 @@ description: "Jim Krider — GTM Systems in Washington, D.C. Building market-wid
       </svg>
     </div>
     <div class="cat-caption">
-      <span id="cat-status-text">Herman (brown tabby) &middot; supervising</span>
-      <span class="cat-hint">click to pet</span>
+      <span id="cat-status-text">status: supervising</span>
+      <span class="cat-hint">click or tap to pet</span>
     </div>
   </div>
 </section>
@@ -347,12 +392,12 @@ description: "Jim Krider — GTM Systems in Washington, D.C. Building market-wid
         pupilL.setAttribute('rx', rx);
         pupilR.setAttribute('rx', rx);
         setLidHeight((10.5 - closeness * 6.5).toFixed(1));
-        if (statusEl) statusEl.textContent = 'Herman (brown tabby) · locked on cursor';
+        if (statusEl) statusEl.textContent = 'status: locked on cursor';
       } else {
         pupilL.setAttribute('rx', '4.3');
         pupilR.setAttribute('rx', '4.3');
         setLidHeight('14');
-        if (statusEl) statusEl.textContent = 'Herman (brown tabby) · supervising';
+        if (statusEl) statusEl.textContent = 'status: supervising';
       }
     }, { passive: true });
 
@@ -366,7 +411,7 @@ description: "Jim Krider — GTM Systems in Washington, D.C. Building market-wid
         pupilL.setAttribute('rx', '3.8');
         pupilR.setAttribute('rx', '3.8');
         setLidHeight('17.5');
-        if (statusEl) statusEl.textContent = 'Herman (brown tabby) · unimpressed';
+        if (statusEl) statusEl.textContent = 'status: unimpressed';
       }
     }, 800);
 
@@ -388,14 +433,14 @@ description: "Jim Krider — GTM Systems in Washington, D.C. Building market-wid
     }
     scheduleBlink();
 
-    // Click or Enter/Space -> happy purring squint + paw knead
+    // Click or Enter/Space -> happy purring squint + paw knead + bell jingle
     function triggerPet() {
       purring = true;
       card.classList.add('is-purring');
       setLidHeight('38');
       happyL.setAttribute('opacity', '1');
       happyR.setAttribute('opacity', '1');
-      if (statusEl) statusEl.textContent = 'Herman (brown tabby) · purring';
+      if (statusEl) statusEl.textContent = 'status: purring';
       if (purrTimer) clearTimeout(purrTimer);
       purrTimer = setTimeout(function () {
         purring = false;
@@ -403,7 +448,7 @@ description: "Jim Krider — GTM Systems in Washington, D.C. Building market-wid
         happyL.setAttribute('opacity', '0');
         happyR.setAttribute('opacity', '0');
         setLidHeight('17.5');
-        if (statusEl) statusEl.textContent = 'Herman (brown tabby) · supervising';
+        if (statusEl) statusEl.textContent = 'status: supervising';
       }, 2400);
     }
 

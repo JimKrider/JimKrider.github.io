@@ -216,17 +216,25 @@ a:hover {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 12px;
   width: 100%;
-  max-width: 350px;
+  max-width: 355px;
   margin-top: 9px;
   padding: 0 4px;
   font-family: var(--mono-font);
   font-size: 0.74rem;
-  color: var(--muted);
+  color: #475569;
+  white-space: nowrap;
 }
 
 .cat-hint {
-  opacity: 0.8;
+  color: #475569;
+}
+
+@keyframes bellJingle {
+  0%, 100% { transform: rotate(0deg); }
+  25% { transform: rotate(-11deg); }
+  75% { transform: rotate(11deg); }
 }
 
 /* Subtle organic idle animations */
@@ -289,6 +297,14 @@ a:hover {
 
 #cat-paw-right {
   transform-origin: 226px 236px;
+}
+
+#cat-bell {
+  transform-origin: 211px 192px;
+}
+
+.cat-card.is-purring #cat-bell {
+  animation: bellJingle 0.28s ease-in-out infinite;
 }
 
 .cat-card.is-purring #cat-head-group {
