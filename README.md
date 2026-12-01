@@ -7,15 +7,16 @@ Minimalist, Google-SEO-indexed Jekyll blog and project hub hosted on GitHub Page
 1. **Scaffold a post**:
    ```bash
    python3 scripts/new_post.py "Your Essay Title" \
-     --category "Primary-Source Research" \
-     --description "One-sentence summary for Google Search and LinkedIn OpenGraph cards."
+     --track schedule-k \
+     --description "One-sentence summary for RSS, Google Search, and post previews."
    ```
-2. **Audit with Trip Sitter (Key 1)**:
+2. **Audit with Trip Sitter (Key 1 + Telemetry Log)**:
    ```bash
-   python3 ../trip-sitter/scripts/grounding_check.py --audit-doc _posts/YYYY-MM-DD-your-essay-title.md
+   python3 ../trip-sitter/scripts/grounding_check.py \
+     --audit-doc _posts/YYYY-MM-DD-your-essay-title.md --log-run
    ```
 3. **Commit & Push (`master`)**:
    ```bash
    git add -A && git commit -m "post: publish <title>" && git push origin master
    ```
-   GitHub Pages builds automatically in ~30 seconds, updating `/sitemap.xml`, `/atom.xml`, and `Person`/`TechArticle` JSON-LD metadata. Then post a `180–220` word native takeaway on LinkedIn with the canonical post URL in the **first comment**.
+   GitHub Pages builds automatically in ~30 seconds, updating `/sitemap.xml`, `/atom.xml`, and `Person`/`TechArticle` JSON-LD metadata. *(Note: Trip Sitter and open-source utilities publish on `jimkrider.github.io` and Hacker News `Show HN` only — never LinkedIn.)*
