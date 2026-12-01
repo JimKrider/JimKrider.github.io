@@ -19,7 +19,7 @@ description: "Jim Krider — GTM Systems in Washington, D.C. Building market-wid
   </div>
 
   <div class="cat-stage">
-    <div class="cat-card" id="desk-cat-card" role="button" tabindex="0" aria-label="Interactive tabby cat — move your cursor or click to pet">
+    <div class="cat-card" id="desk-cat-card" role="button" tabindex="0" aria-label="Herman the brown tabby cat — move your cursor or click to pet">
       <svg class="cat-svg" id="desk-cat-svg" viewBox="0 0 360 300" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
         <defs>
           <!-- Coat & Tawny Fur Gradients Sampled from Photos -->
@@ -263,7 +263,7 @@ description: "Jim Krider — GTM Systems in Washington, D.C. Building market-wid
       </svg>
     </div>
     <div class="cat-caption">
-      <span id="cat-status-text">status: supervising</span>
+      <span id="cat-status-text">Herman (brown tabby) &middot; supervising</span>
       <span class="cat-hint">click to pet</span>
     </div>
   </div>
@@ -347,12 +347,12 @@ description: "Jim Krider — GTM Systems in Washington, D.C. Building market-wid
         pupilL.setAttribute('rx', rx);
         pupilR.setAttribute('rx', rx);
         setLidHeight((10.5 - closeness * 6.5).toFixed(1));
-        if (statusEl) statusEl.textContent = 'status: locked on cursor';
+        if (statusEl) statusEl.textContent = 'Herman (brown tabby) · locked on cursor';
       } else {
         pupilL.setAttribute('rx', '4.3');
         pupilR.setAttribute('rx', '4.3');
         setLidHeight('14');
-        if (statusEl) statusEl.textContent = 'status: supervising';
+        if (statusEl) statusEl.textContent = 'Herman (brown tabby) · supervising';
       }
     }, { passive: true });
 
@@ -366,7 +366,7 @@ description: "Jim Krider — GTM Systems in Washington, D.C. Building market-wid
         pupilL.setAttribute('rx', '3.8');
         pupilR.setAttribute('rx', '3.8');
         setLidHeight('17.5');
-        if (statusEl) statusEl.textContent = 'status: unimpressed';
+        if (statusEl) statusEl.textContent = 'Herman (brown tabby) · unimpressed';
       }
     }, 800);
 
@@ -395,7 +395,7 @@ description: "Jim Krider — GTM Systems in Washington, D.C. Building market-wid
       setLidHeight('38');
       happyL.setAttribute('opacity', '1');
       happyR.setAttribute('opacity', '1');
-      if (statusEl) statusEl.textContent = 'status: purring';
+      if (statusEl) statusEl.textContent = 'Herman (brown tabby) · purring';
       if (purrTimer) clearTimeout(purrTimer);
       purrTimer = setTimeout(function () {
         purring = false;
@@ -403,7 +403,7 @@ description: "Jim Krider — GTM Systems in Washington, D.C. Building market-wid
         happyL.setAttribute('opacity', '0');
         happyR.setAttribute('opacity', '0');
         setLidHeight('17.5');
-        if (statusEl) statusEl.textContent = 'status: supervising';
+        if (statusEl) statusEl.textContent = 'Herman (brown tabby) · supervising';
       }, 2400);
     }
 
