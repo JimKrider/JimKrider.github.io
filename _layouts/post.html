@@ -2,6 +2,14 @@
 layout: layout
 ---
 <article class="post-article">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="{{ '/projects/' | relative_url }}">&larr; Projects &amp; Research</a>
+    {% if page.category_label %}
+    <span class="breadcrumb-sep">/</span>
+    <span>{{ page.category_label }}</span>
+    {% endif %}
+  </nav>
+
   <header class="post-header">
     {% if page.series_name %}
     <div class="series-note">

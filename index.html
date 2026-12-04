@@ -314,25 +314,34 @@ description: "Jim Krider — GTM Systems in Washington, D.C. Building market-wid
   </div>
 </section>
 
-<h2 class="section-heading">Recent Writing</h2>
+<section class="site-section section-split" aria-labelledby="recent-writing-heading">
+  <div class="section-sidebar">
+    <span class="section-kicker">Writing</span>
+    <h2 class="section-title" id="recent-writing-heading">Recent Writing</h2>
+    <p class="section-desc">Field notes from building primary-source datasets, archival pipelines, and verification tools.</p>
+    <a class="section-more" href="{{ '/projects/' | relative_url }}">All projects &amp; essays &rarr;</a>
+  </div>
 
-<ul class="post-list">
-  {% for post in site.posts limit:3 %}
-  <li class="post-item">
-    <div class="essay-meta">
-      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time>
-      {% if post.category_label %} &middot; {{ post.category_label }}{% endif %}
-      {% if post.reading_time %} &middot; {{ post.reading_time }}{% endif %}
-    </div>
-    <h3 class="essay-title">
-      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
-    </h3>
-    {% if post.description %}
-    <p class="essay-excerpt">{{ post.description }}</p>
-    {% endif %}
-  </li>
-  {% endfor %}
-</ul>
+  <div class="section-content">
+    <ul class="post-card-list">
+      {% for post in site.posts limit:3 %}
+      <li class="post-card">
+        <div class="essay-meta">
+          {% if post.category_label %}<span class="meta-pill">{{ post.category_label }}</span>{% endif %}
+          <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time>
+          {% if post.reading_time %} &middot; {{ post.reading_time }}{% endif %}
+        </div>
+        <h3 class="essay-title">
+          <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+        </h3>
+        {% if post.description %}
+        <p class="essay-excerpt">{{ post.description }}</p>
+        {% endif %}
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
 
 <script>
   (function () {

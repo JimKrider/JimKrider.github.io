@@ -4,68 +4,98 @@ title: "Genealogy & Historical Archive (1625–2026)"
 description: "Fourteen generations of Krider, Kreider, and Crider family history built from 45,115 digitized archival pages and 9.23M historical records."
 ---
 
-<article class="post-article">
+<div class="subpage-shell">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="{{ '/projects/' | relative_url }}">&larr; Projects &amp; Research</a>
+    <span class="breadcrumb-sep">/</span>
+    <span>1625&ndash;2026 Genealogy Archive</span>
+  </nav>
+
   <header class="post-header">
+    <span class="section-kicker">Historical Archive</span>
     <h1 class="post-title">The 1625&ndash;2026 Genealogy Archive</h1>
     <p class="post-subtitle">Tracing fourteen generations of the Krider, Kreider, and Crider lines through county probate packets, Family Bibles, and 9.23 million passenger and land records.</p>
   </header>
 
-  <div class="post-body">
+  <section class="prose-lead post-body" aria-label="Overview">
     <p>
       A few years ago I started scanning aging family documents so they wouldn't get lost in a closet. Anyone who has tried doing serious genealogy knows what happens next: one faded handwritten name on an 1840 deed turns into six months of reading county court dockets, church marriage books, and colonial land warrants.
     </p>
     <p>
       Over time, I started treating the archive like a real data-engineering problem &mdash; indexing local historical datasets in SQL and Python, refusing to merge two people just because they shared a spelling in the same county, and keeping page-level citations for every link across <strong>14 generations (1625&ndash;2026)</strong>.
     </p>
+  </section>
 
-    <h2>What Is in the Archive Today</h2>
+  <section class="site-section" aria-labelledby="archive-scale-heading">
+    <div class="section-header-inline">
+      <span class="section-kicker">Collection Scope</span>
+      <h2 class="section-title" id="archive-scale-heading">What Is in the Archive Today</h2>
+    </div>
 
-    <table class="ledger-table">
-      <thead>
-        <tr>
-          <th>Collection</th>
-          <th>Scale</th>
-          <th>Notes</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td><strong>Scanned &amp; Digitized Files</strong></td>
-          <td class="mono">45,115 pages</td>
-          <td>382 searchable archival PDFs plus 1,035 high-resolution photos of 1818, 1867, and 1907 Family Bibles, original deeds, and gravestones (10.29 GB).</td>
-        </tr>
-        <tr>
-          <td><strong>Local Reference Indexes</strong></td>
-          <td class="mono">9.23M rows</td>
-          <td>4.83M German arrival records, 3.44M UK/Irish arrivals, 835K Eastern European arrivals, and 113K Pennsylvania colonial land surveys (<code>RG-17</code>).</td>
-        </tr>
-        <tr>
-          <td><strong>Verified Family Tree</strong></td>
-          <td class="mono">411 people</td>
-          <td>259 direct-line ancestors verified under the Genealogical Proof Standard, with automated scripts masking details for living relatives before anything goes online.</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="table-card">
+      <table class="ledger-table">
+        <thead>
+          <tr>
+            <th>Collection</th>
+            <th>Scale</th>
+            <th>Notes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Scanned &amp; Digitized Files</strong></td>
+            <td class="mono">45,115 pages</td>
+            <td>382 searchable archival PDFs plus 1,035 high-resolution photos of 1818, 1867, and 1907 Family Bibles, original deeds, and gravestones (10.29 GB).</td>
+          </tr>
+          <tr>
+            <td><strong>Local Reference Indexes</strong></td>
+            <td class="mono">9.23M rows</td>
+            <td>4.83M German arrival records, 3.44M UK/Irish arrivals, 835K Eastern European arrivals, and 113K Pennsylvania colonial land surveys (<code>RG-17</code>).</td>
+          </tr>
+          <tr>
+            <td><strong>Verified Family Tree</strong></td>
+            <td class="mono">411 people</td>
+            <td>259 direct-line ancestors verified under the Genealogical Proof Standard, with automated scripts masking details for living relatives before anything goes online.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
 
-    <h2>Two Favorite Stories from the Files</h2>
+  <section class="projects-band" aria-labelledby="stories-heading">
+    <div class="band-header">
+      <div>
+        <span class="section-kicker">From the Files</span>
+        <h2 class="band-title" id="stories-heading">Two Favorite Stories from the Archive</h2>
+      </div>
+    </div>
 
-    <h3>John S. Krider Sr. in Sanford, Florida (1936&ndash;1981)</h3>
-    <p>
-      Growing up, the family story about John S. Krider Sr. was mostly that he had been a minor league pitcher who played at parks like Macon's 1929 Luther Williams Field. When I pulled old city minutes, newspaper archives, and Chamber of Commerce records from Sanford, Florida, baseball turned out to be just how he got to town.
-    </p>
-    <p>
-      After settling in Sanford in 1936, he helped negotiate the 1947 deal that brought the New York Giants' spring training headquarters to Sanford, served as President of the Florida State League, chaired the Seminole County Commission, ran the Chamber of Commerce for 19 years, and spent the late 1960s recruiting manufacturers to rebuild the local economy after Naval Air Station Sanford closed in 1968.
-    </p>
+    <div class="story-grid">
+      <article class="story-card">
+        <div class="theme-label">1936&ndash;1981 &middot; Sanford, Florida</div>
+        <h3 class="story-card-title">John S. Krider Sr. in Sanford, Florida</h3>
+        <p>
+          Growing up, the family story about John S. Krider Sr. was mostly that he had been a minor league pitcher who played at parks like Macon's 1929 Luther Williams Field. When I pulled old city minutes, newspaper archives, and Chamber of Commerce records from Sanford, Florida, baseball turned out to be just how he got to town.
+        </p>
+        <p>
+          After settling in Sanford in 1936, he helped negotiate the 1947 deal that brought the New York Giants' spring training headquarters to Sanford, served as President of the Florida State League, chaired the Seminole County Commission, ran the Chamber of Commerce for 19 years, and spent the late 1960s recruiting manufacturers to rebuild the local economy after Naval Air Station Sanford closed in 1968.
+        </p>
+      </article>
 
-    <h3>Vernon Krider's $10,000 Bet at the 1933 Chicago World's Fair</h3>
-    <p>
-      At the bottom of the Great Depression in 1933, while other nurseries were cutting every expense to survive, Vernon Krider spent $10,000 building a full exhibition garden at the Chicago World's Fair (<em>A Century of Progress</em>). More than 250,000 visitors walked through and signed the guest book &mdash; handing Krider Nurseries a mailing list that turned a small Middlebury, Indiana business into the largest mail-order nursery in the country. The public garden they built back home in Middlebury is still open today.
-    </p>
+      <article class="story-card">
+        <div class="theme-label">1933 &middot; Chicago &amp; Middlebury, Indiana</div>
+        <h3 class="story-card-title">Vernon Krider's $10,000 Bet at the World's Fair</h3>
+        <p>
+          At the bottom of the Great Depression in 1933, while other nurseries were cutting every expense to survive, Vernon Krider spent $10,000 building a full exhibition garden at the Chicago World's Fair (<em>A Century of Progress</em>).
+        </p>
+        <p>
+          More than 250,000 visitors walked through and signed the guest book &mdash; handing Krider Nurseries a mailing list that turned a small Middlebury, Indiana business into the largest mail-order nursery in the country. The public garden they built back home in Middlebury is still open today.
+        </p>
+      </article>
+    </div>
 
-    <blockquote>
-      <p>
-        If we share a branch on the Krider, Kreider, Crider, or Kryder tree &mdash; or if you have old family letters or Bible pages sitting in a drawer &mdash; I'd love to hear from you on <a href="https://www.linkedin.com/in/jameskrider/">LinkedIn</a>.
-      </p>
-    </blockquote>
-  </div>
-</article>
+    <div class="archive-callout">
+      <strong>Share a branch on the tree?</strong> If we connect along the Krider, Kreider, Crider, or Kryder lines &mdash; or if you have old family letters or Bible pages sitting in a drawer &mdash; I'd love to hear from you on <a href="https://www.linkedin.com/in/jameskrider/">LinkedIn</a>.
+    </div>
+  </section>
+</div>

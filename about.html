@@ -4,15 +4,16 @@ title: "About"
 description: "About Jim Krider — GTM Systems Manager at Peregrine in Washington, D.C."
 ---
 
-<article class="post-article about-article">
+<div class="about-page">
   <header class="post-header">
+    <span class="section-kicker">Profile</span>
     <h1 class="post-title">About</h1>
     <p class="post-subtitle">Jim Krider &middot; Washington, D.C.</p>
   </header>
 
-  <div class="post-body">
+  <section class="about-intro-section" aria-label="Biography">
     <div class="about-intro">
-      <div class="about-bio">
+      <div class="about-bio post-body">
         <p>
           I manage GTM Systems at <strong>Peregrine</strong> in Washington, D.C., where our team builds the operational workflows, CRM architecture, and reporting that support the teams selling to public agencies, federal, and commercial organizations.
         </p>
@@ -27,52 +28,82 @@ description: "About Jim Krider — GTM Systems Manager at Peregrine in Washingto
       <figure class="about-portrait">
         <picture>
           <source srcset="{{ '/assets/img/jim-krider-herman.webp' | relative_url }}" type="image/webp">
-          <img src="{{ '/assets/img/jim-krider-herman.jpg' | relative_url }}" alt="Jim Krider holding his cat Herman" width="800" height="800" loading="eager" decoding="async">
+          <img src="{{ '/assets/img/jim-krider-herman.jpg' | relative_url }}" alt="Jim Krider holding his cat Herman" width="800" height="800" loading="eager">
         </picture>
         <figcaption class="about-portrait-caption">With Herman &middot; Washington, D.C.</figcaption>
       </figure>
     </div>
+  </section>
 
-    <h2>Where I've Worked</h2>
+  <section class="site-section section-split" aria-labelledby="work-history-heading">
+    <div class="section-sidebar">
+      <span class="section-kicker">Experience</span>
+      <h2 class="section-title" id="work-history-heading">Where I've Worked</h2>
+      <p class="section-desc">Ten years across GTM systems, revenue operations, CRM/ERP integrations, and early-stage sales.</p>
+    </div>
 
-    <ul class="timeline-list">
-      <li class="timeline-row">
-        <div class="timeline-when">2025 &ndash; Present &middot; Washington, D.C.</div>
-        <div class="timeline-what">GTM Systems Manager &mdash; Peregrine</div>
-        <p class="timeline-notes">GTM systems, CRM architecture, and cross-functional workflows supporting the go-to-market teams selling to public agencies, federal, and commercial organizations.</p>
-      </li>
-      <li class="timeline-row">
-        <div class="timeline-when">2024 &ndash; 2025 &middot; Lancaster, PA</div>
-        <div class="timeline-what">Founder &mdash; DataSyntax</div>
-        <p class="timeline-notes">Salesforce and HubSpot consulting practice focused on CRM architecture, Apex test-data tooling, Flow optimization, and internal TypeScript/React apps.</p>
-      </li>
-      <li class="timeline-row">
-        <div class="timeline-when">2021 &ndash; 2024 &middot; Remote</div>
-        <div class="timeline-what">Technical Project Manager &amp; Sales Ops &mdash; Kicksaw</div>
-        <p class="timeline-notes">Led enterprise CRM, ERP (NetSuite, SAP, Workday), healthcare, and AWS/Azure integration projects across 40+ client deployments.</p>
-      </li>
-      <li class="timeline-row">
-        <div class="timeline-when">2021 &middot; Remote</div>
-        <div class="timeline-what">Head of Operations &mdash; Motive Digital</div>
-        <p class="timeline-notes">Ran a 15-person two-shift data sourcing and enrichment operation.</p>
-      </li>
-      <li class="timeline-row">
-        <div class="timeline-when">2020 &ndash; 2021 &middot; New Orleans, LA</div>
-        <div class="timeline-what">Account Executive &mdash; Marqii</div>
-        <p class="timeline-notes">Full-cycle hospitality SaaS sales &mdash; cold-calling restaurant owners through the peak of COVID.</p>
-      </li>
-      <li class="timeline-row">
-        <div class="timeline-when">2016 &ndash; 2020 &middot; New York, NY</div>
-        <div class="timeline-what">Revenue Operations &amp; Early SDR Cohort &mdash; Managed by Q (WeWork &rarr; Eden)</div>
-        <p class="timeline-notes">Joined Managed by Q's first NYC SDR cohort, helped build Inbound SDR, and ran Revenue Operations through the WeWork and Eden transitions.</p>
-      </li>
-    </ul>
+    <div class="section-content">
+      <ul class="timeline-list">
+        <li class="timeline-card">
+          <div class="timeline-when">2025 &ndash; Present &middot; Washington, D.C.</div>
+          <div class="timeline-what">GTM Systems Manager &mdash; Peregrine</div>
+          <p class="timeline-notes">GTM systems, CRM architecture, and cross-functional workflows supporting the go-to-market teams selling to public agencies, federal, and commercial organizations.</p>
+        </li>
+        <li class="timeline-card">
+          <div class="timeline-when">2024 &ndash; 2025 &middot; Lancaster, PA</div>
+          <div class="timeline-what">Founder &mdash; DataSyntax</div>
+          <p class="timeline-notes">Salesforce and HubSpot consulting practice focused on CRM architecture, Apex test-data tooling, Flow optimization, and internal TypeScript/React apps.</p>
+        </li>
+        <li class="timeline-card">
+          <div class="timeline-when">2021 &ndash; 2024 &middot; Remote</div>
+          <div class="timeline-what">Technical Project Manager &amp; Sales Ops &mdash; Kicksaw</div>
+          <p class="timeline-notes">Led enterprise CRM, ERP (NetSuite, SAP, Workday), healthcare, and AWS/Azure integration projects across 40+ client deployments.</p>
+        </li>
+        <li class="timeline-card">
+          <div class="timeline-when">2021 &middot; Remote</div>
+          <div class="timeline-what">Head of Operations &mdash; Motive Digital</div>
+          <p class="timeline-notes">Ran a 15-person two-shift data sourcing and enrichment operation.</p>
+        </li>
+        <li class="timeline-card">
+          <div class="timeline-when">2020 &ndash; 2021 &middot; New Orleans, LA</div>
+          <div class="timeline-what">Account Executive &mdash; Marqii</div>
+          <p class="timeline-notes">Full-cycle hospitality SaaS sales &mdash; cold-calling restaurant owners through the peak of COVID.</p>
+        </li>
+        <li class="timeline-card">
+          <div class="timeline-when">2016 &ndash; 2020 &middot; New York, NY</div>
+          <div class="timeline-what">Revenue Operations &amp; Early SDR Cohort &mdash; Managed by Q (WeWork &rarr; Eden)</div>
+          <p class="timeline-notes">Joined Managed by Q's first NYC SDR cohort, helped build Inbound SDR, and ran Revenue Operations through the WeWork and Eden transitions.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
 
-    <h2>Elsewhere &amp; Early Roots</h2>
-    <ul>
-      <li><strong>School:</strong> Temple University, Fox School of Business &mdash; B.B.A. in Business Management, Minor in Computer Science (2016).</li>
-      <li><strong>Earlier life:</strong> Volunteer Firefighter at Oakmont Fire Company in Havertown, PA (2008&ndash;2013).</li>
-      <li><strong>Say hi:</strong> <a href="https://www.linkedin.com/in/jameskrider/">LinkedIn</a> or <a href="https://github.com/JimKrider">GitHub</a>.</li>
-    </ul>
-  </div>
-</article>
+  <section class="projects-band roots-band" aria-labelledby="roots-heading">
+    <div class="band-header">
+      <div>
+        <span class="section-kicker">Background</span>
+        <h2 class="band-title" id="roots-heading">Elsewhere &amp; Early Roots</h2>
+      </div>
+    </div>
+
+    <div class="roots-grid">
+      <div class="root-card">
+        <div class="theme-label">School</div>
+        <div class="root-card-title">Temple University</div>
+        <p class="theme-copy">Fox School of Business &mdash; B.B.A. in Business Management, Minor in Computer Science (2016).</p>
+      </div>
+
+      <div class="root-card">
+        <div class="theme-label">Earlier Life</div>
+        <div class="root-card-title">Oakmont Fire Company</div>
+        <p class="theme-copy">Volunteer Firefighter in Havertown, Pennsylvania (2008&ndash;2013).</p>
+      </div>
+
+      <div class="root-card">
+        <div class="theme-label">Say Hi</div>
+        <div class="root-card-title">Elsewhere Online</div>
+        <p class="theme-copy">Reach out on <a href="https://www.linkedin.com/in/jameskrider/">LinkedIn</a> or browse code and verification tools on <a href="https://github.com/JimKrider">GitHub</a>.</p>
+      </div>
+    </div>
+  </section>
+</div>
