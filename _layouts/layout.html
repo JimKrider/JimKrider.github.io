@@ -139,7 +139,7 @@
     <footer class="site-footer">
       <span>{{ site.author }} &middot; {{ site.location }}</span>
       <span>
-        <a href="{{ '/atom.xml' | relative_url }}">RSS</a> &middot;
+        {% if site.substack_url and site.substack_url != "" %}<a href="{{ site.substack_url }}" target="_blank" rel="noopener noreferrer">Substack</a> &middot; {% endif %}<a href="{{ '/atom.xml' | relative_url }}">RSS</a> &middot;
         <a href="https://github.com/{{ site.github }}" rel="me">GitHub</a> &middot;
         <a href="https://www.linkedin.com/in/{{ site.linkedin }}/" rel="me">LinkedIn</a>
       </span>
