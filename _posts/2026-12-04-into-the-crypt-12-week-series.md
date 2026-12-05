@@ -55,23 +55,23 @@ Every entry has a permanent `#anchor` URL (such as [`#term-meme-coins`](https://
 
 ## The 12-Week Publishing Schedule
 
-Rather than dropping a book-length archive all at once, **Into the Crypt** publishes as **12 weekly Friday essays** starting today, **December 4, 2026**—moving chronologically from cryptographic origins through regulation, Wall Street plumbing, sovereign debt, power grids, and what actually moves prices:
+Rather than dropping a book-length archive all at once, **Into the Crypt** publishes as **12 weekly essays**—kicking off with Part 1A live today and releasing every **Monday** starting **December 14, 2026**, moving chronologically from cryptographic origins through regulation, Wall Street plumbing, sovereign debt, power grids, and what actually moves prices:
 
 | Week | Date | Part | Essay Focus |
 | :--- | :--- | :--- | :--- |
 | **Week 1** | 2026-12-04 | **Part 1A (Live)** | [Cryptographic Origins, Bitcoin & The 2021 China Hash-Rate Exodus (1982–2021)](https://jimkrider.github.io/2026/12/04/into-the-crypt-part-1a-origins-and-china-hash-rate-exodus/) |
-| **Week 2** | 2026-12-11 | **Part 1B** | Contagion, Chapter 11 Recoveries & The $13.3B Custody Divide (2014–2026) |
-| **Week 3** | 2026-12-18 | **Part 2A** | The U.S. Federal Rulebook Pivot, OCC Charters & The GENIUS Act (2013–2026) |
-| **Week 4** | 2026-12-25 | **Part 2B** | The 53-Day Rulemaking Blitz, SEC Dockets & Global Banking Corridors (2020–2026) |
-| **Week 5** | 2027-01-01 | **Part 3A** | Spot ETPs, Authorized Participants & The 10-Quarter Form `13F` Ramp (2013–2026) |
-| **Week 6** | 2027-01-08 | **Part 3B** | Corporate Treasuries, $11.55B in M&A & TradFi Market Microstructure (2020–2026) |
-| **Week 7** | 2027-01-15 | **Part 4A** | Foreign Sovereign Debt Runoff & Stablecoins as a $195B Treasury Buyer (2000–2026) |
-| **Week 8** | 2027-01-22 | **Part 4B** | Tokenized Treasuries, Multi-Chain Settlement & Global FX Remittance Rails (2020–2026) |
-| **Week 9** | 2027-01-29 | **Part 5A** | Electricity Inflation, U.S. ISO Queues & The FERC Co-Location Showdown (2017–2026) |
-| **Week 10** | 2027-02-05 | **Part 5B** | The $128.18B AI Compute Lease Pivot & Agentic `x402` Payment Rails (2023–2026) |
-| **Week 11** | 2027-02-12 | **Part 6A** | Crypto Super PACs, VC Token Unlocks, MEV & Consumer Injury (2017–2026) |
-| **Week 12** | 2027-02-19 | **Part 6B** | Macro Correlations, 3,212 Days of Fear & What Actually Moves Prices (2017–2026) |
+| **Week 2** | 2026-12-14 | **Part 1B** | Contagion, Chapter 11 Recoveries & The $13.3B Custody Divide (2014–2026) |
+| **Week 3** | 2026-12-21 | **Part 2A** | The U.S. Federal Rulebook Pivot, OCC Charters & The GENIUS Act (2013–2026) |
+| **Week 4** | 2026-12-28 | **Part 2B** | The 53-Day Rulemaking Blitz, SEC Dockets & Global Banking Corridors (2020–2026) |
+| **Week 5** | 2027-01-04 | **Part 3A** | Spot ETPs, Authorized Participants & The 10-Quarter Form `13F` Ramp (2013–2026) |
+| **Week 6** | 2027-01-11 | **Part 3B** | Corporate Treasuries, $11.55B in M&A & TradFi Market Microstructure (2020–2026) |
+| **Week 7** | 2027-01-18 | **Part 4A** | Foreign Sovereign Debt Runoff & Stablecoins as a $195B Treasury Buyer (2000–2026) |
+| **Week 8** | 2027-01-25 | **Part 4B** | Tokenized Treasuries, Multi-Chain Settlement & Global FX Remittance Rails (2020–2026) |
+| **Week 9** | 2027-02-01 | **Part 5A** | Electricity Inflation, U.S. ISO Queues & The FERC Co-Location Showdown (2017–2026) |
+| **Week 10** | 2027-02-08 | **Part 5B** | The $128.18B AI Compute Lease Pivot & Agentic `x402` Payment Rails (2023–2026) |
+| **Week 11** | 2027-02-15 | **Part 6A** | Crypto Super PACs, VC Token Unlocks, MEV & Consumer Injury (2017–2026) |
+| **Week 12** | 2027-02-22 | **Part 6B** | Macro Correlations, 3,212 Days of Fear & What Actually Moves Prices (2017–2026) |
 
 ## Where to Start
 
-Start reading [**Part 1A: Cryptographic Origins, Bitcoin & The 2021 China Hash-Rate Exodus**](https://jimkrider.github.io/2026/12/04/into-the-crypt-part-1a-origins-and-china-hash-rate-exodus/) today, or explore the live [**Series Hub & Master Index**](https://jimkrider.github.io/into-the-crypt/) to search any term, person, protocol, or docket. Part 1B drops next Friday, **December 11, 2026**.
+Start reading [**Part 1A: Cryptographic Origins, Bitcoin & The 2021 China Hash-Rate Exodus**](https://jimkrider.github.io/2026/12/04/into-the-crypt-part-1a-origins-and-china-hash-rate-exodus/) today, or explore the live [**Series Hub & Master Index**](https://jimkrider.github.io/into-the-crypt/) to search any term, person, protocol, or docket. Part 1B drops **Monday, December 14, 2026**.
