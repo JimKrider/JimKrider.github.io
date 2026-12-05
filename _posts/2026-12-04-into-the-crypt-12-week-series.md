@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Into the Crypt: From Meme Coins to Market Structure (12-Week Series & Master Index)"
-subtitle: "What started in August as a project to understand meme-coin order flow turned into a 12-week primary-source investigation of crypto's plumbing—from 1982 cryptography to Wall Street ETFs, U.S. Treasuries, and power grids."
+subtitle: "How an August meme-coin project turned into a 12-week primary-source investigation of crypto's plumbing."
 date: 2026-12-04 16:00:00 -0500
 series_name: "Into the Crypt"
 series_part: "Series Roadmap & Master Index"

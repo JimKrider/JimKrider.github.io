@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Into the Crypt — Part 1A: Cryptographic Origins, Bitcoin & The 2021 China Hash-Rate Exodus"
-subtitle: "The NSA's 1996 electronic-cash audit, Bitcoin's 2010 overflow rollback, GitHub's 37.1x infrastructure ratio, Tether's 27.6% CFTC reserve order, and China's 44-day hash-rate exodus."
+subtitle: "From the 1996 NSA cash audit and Bitcoin's 2010 bug to Tether's CFTC order and China's hash-rate exodus."
 date: 2026-12-04 17:30:00 -0500
 series_name: "Into the Crypt"
 series_part: "Week 1 · Part 1A (1982–2021)"
