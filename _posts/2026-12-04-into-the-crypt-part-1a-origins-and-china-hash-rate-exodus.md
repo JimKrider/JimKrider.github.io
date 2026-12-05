@@ -130,6 +130,8 @@ Traders adopted `USDt` rapidly as the dollar rail between offshore venues, but t
 - **`27.6%` Reserve Coverage (`218` of `791` Days):** Across the `26`-month sample period from September 2, 2016 through November 1, 2018 (`791` calendar days), Tether held sufficient fiat reserves in its own bank accounts to back circulating `USDt` tokens on only **`218` days**—leaving **`573` days** below circulating supply.
 - **Bitfinex Commingling & Undisclosed Paper:** The CFTC order recorded large inter-company transfers with affiliated exchange Bitfinex—including **`$382,064,782`** transferred on September 15, 2017 and **`$625.0M`** transferred in November 2018—alongside undisclosed commercial-paper holdings and the absence of a completed financial-statement audit during the review window.
 
+![Inside CFTC Docket No. 22-04: Tether's 791-Day Fiat Reserve Audit (Sept. 2, 2016 – Nov. 1, 2018)](https://jimkrider.github.io/assets/img/into-the-crypt-1a-tether-cftc-audit.svg)
+
 That 2021 enforcement order is the direct historical bridge to Volume 4 of this series: it explains why Tether later shifted aggressively into short-dated U.S. Treasury bills (`$132.4B`), why Circle placed `$62.5B` inside BlackRock's SEC-registered `USDXX` money-market fund, and why Congress wrote 1:1 High-Quality Liquid Asset (`HQLA`) mandates into the 2025 `GENIUS Act`.
 
 ### Beyond Bitcoin Payments: Alternative Chains, Ethereum & *The DAO* (`2013–2016`)
