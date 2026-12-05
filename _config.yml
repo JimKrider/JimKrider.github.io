@@ -20,6 +20,11 @@ kramdown:
 permalink: /:year/:month/:day/:title/
 timezone: America/New_York
 
+collections:
+  reference:
+    output: true
+    permalink: /into-the-crypt/reference/:name/
+
 exclude:
   - vendor
   - README.md

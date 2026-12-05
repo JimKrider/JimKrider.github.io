@@ -11,6 +11,14 @@ layout: null
     <priority>0.8</priority>
   </url>
   {% endfor %}
+  {% for doc in site.reference %}
+  <url>
+    <loc>{{ doc.url | absolute_url }}</loc>
+    <lastmod>{{ doc.last_modified_at | default: site.time | date_to_xmlschema }}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  {% endfor %}
   {% for page in site.html_pages %}
   {% unless page.url contains '404' or page.url contains 'google' or page.sitemap == false %}
   <url>

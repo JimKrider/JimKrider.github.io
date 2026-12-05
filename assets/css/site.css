@@ -1704,3 +1704,63 @@ button:focus-visible,
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+
+/* ==========================================================================
+   Reference Dossier Metadata Box & Master Index Dossier Links
+   ========================================================================== */
+.reference-meta-box {
+  margin: 0 0 30px;
+  padding: 20px 24px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--rule-strong);
+  border-radius: 10px;
+}
+
+.reference-meta-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px 24px;
+  margin: 0;
+}
+
+.reference-meta-item dt {
+  font-family: var(--mono-font);
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--muted);
+  margin: 0 0 4px;
+}
+
+.reference-meta-item dd {
+  font-size: 0.9rem;
+  line-height: 1.48;
+  color: var(--ink);
+  margin: 0;
+}
+
+.dossier-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-family: var(--mono-font);
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--link);
+  text-decoration: none;
+  margin-top: 8px;
+}
+
+.dossier-link:hover {
+  color: var(--link-hover);
+  text-decoration: underline;
+}
+
+.index-compact-table .dossier-link {
+  display: inline-block;
+  margin-top: 5px;
+  font-size: 0.74rem;
+}
+
