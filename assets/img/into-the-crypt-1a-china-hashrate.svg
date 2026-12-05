@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 430" role="img" aria-labelledby="chart-title chart-desc">
+  <title id="chart-title">Bitcoin Network Hash Rate Across China's 2021 Ban and Post-Migration Scale (EH/s)</title>
+  <desc id="chart-desc">Bar chart showing Bitcoin hash rate at five verified milestones: 155.27 EH/s on Apr 14 2021, 155.63 EH/s on May 19 2021, 89.18 EH/s trough on Jul 2 2021 (-42.7%), 139.77 EH/s on Sep 24 2021 (+56.7% off trough), and 1,052.23 EH/s on Nov 18 2026 (+1,080% above July 2021 trough).</desc>
+  <rect width="880" height="430" fill="#FFFFFF" rx="8"/>
+  <rect x="1" y="1" width="878" height="428" fill="none" stroke="#E2E8F0" stroke-width="1" rx="8"/>
+
+  <!-- Header -->
+  <text x="36" y="40" font-family="Newsreader, Georgia, serif" font-size="20" font-weight="600" fill="#0F172A">Bitcoin Hash Rate Across China's 2021 Ban &amp; U.S. Grid Migration</text>
+  <text x="36" y="62" font-family="Inter, -apple-system, sans-serif" font-size="12.5" fill="#475569">Verified network hash rate benchmarks in exahashes per second (EH/s), April 2021 – November 2026</text>
+
+  <!-- Horizontal Gridlines (y=320 is 0 EH/s, y=100 is 1100 EH/s => 0.2 px per EH/s) -->
+  <g stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4 4">
+    <line x1="78" y1="280" x2="844" y2="280"/>
+    <line x1="78" y1="240" x2="844" y2="240"/>
+    <line x1="78" y1="200" x2="844" y2="200"/>
+    <line x1="78" y1="160" x2="844" y2="160"/>
+    <line x1="78" y1="120" x2="844" y2="120"/>
+  </g>
+  <line x1="78" y1="320" x2="844" y2="320" stroke="#94A3B8" stroke-width="1.5"/>
+
+  <!-- Y-axis Labels -->
+  <g font-family="JetBrains Mono, monospace" font-size="11" fill="#475569" text-anchor="end">
+    <text x="68" y="324">0</text>
+    <text x="68" y="284">200</text>
+    <text x="68" y="244">400</text>
+    <text x="68" y="204">600</text>
+    <text x="68" y="164">800</text>
+    <text x="68" y="124">1,000</text>
+  </g>
+  <text x="22" y="218" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#475569" transform="rotate(-90 22 218)" text-anchor="middle">Hash Rate (EH/s)</text>
+
+  <!-- Bars (scale: h = val * 0.2, y = 320 - h) -->
+  <!-- 1. Apr 14, 2021: 155.27 => h=31.05, y=288.95 -->
+  <rect x="116" y="289" width="84" height="31" fill="#1B365D" rx="3"/>
+  <text x="158" y="278" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">155.27</text>
+  <g font-family="Inter, sans-serif" font-size="11.5" fill="#1E293B" text-anchor="middle">
+    <text x="158" y="342" font-weight="600">Apr 14, 2021</text>
+    <text x="158" y="358" fill="#475569" font-size="10.5">Pre-Crackdown High</text>
+  </g>
+
+  <!-- 2. May 19, 2021: 155.63 => h=31.13, y=288.87 -->
+  <rect x="266" y="289" width="84" height="31" fill="#1B365D" rx="3"/>
+  <text x="308" y="278" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">155.63</text>
+  <g font-family="Inter, sans-serif" font-size="11.5" fill="#1E293B" text-anchor="middle">
+    <text x="308" y="342" font-weight="600">May 19, 2021</text>
+    <text x="308" y="358" fill="#475569" font-size="10.5">State Council FSDC</text>
+  </g>
+
+  <!-- 3. Jul 2, 2021: 89.18 => h=17.84, y=302.16 -->
+  <rect x="416" y="302" width="84" height="18" fill="#B91C1C" rx="3"/>
+  <text x="458" y="276" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700" fill="#991B1B" text-anchor="middle">89.18</text>
+  <text x="458" y="292" font-family="Inter, sans-serif" font-size="10.5" font-weight="600" fill="#991B1B" text-anchor="middle">-42.7% in 44 days</text>
+  <g font-family="Inter, sans-serif" font-size="11.5" fill="#1E293B" text-anchor="middle">
+    <text x="458" y="342" font-weight="600">Jul 2, 2021</text>
+    <text x="458" y="358" fill="#475569" font-size="10.5">Provincial Cutoff Trough</text>
+  </g>
+
+  <!-- 4. Sep 24, 2021: 139.77 => h=27.95, y=292.05 -->
+  <rect x="566" y="292" width="84" height="28" fill="#2B5B84" rx="3"/>
+  <text x="608" y="266" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">139.77</text>
+  <text x="608" y="282" font-family="Inter, sans-serif" font-size="10.5" font-weight="600" fill="#2B5B84" text-anchor="middle">+56.7% off trough</text>
+  <g font-family="Inter, sans-serif" font-size="11.5" fill="#1E293B" text-anchor="middle">
+    <text x="608" y="342" font-weight="600">Sep 24, 2021</text>
+    <text x="608" y="358" fill="#475569" font-size="10.5">PBoC YinFa 237 Ban</text>
+  </g>
+
+  <!-- 5. Nov 18, 2026: 1052.23 => h=210.45, y=109.55 -->
+  <rect x="716" y="110" width="84" height="210" fill="#0F4C5C" rx="3"/>
+  <text x="758" y="88" font-family="JetBrains Mono, monospace" font-size="12.5" font-weight="700" fill="#0F172A" text-anchor="middle">1,052.23</text>
+  <text x="758" y="103" font-family="Inter, sans-serif" font-size="10.5" font-weight="600" fill="#0F4C5C" text-anchor="middle">+1,080% vs Jul 2021</text>
+  <g font-family="Inter, sans-serif" font-size="11.5" fill="#1E293B" text-anchor="middle">
+    <text x="758" y="342" font-weight="600">Nov 18, 2026</text>
+    <text x="758" y="358" fill="#475569" font-size="10.5">Post-Migration Benchmark</text>
+  </g>
+
+  <!-- Footer Source -->
+  <text x="36" y="405" font-family="Inter, -apple-system, sans-serif" font-size="10.5" font-style="italic" fill="#64748B">Source: Schedule K on-chain ledger benchmarks (Apr. 2021 – Nov. 2026) and PBoC Circular YinFa [2021] No. 237.</text>
+</svg>
