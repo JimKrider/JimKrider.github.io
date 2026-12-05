@@ -1709,36 +1709,60 @@ button:focus-visible,
    Reference Dossier Metadata Box & Master Index Dossier Links
    ========================================================================== */
 .reference-meta-box {
-  margin: 0 0 30px;
-  padding: 20px 24px;
-  background: var(--surface);
+  margin: 0 0 32px;
+  background: #ffffff;
   border: 1px solid var(--border);
   border-left: 4px solid var(--rule-strong);
   border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
 }
 
 .reference-meta-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 14px 24px;
+  display: block;
   margin: 0;
+}
+
+.reference-meta-item {
+  display: grid;
+  grid-template-columns: 220px minmax(0, 1fr);
+  gap: 12px 24px;
+  align-items: baseline;
+  padding: 13px 22px;
+  border-bottom: 1px solid var(--surface-alt);
+}
+
+.reference-meta-item:nth-child(even) {
+  background: var(--surface);
+}
+
+.reference-meta-item:last-child {
+  border-bottom: none;
 }
 
 .reference-meta-item dt {
   font-family: var(--mono-font);
-  font-size: 0.72rem;
+  font-size: 0.74rem;
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.05em;
   color: var(--muted);
-  margin: 0 0 4px;
+  margin: 0;
 }
 
 .reference-meta-item dd {
-  font-size: 0.9rem;
-  line-height: 1.48;
+  font-size: 0.93rem;
+  line-height: 1.54;
   color: var(--ink);
   margin: 0;
+}
+
+@media (max-width: 720px) {
+  .reference-meta-item {
+    grid-template-columns: 1fr;
+    gap: 4px;
+    padding: 12px 16px;
+  }
 }
 
 .dossier-link {
