@@ -876,8 +876,10 @@ button:focus-visible,
   font-size: 0.85rem;
 }
 
-.post-body td:first-child {
-  min-width: 118px;
+.post-article .post-body td:first-child,
+.nowrap-cell {
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
 }
 
 .post-body tbody tr:nth-child(even),
