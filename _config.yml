@@ -7,6 +7,9 @@ author: "Jim Krider"
 location: "Washington, D.C."
 github: "JimKrider"
 linkedin: "jameskrider"
+# Set substack_url (e.g. "https://schedulek.substack.com") to activate direct Substack subscribe buttons site-wide
+substack_url: ""
+substack_name: "Schedule K on Substack"
 google_tag_id: "GTM-WF6MNVM7" # Bound to GA4 destination G-ED1T5QQBNN
 
 markdown: kramdown
