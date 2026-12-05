@@ -24,7 +24,7 @@ Seven years before the CFTC order, on October 6, 2014, Tether Limited (originall
 
 That promise solved a real operational problem. After Mt. Gox halted withdrawals on February 24, 2014 and filed for bankruptcy in Tokyo four days later (850,000 BTC lost), offshore crypto exchanges struggled to maintain stable correspondent dollar banking rails. A bearer-style tokenized dollar allowed traders to move quote liquidity between venues without waiting on SWIFT wires. The catch was counterparty trust: unlike Bitcoin's public `UTXO` ledger, where anyone running a node can verify total supply against the 21,000,000 BTC cap, a fiat-backed stablecoin depends entirely on off-chain bank balances matching on-chain token issuance.
 
-## 2. The 791-Day Reserve Audit (`Sept. 2, 2016 – Nov. 1, 2018`)
+## 2. The 791-Day Reserve Audit (Sept. 2, 2016 – Nov. 1, 2018)
 
 In `CFTC Docket No. 22-04`, the Commission examined Tether's public representations that every `USDt` token was backed 1-to-1 by U.S. dollars held in Tether's own bank accounts, alongside its representations regarding regular professional audits. Across a **26-month sample window spanning 791 calendar days from September 2, 2016 through November 1, 2018**, the CFTC compared Tether's circulating `USDt` supply against the fiat currency actually held in Tether's own bank accounts.
 

@@ -28,8 +28,6 @@ Three NSA cryptographers—[Laurie Law, Susan Sabett, and Jerry Solinas](https:/
 
 When you skim past those early papers and court orders, crypto looks like a random series of speculative bubbles. When you actually read the primary records, a much clearer story emerges. Across four decades—from 1982 cryptography to 2021 mining bans, Wall Street ETFs, and $195B in stablecoin Treasury reserves—the industry has been wrestling with one stubborn engineering problem: **how to settle value digitally without creating a central choke point that gets hacked, runs out of reserves, or gets shut down by a single order.**
 
----
-
 ## 1. Before Bitcoin: Blind Signatures, Bankruptcies & The 1996 NSA Audit (1982–2013)
 
 Most histories of crypto start in 2008. That skips twenty-six years of foundational work—including five of the eight papers Satoshi Nakamoto explicitly cited in the footnotes of the Bitcoin whitepaper.
@@ -72,8 +70,6 @@ Finally came the systemic failure mode that echoed forward into the 2010s and 20
 Real-world companies proved the commercial and legal flip side of the same vulnerability. `DigiCash Inc.` burned through its capital and filed Chapter 11 bankruptcy in September 1998. `e-gold Ltd.` and its directors pleaded guilty to unlicensed money transmission in July 2008 (`D.D.C. No. 1:07-cr-00109`). And `Liberty Reserve S.A.` was dismantled in May 2013 through an S.D.N.Y. indictment (`No. 1:13-cr-00368`, alleging `$6B+` in illicit volume) and a FinCEN USA PATRIOT Act Section 311 finding (`31 CFR 1010.659`).
 
 Every centralized digital-cash system either ran out of money, got compromised at the key layer, or got shut down by a single enforcement order. That was the exact wall sitting in front of [Satoshi Nakamoto](https://jimkrider.github.io/into-the-crypt/#person-satoshi-nakamoto) in the autumn of 2008.
-
----
 
 ## 2. Forty-Six Days After Lehman: Bitcoin, the 184-Billion-Coin Bug & The Open-Source Stack (2008–2016)
 
@@ -120,8 +116,6 @@ Underneath those totals sits a core production stack of 42 flagship repositories
 | 2021-09-08 | `foundry-rs/foundry` & `crytic/slither` | Rust / Python | 10,769 | Production smart-contract test suite (10,769 stars) and static analyzer (6,421 stars). |
 | 2023-02-01 | `base/node` | Shell / Go | 68,267 | Leading Ethereum L2 node powering USDC settlement and `x402` machine payments. |
 
----
-
 ## 3. When Custody & Code Meet the Real World: Mt. Gox, Tether & Ethereum (2013–2017)
 
 Bitcoin removed the central mint, which solved one problem and immediately exposed three others: ordinary users still needed exchanges to buy and sell coins, offshore traders needed a dollar-denominated balance that could move without bank wires, and developers wanted programmable contracts beyond Bitcoin's narrow UTXO script. Between 2014 and 2016, the market built all three layers—and ran straight back into the custodial and governance risks the NSA had warned about in 1996.
@@ -134,13 +128,11 @@ On February 24, 2014, Mt. Gox halted customer withdrawals. Four days later, on F
 
 Bitcoin's base ledger never missed a block. The failure was uninsured hot-wallet custody inside a centralized exchange—a live demonstration of the NSA's 1996 signing-key warning.
 
-### Then Came the Offshore Dollar Workaround: Tether & CFTC `Docket No. 22-04` (2014–2021)
+### Then Came the Offshore Dollar Workaround: Tether & CFTC Docket No. 22-04 (2014–2021)
 
 Mt. Gox's collapse made traditional banks even more reluctant to wire dollars in and out of crypto exchanges. Eight months later, in October 2014, [Tether Limited](https://jimkrider.github.io/into-the-crypt/#org-tether-usdt) (originally *Realcoin*, authored by [Brock Pierce, Reeve Collins, and Craig Sellars](https://jimkrider.github.io/into-the-crypt/#person-brock-pierce-reeve-collins-craig-sellars)) offered a workaround: *Tether: Fiat Currencies on the Bitcoin Blockchain*, launched on Bitcoin's Omni Layer with a promise of tokens backed 1-to-1 by audited fiat reserves.
 
 Traders adopted `USDt` rapidly as the dollar rail between offshore venues, but the reserve promise did not hold up under regulatory scrutiny. On October 15, 2021, the CFTC issued its administrative settlement order in *In re Tether Holdings Limited* ([CFTC Docket No. 22-04](https://jimkrider.github.io/into-the-crypt/reference/cftc-tether-docket-22-04/)), imposing a **$41.0M civil monetary penalty**.
-
-![Tether's 791-Day Fiat Reserve Audit (CFTC Docket No. 22-04)](https://jimkrider.github.io/assets/img/into-the-crypt-1a-tether-cftc-audit.svg)
 
 The order documented two core facts about what actually sat behind `USDt` during its formative growth phase:
 
@@ -159,9 +151,7 @@ On November 19, 2015, [Fabian Vogelsteller](https://jimkrider.github.io/into-the
 
 Smart-contract composability produced its first major governance test almost immediately. On June 17, 2016, an attacker exploited a recursive reentrancy bug in *The DAO*, draining **`3.6M ETH`** (~$60M at the time). At `Block 1,920,000`, the majority of node operators executed a state-reversing hard fork to return the funds, permanently splitting [Ethereum (`ETH`)](https://jimkrider.github.io/into-the-crypt/#org-ethereum-eth) from [Ethereum Classic (`ETC`)](https://jimkrider.github.io/into-the-crypt/#org-ethereum-classic-etc) and proving that even "immutable" smart-contract platforms rely on social consensus when catastrophic code bugs hit.
 
----
-
-## 4. China Pulls the Plug: `YinFa [2021] No. 237` and the 44-Day Hash-Rate Exodus (2013–2021)
+## 4. China Pulls the Plug: YinFa [2021] No. 237 and the 44-Day Hash-Rate Exodus (2013–2021)
 
 For most of Bitcoin's first decade, the physical compute securing the network sat overwhelmingly inside mainland China. Mining operators built megawatt-scale facilities next to seasonal hydroelectric dams in Sichuan and Yunnan during the wet summer months, then trucked racks of ASICs north to coal-fired baseload grids in Xinjiang and Inner Mongolia for the winter.
 
@@ -171,7 +161,7 @@ Beijing dismantled that dominance in three deliberate stages ([Read Full Referen
 2. **Stage 2 — ICO & Domestic Exchange Shutdown (Sept. 4, 2017):** Seven Chinese ministries banned Initial Coin Offerings (`ICOs`) and shut down domestic RMB-to-crypto exchanges, pushing spot trading onto offshore venues and stablecoin rails.
 3. **Stage 3 — Provincial Power Cutoffs & 10-Agency Total Ban (`May–Sept. 2021`):** On May 21, 2021, China's State Council Financial Stability and Development Committee (`FSDC`) ordered provincial authorities to crack down on Bitcoin mining and trading. Four months later, on September 24, 2021, the People's Bank of China and nine ministries and judicial authorities (`CAC`, `SPC`, `SPP`, `MIIT`, `MPS`, `SAMR`, `CBIRC`, `CSRC`, and `SAFE`) issued [**Circular `YinFa [2021] No. 237`**](https://jimkrider.github.io/into-the-crypt/#law-china-pboc-notice-yinfa-2021-no-237), paired with the National Development and Reform Commission (`NDRC`) industrial mining elimination order (`FaGaiYunXing [2021] No. 1283`). Every domestic crypto transaction, offshore exchange service offered online to mainland residents, and provincial mining power allocation became illegal.
 
-### Inside the 44-Day Physical Shock (`Apr. – Nov. 2021`)
+### Inside the 44-Day Physical Shock (Apr. – Nov. 2021)
 
 Between mid-May and early July 2021, provincial grid operators across Sichuan, Xinjiang, Inner Mongolia, and Yunnan cut power to industrial mining farms almost simultaneously. Hundreds of thousands of ASIC machines were unplugged, crated, and loaded onto cargo flights and container ships bound for North America and Central Asia.
 
@@ -188,8 +178,6 @@ The on-chain tape across that seven-month window captures both the shock and the
 Two structural consequences stand out from that seven-month window. First, Bitcoin absorbed a -42.7% compute shock without halting a single block. Its difficulty adjustment stepped down automatically, keeping the ledger running while fleets re-energized on [ERCOT](https://jimkrider.github.io/into-the-crypt/#org-ercot-pjm-miso-caiso-nyiso) in Texas, `PJM` in Pennsylvania and Ohio, Canada, and Central Asia. By the time Beijing published `YinFa [2021] No. 237` on September 24, 56.7% of the lost hash rate was already back online outside China—setting up the North American buildout that eventually pushed global hash rate past 1,052.23 EH/s (1.05 ZH/s) in November 2026.
 
 Second, Beijing banned domestic crypto without abandoning digital settlement rails. While `YinFa [2021] No. 237` criminalized retail trading and mining inside mainland China, Chinese state institutions participated in the Bank for International Settlements' wholesale central-bank pilot ([Project mBridge](https://jimkrider.github.io/into-the-crypt/#org-bis-mbridge-project-agora)) alongside the Hong Kong Monetary Authority, which enacted its licensed stablecoin regime ([Hong Kong Stablecoins Ordinance, Cap. 656](https://jimkrider.github.io/into-the-crypt/#law-hong-kong-stablecoins-ordinance-cap-656)) effective August 1, 2025.
-
----
 
 ## Reference Dossiers & What Comes Next in Part 1B
 

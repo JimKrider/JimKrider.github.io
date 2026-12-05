@@ -26,7 +26,7 @@ Beijing did not ban cryptocurrency in a single stroke. It tightened the perimete
 - **Stage 2 — Domestic Exchanges and ICOs (Sept. 4, 2017, 7-Ministry Announcement):** Seven national regulators outlawed Initial Coin Offerings (`ICOs`) as unauthorized public financing and shut down domestic RMB-to-crypto spot exchanges. Trading liquidity migrated offshore onto international venues serving mainland users over VPNs and OTC desks, while China remained the dominant global hub for Proof-of-Work mining.
 - **Stage 3 — Criminalization and Grid Cutoff (`May 21 & Sept. 24, 2021`, `FSDC`, `YinFa [2021] No. 237` & `FaGaiYunXing [2021] No. 1283`):** On **May 21, 2021**, the State Council Financial Stability and Development Committee (`FSDC`) directed provincial governments to crack down on Bitcoin mining and trading. Four months later, on **September 24, 2021**, `YinFa [2021] No. 237` declared *all* virtual-currency business activities — spot trading, fiat-to-crypto conversion, token issuance, derivatives, and offshore exchanges providing online services to mainland residents — to be **criminalized illegal financial activities**. In parallel, `FaGaiYunXing [2021] No. 1283` classified crypto mining as an eliminated industry, terminating grid power allocations, preferential electricity tariffs, and land-use permits.
 
-## 2. All Ten Signatory Agencies on `YinFa [2021] No. 237`
+## 2. All Ten Signatory Agencies on YinFa [2021] No. 237
 
 What gave `YinFa [2021] No. 237` binding domestic teeth was the coalition that signed it. Unlike an advisory banking circular, the September 24, 2021 notice bound financial regulators, internet censors, market supervisors, police, prosecutors, and the courts together:
 
@@ -60,7 +60,7 @@ Daily Bitcoin network telemetry records the exact mechanical shock, the 44-day h
 
 Two empirical facts jump out of that table. First, Bitcoin's automatic difficulty adjustment absorbed a -42.7% loss of global mining power in 44 days (155.63 EH/s to 89.18 EH/s) without a single halted block, consensus split, or 51% reorganization. Second, by the time the ten agencies published `YinFa [2021] No. 237` on September 24, 2021, the physical relocation was already largely complete: hash rate had rebounded +56.7% to 139.77 EH/s, and Bitcoin hit its 2021 cycle high of $67,541.76 (145.35 EH/s, 2.85x MVRV) six weeks later.
 
-## 4. Relocation to `ERCOT` and `PJM` — And the Hong Kong / `Project mBridge` Split
+## 4. Relocation to ERCOT and PJM — And the Hong Kong / Project mBridge Split
 
 The hardware expelled from Sichuan, Xinjiang, Inner Mongolia, and Yunnan did not disappear. Mining operators air-freighted and shipped containerized `ASIC` fleets into North American wholesale power grids — led by Texas (`ERCOT`) and the Mid-Atlantic (`PJM`) — alongside Canadian and Central Asian sites. That single 2021 policy shock reshaped two entirely different industries: it turned publicly traded U.S. Bitcoin miners into major load-balancing participants on American power grids (including Texas's `4CP` peak-curtailment regime), and five years later those same substation footprints and interconnection queues became the launchpad for $128.18B in AI and high-performance compute hosting leases covered in Volume 5 of *Into the Crypt*.
 
