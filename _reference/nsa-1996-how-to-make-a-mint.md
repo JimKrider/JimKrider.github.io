@@ -10,7 +10,7 @@ effective_date: "June 18, 1996 (NSA release); 1997 (American University Law Revi
 authority: "National Security Agency (NSA), Office of Information Security Research and Technology"
 copyright_status: "Public Domain — U.S. federal government work authored by NSA employees in their official capacity (17 U.S.C. § 105)"
 series_parts: "Into the Crypt — Part 1A (Vol. 1, Chapter 1)"
-date: 2026-12-05
+date: 2026-12-04 17:30:00 -0500
 last_modified_at: 2026-12-05
 ---
 

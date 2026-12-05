@@ -10,7 +10,7 @@ effective_date: "September 24, 2021 (following Dec. 5, 2013 YinFa [2013] No. 289
 authority: "People's Bank of China (PBoC), Supreme People's Court (SPC), Supreme People's Procuratorate (SPP), NDRC & 7 Partner Ministries"
 copyright_status: "Official Public Regulatory Record — People's Republic of China ministerial circulars (publicly promulgated statutory and administrative notices)"
 series_parts: "Into the Crypt — Part 1A (Vol. 1, Chapter 4) & Part 2B (Vol. 2)"
-date: 2026-12-05
+date: 2026-12-04 17:30:00 -0500
 last_modified_at: 2026-12-05
 ---
 

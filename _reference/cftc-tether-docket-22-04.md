@@ -10,7 +10,7 @@ effective_date: "October 15, 2021"
 authority: "U.S. Commodity Futures Trading Commission (CFTC)"
 copyright_status: "Public Domain — U.S. federal agency administrative enforcement order (17 U.S.C. § 105)"
 series_parts: "Into the Crypt — Part 1A (Vol. 1, Chapter 3) & Part 4A (Vol. 4)"
-date: 2026-12-05
+date: 2026-12-04 17:30:00 -0500
 last_modified_at: 2026-12-05
 ---
 
