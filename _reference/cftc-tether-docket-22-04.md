@@ -64,6 +64,8 @@ At the same time, Tether's operational role in global enforcement shifted just a
 
 In [Into the Crypt — Part 1A](https://jimkrider.github.io/into-the-crypt/), *In re Tether Holdings Limited* (`CFTC Docket No. 22-04`) anchors the transition from early cypherpunk protocols to real-world custodial intermediaries. Bitcoin solved decentralized scarcity on-chain, but crypto markets still needed a dollar unit of account to clear trades across offshore exchanges. Tether's 2014 whitepaper promised cryptographic transparency paired with audited fiat reserves; the CFTC's 2021 order proved that between September 2016 and November 2018, the on-chain token ledger ran far ahead of the off-chain bank controls (27.6% full-coverage days, $382.06M and $625M Bitfinex transfers, and zero completed audits).
 
-Understanding that early governance failure explains both why U.S. lawmakers later wrote strict 1-to-1 Treasury and cash reserve mandates into the 2025 `GENIUS Act` and why Tether's subsequent pivot into $132.4B of U.S. Treasury bills turned a former regulatory enforcement target into a structural buyer of U.S. sovereign debt.
+Understanding that early governance failure explains both why U.S. lawmakers later wrote strict 1-to-1 Treasury and cash reserve mandates into the 2025 `GENIUS Act` and why Tether's subsequent pivot into $132.4B of U.S. Treasury bills turned a former regulatory enforcement target into a structural buyer of U.S. sovereign debt:
+
+![From Shadow Bank to Sovereign T-Bill Buyer: The Stablecoin Balance Sheet](https://jimkrider.github.io/assets/img/into-the-crypt-1a-stablecoin-balancesheet.svg)
 
 *Public-domain note: As an official administrative order issued by the U.S. Commodity Futures Trading Commission, CFTC Docket No. 22-04 is a U.S. federal government work in the public domain under `17 U.S.C. § 105`.*
