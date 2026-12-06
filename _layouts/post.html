@@ -36,17 +36,17 @@ layout: layout
   </div>
 
   {% if page.series_prev_url or page.series_next_url or page.series_next_note %}
-  <nav class="series-pager" aria-label="Series navigation" style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px; padding:16px 0; margin:28px 0; border-top:1px solid #DCE4EE; border-bottom:1px solid #DCE4EE; font-size:0.95rem;">
-    <div>
+  <nav class="series-pager" aria-label="Series navigation">
+    <div class="series-pager-prev">
       {% if page.series_prev_url %}
       <a href="{{ page.series_prev_url | relative_url }}">&larr; {{ page.series_prev_label | default: 'Previous' }}</a>
       {% endif %}
     </div>
-    <div style="text-align:right; margin-left:auto;">
+    <div class="series-pager-next">
       {% if page.series_next_url %}
       <a href="{{ page.series_next_url | relative_url }}">Next: {{ page.series_next_label | default: 'Next Part' }} &rarr;</a>
       {% elsif page.series_next_note %}
-      <span style="color:#475569;">{{ page.series_next_note }}</span>
+      <span class="series-pager-muted">{{ page.series_next_note }}</span>
       {% endif %}
     </div>
   </nav>

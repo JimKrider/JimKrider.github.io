@@ -64,7 +64,7 @@ Bitcoin's base ledger never missed a block. The failure was uninsured hot-wallet
 
 ### Beyond Bitcoin Payments: Alternative Chains, Ethereum & *The DAO* (2013–2016)
 
-While exchanges and stablecoins were trying to solve custody and dollar settlement around Bitcoin, developers were also pushing beyond Bitcoin's deliberately narrow script. Early alternative networks tested both monetary parameters and community distribution—from Litecoin's Scrypt proof-of-work (`84.0M LTC` cap) to Dogecoin (Dec. 6, 2013, `5.2B+` annual issuance), which adopted auxiliary Proof-of-Work merge-mining with Litecoin and proved early that internet culture alone could sustain real hash power and market liquidity.
+While exchanges and stablecoins were trying to solve custody and dollar settlement around Bitcoin, developers were also pushing beyond Bitcoin's deliberately narrow script. Early alternative networks tested both monetary parameters and community distribution—from Litecoin's Scrypt proof-of-work (`84.0M LTC` cap) to Dogecoin (Dec. 6, 2013, 5.2B+ annual issuance), which adopted auxiliary Proof-of-Work merge-mining with Litecoin and proved early that internet culture alone could sustain real hash power and market liquidity.
 
 The structural leap came with general-purpose smart contracts. Vitalik Buterin's *Ethereum Whitepaper* (Jan. 2014) and Dr. Gavin Wood's *Ethereum Yellow Paper* (Apr. 2015, formalizing the EVM state-transition function `Upsilon` and modified Merkle Patricia trie) launched a programmable execution layer (`72.0M ETH` genesis supply).
 

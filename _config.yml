@@ -28,6 +28,8 @@ collections:
 exclude:
   - vendor
   - README.md
+  - AGENTS.md
+  - .agents
   - LICENSE
   - Resume.pdf
   - scripts

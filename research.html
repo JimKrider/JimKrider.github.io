@@ -47,27 +47,27 @@ description: "Schedule K is a market-wide data collection and entity-graph proje
         <tbody>
           <tr>
             <td><strong>Entity &amp; Identifier Crosswalks (8 Crosswalks)</strong></td>
-            <td><code>8</code> materialized crosswalks (<code>CIK</code>, <code>LEI</code>, 1940 Act <code>Series_ID</code>/<code>Class_ID</code>, <code>FIGI</code>, <code>CUSIP</code>, <code>ISIN</code>, <code>UEI</code>, <code>FDIC_Cert</code>/<code>RSSD_ID</code>, <code>EPA</code>/<code>EIA</code> plant IDs, <code>DTI</code>) plus <code>5.71M</code> UK Companies House entities.</td>
+            <td>8 materialized crosswalks (<code>CIK</code>, <code>LEI</code>, 1940 Act <code>Series_ID</code>/<code>Class_ID</code>, <code>FIGI</code>, <code>CUSIP</code>, <code>ISIN</code>, <code>UEI</code>, <code>FDIC_Cert</code>/<code>RSSD_ID</code>, <code>EPA</code>/<code>EIA</code> plant IDs, <code>DTI</code>) plus 5.71M UK Companies House entities.</td>
             <td>Resolves corporate parents, subsidiaries, fund share classes, banks, power plants, and digital-asset venues to canonical entity IDs (<code>FtM_ID</code>) without fuzzy-match collisions.</td>
           </tr>
           <tr>
             <td><strong>SEC Filings, XBRL &amp; Fund Ownership</strong></td>
-            <td><code>400.8M</code> XBRL footnote rows &amp; <code>40.9M</code> statement rows (<code>2009&ndash;2026</code>), <code>132.8M</code> <code>N-PORT</code> holdings (<code>2019&ndash;2026</code>), <code>82.3M</code> <code>13F</code> holdings (<code>1999&ndash;2026</code>), <code>N-CEN</code>, <code>Form 3/4/5</code>, <code>SC 13D/13G</code>, <code>Form D</code>/<code>ADV</code>, and <code>6,126</code> U.S. ETFs.</td>
+            <td>400.8M XBRL footnote rows &amp; 40.9M statement rows (2009&ndash;2026), 132.8M <code>N-PORT</code> holdings (2019&ndash;2026), 82.3M <code>13F</code> holdings (1999&ndash;2026), <code>N-CEN</code>, <code>Form 3/4/5</code>, <code>SC 13D/13G</code>, <code>Form D</code>/<code>ADV</code>, and 6,126 U.S. ETFs.</td>
             <td>Computes Leontief fund-of-funds (<code>FoF</code>) look-through weights, authorized participant (<code>AP</code>) creation/redemption flows, insider activity, and corporate balance-sheet exposures.</td>
           </tr>
           <tr>
             <td><strong>Macro, Central-Bank Plumbing &amp; Historical Regimes</strong></td>
-            <td><code>78.1M</code> <code>BIS</code> global liquidity/credit rows, <code>33.1M</code> Philly Fed real-time macro vintages, <code>22.8M</code> G10 central-bank series, <code>2.17M</code> Fed <code>GSW</code> yield-curve rows, <code>WALCL - TGA - RRP</code>, <code>23</code> FX pairs, <code>8.8M</code> Kenneth French factor rows (<code>1926&ndash;2026</code>), and boom-bust / press panels back to <code>1789</code>.</td>
+            <td>78.1M <code>BIS</code> global liquidity/credit rows, 33.1M Philly Fed real-time macro vintages, 22.8M G10 central-bank series, 2.17M Fed <code>GSW</code> yield-curve rows, <code>WALCL - TGA - RRP</code>, 23 FX pairs, 8.8M Kenneth French factor rows (1926&ndash;2026), and boom-bust / press panels back to <code>1789</code>.</td>
             <td>Supplies the sovereign debt, dollar-liquidity, rate, and multi-century regime backdrop for ETF flows, treasury issuance, and cross-currency arbitrage.</td>
           </tr>
           <tr>
             <td><strong>Derivatives, Microstructure &amp; On-Chain Custody</strong></td>
-            <td><code>43.1M</code> SEC <code>CNS</code> Fails-to-Deliver rows, FINRA <code>Reg SHO</code> daily short volume (<code>2009&ndash;2026</code>), SEC <code>MIDAS</code> &amp; <code>Rule 606</code>, Cboe options <code>GEX</code> &amp; volatility (<code>1990&ndash;2026</code>), CFTC <code>COT</code> (<code>1986&ndash;2026</code>), CME basis, perpetuals, and labeled L1 UTXO custody clusters.</td>
+            <td>43.1M SEC <code>CNS</code> Fails-to-Deliver rows, FINRA <code>Reg SHO</code> daily short volume (2009&ndash;2026), SEC <code>MIDAS</code> &amp; <code>Rule 606</code>, Cboe options <code>GEX</code> &amp; volatility (1990&ndash;2026), CFTC <code>COT</code> (1986&ndash;2026), CME basis, perpetuals, and labeled L1 UTXO custody clusters.</td>
             <td>Links settlement fails, dealer gamma positioning, futures basis, and L1 exchange/custodian reserve movements directly to SEC-filed funds and corporate treasuries.</td>
           </tr>
           <tr>
             <td><strong>Fiscal Outlays, Trade &amp; Power Grids</strong></td>
-            <td>Treasury <code>MTS</code>/<code>DTS</code> outlays and auctions (<code>1979&ndash;2026</code>), <code>USAspending</code> federal contract awards (<code>UEI</code>), <code>BTS</code> freight/port velocity, and regional ISO queues &amp; nodal <code>LMP</code> pricing (<code>ERCOT</code>, <code>PJM</code>, <code>MISO</code>, <code>CAISO</code>, <code>EIA-930</code>).</td>
+            <td>Treasury <code>MTS</code>/<code>DTS</code> outlays and auctions (1979&ndash;2026), <code>USAspending</code> federal contract awards (<code>UEI</code>), <code>BTS</code> freight/port velocity, and regional ISO queues &amp; nodal <code>LMP</code> pricing (<code>ERCOT</code>, <code>PJM</code>, <code>MISO</code>, <code>CAISO</code>, <code>EIA-930</code>).</td>
             <td>Connects physical electricity breakevens, data-center/miner grid queues, freight velocity, and federal procurement back to public company filings.</td>
           </tr>
         </tbody>
@@ -84,12 +84,12 @@ description: "Schedule K is a market-wide data collection and entity-graph proje
       </div>
     </div>
 
-    <div class="home-actions" style="margin-top: 8px; margin-bottom: 24px;">
+    <div class="home-actions band-actions">
       <a class="btn-primary" href="{{ '/2026/12/04/into-the-crypt-part-1a-origins-and-china-hash-rate-exodus/' | relative_url }}">Read Part 1 (1982&ndash;2008) &rarr;</a>
       <a class="btn-secondary" href="{{ '/2026/12/04/into-the-crypt-12-week-series/' | relative_url }}">Series Introduction</a>
     </div>
 
-    <div class="table-card" style="margin-bottom: 28px;">
+    <div class="table-card">
       <table class="ledger-table">
         <thead>
           <tr>
@@ -110,72 +110,72 @@ description: "Schedule K is a market-wide data collection and entity-graph proje
             <td><strong>Part 2</strong></td>
             <td class="mono">2009&ndash;2013</td>
             <td>Mon, Dec 14, 2026</td>
-            <td>Bitcoin Block 0, the 2010 <code>184.4B</code> overflow soft fork, Litecoin Scrypt, first halving, FinCEN <code>FIN-2013-G001</code>, Liberty Reserve &sect; 311, Silk Road, Winklevoss S-1, and Dogecoin.</td>
+            <td>Bitcoin Block 0, the 2010 184.4B overflow soft fork, Litecoin Scrypt, first halving, FinCEN <code>FIN-2013-G001</code>, Liberty Reserve &sect; 311, Silk Road, Winklevoss S-1, and Dogecoin.</td>
           </tr>
           <tr>
             <td><strong>Part 3</strong></td>
             <td class="mono">2014&ndash;2016</td>
             <td>Mon, Dec 21, 2026</td>
-            <td>Mt. Gox (<code>850,000 BTC</code>), IRS <code>Notice 2014-21</code>, Tether and Ethereum whitepapers, NYDFS <code>BitLicense</code>, <code>ERC-20</code>, Lightning Network, and The DAO fork.</td>
+            <td>Mt. Gox (850,000 BTC), IRS <code>Notice 2014-21</code>, Tether and Ethereum whitepapers, NYDFS <code>BitLicense</code>, <code>ERC-20</code>, Lightning Network, and The DAO fork.</td>
           </tr>
           <tr>
             <td><strong>Part 4</strong></td>
             <td class="mono">2017&ndash;2019</td>
             <td>Mon, Dec 28, 2026</td>
-            <td>SEC Section 21(a) DAO Report (<code>34-81207</code>), Winklevoss spot ETP denials, CME/Cboe Bitcoin futures, the 2018 drawdown, FinCEN <code>FIN-2019-G001</code>, and FATF Travel Rule.</td>
+            <td>SEC Section 21(a) DAO Report (34-81207), Winklevoss spot ETP denials, CME/Cboe Bitcoin futures, the 2018 drawdown, FinCEN <code>FIN-2019-G001</code>, and FATF Travel Rule.</td>
           </tr>
           <tr>
             <td><strong>Part 5</strong></td>
             <td class="mono">2020&ndash;2021</td>
             <td>Mon, Jan 4, 2027</td>
-            <td>OCC <code>IL 1170/1172/1174</code>, China&rsquo;s <code>YinFa [2021] No. 237</code> <code>-42.7%</code> hash-rate exodus, CFTC <em>In re Tether</em> (<code>$41M</code>), and <code>BITO</code> futures ETF.</td>
+            <td>OCC <code>IL 1170/1172/1174</code>, China&rsquo;s <code>YinFa [2021] No. 237</code> -42.7% hash-rate exodus, CFTC <em>In re Tether</em> ($41M), and <code>BITO</code> futures ETF.</td>
           </tr>
           <tr>
             <td><strong>Part 6</strong></td>
             <td class="mono">2022</td>
             <td>Mon, Jan 11, 2027</td>
-            <td>Terra/UST, 3AC, Voyager, Celsius, and FTX collapses (<code>$75.57B</code> claims across eight <code>2014&ndash;2024</code> estates), <code>&sect; 502(b)</code> petition-date caps, <code>SAB 121</code>, and OFAC Tornado Cash sanctions.</td>
+            <td>Terra/UST, 3AC, Voyager, Celsius, and FTX collapses ($75.57B claims across eight 2014&ndash;2024 estates), <code>&sect; 502(b)</code> petition-date caps, <code>SAB 121</code>, and OFAC Tornado Cash sanctions.</td>
           </tr>
           <tr>
             <td><strong>Part 7</strong></td>
             <td class="mono">2023</td>
             <td>Mon, Jan 18, 2027</td>
-            <td>Silvergate/SVB/Signature closures, <em>Grayscale v. SEC</em> (<code>82 F.4th 1239</code>), EU <code>MiCA</code>, <code>FASB ASU 2023-08</code>, and <code>$0.00</code> L1 51% losses vs. <code>$13.30B</code> custody and bridge heists.</td>
+            <td>Silvergate/SVB/Signature closures, <em>Grayscale v. SEC</em> (<code>82 F.4th 1239</code>), EU <code>MiCA</code>, <code>FASB ASU 2023-08</code>, and $0.00 L1 51% losses vs. $13.30B custody and bridge heists.</td>
           </tr>
           <tr>
             <td><strong>Part 8</strong></td>
             <td class="mono">2024</td>
             <td>Mon, Jan 25, 2027</td>
-            <td>Spot BTC/ETH ETPs (<code>175</code> global ETPs), 10-quarter <code>13F-HR</code> ramp (<code>50.3%</code> <code>IBIT</code> options), <code>$43.05B</code> <code>N-CEN</code> authorized participants, SEC <code>MIDAS</code> flow, and <em>Van Loon</em>.</td>
+            <td>Spot BTC/ETH ETPs (<code>175</code> global ETPs), 10-quarter <code>13F-HR</code> ramp (50.3% <code>IBIT</code> options), $43.05B <code>N-CEN</code> authorized participants, SEC <code>MIDAS</code> flow, and <em>Van Loon</em>.</td>
           </tr>
           <tr>
             <td><strong>Part 9</strong></td>
             <td class="mono">2024&ndash;2025</td>
             <td>Mon, Feb 1, 2027</td>
-            <td>26-year U.S. Treasury <code>TIC</code> flip (<code>60.2%</code> private share), Tether (<code>$132.4B</code>) &amp; Circle (<code>$62.5B</code>) T-bills, <code>$8.65B</code> tokenized Treasuries, and 32-country banking rails.</td>
+            <td>26-year U.S. Treasury <code>TIC</code> flip (60.2% private share), Tether ($132.4B) &amp; Circle ($62.5B) T-bills, $8.65B tokenized Treasuries, and 32-country banking rails.</td>
           </tr>
           <tr>
             <td><strong>Part 10</strong></td>
             <td class="mono">2025</td>
             <td>Mon, Feb 8, 2027</td>
-            <td><code>SAB 122</code>, CRA DeFi repeal (<code>Pub. L. 119-5</code>), EO <code>14178/14233</code>, <code>GENIUS Act</code> (<code>Pub. L. 119-27</code>), <code>1,016,578 BTC</code> across 8 corporate treasuries, <code>606</code> Form D/ADV funds (<code>$111.03B</code>), <code>$11.55B</code> M&amp;A, and <code>$14.3B</code> Chen Zhi seizure.</td>
+            <td><code>SAB 122</code>, CRA DeFi repeal (<code>Pub. L. 119-5</code>), EO <code>14178/14233</code>, <code>GENIUS Act</code> (<code>Pub. L. 119-27</code>), 1,016,578 BTC across 8 corporate treasuries, <code>606</code> Form D/ADV funds ($111.03B), $11.55B M&amp;A, and $14.3B Chen Zhi seizure.</td>
           </tr>
           <tr>
             <td><strong>Part 11</strong></td>
             <td class="mono">2025&ndash;2026</td>
             <td>Mon, Feb 15, 2027</td>
-            <td><code>+33.7%</code> U.S. residential electricity inflation, <code>607.0 GW</code> ISO queues (<code>410.0 GW</code> <code>ERCOT</code>), FERC <code>EL25-49</code>, <code>$128.18B</code> miner AI/HPC leases, and Linux Foundation <code>x402</code> USDC rails.</td>
+            <td>+33.7% U.S. residential electricity inflation, 607.0 GW ISO queues (410.0 GW <code>ERCOT</code>), FERC <code>EL25-49</code>, $128.18B miner AI/HPC leases, and Linux Foundation <code>x402</code> USDC rails.</td>
           </tr>
           <tr>
             <td><strong>Part 12</strong></td>
             <td class="mono">2026</td>
             <td>Mon, Feb 22, 2027</td>
-            <td>Fairshake (<code>$136.93M</code>), 9 OCC trust bank charters, 53-day 41-rule blitz, MN <code>SF 3868</code> BTM ban, <code>28,046</code> CFPB complaints, <code>74.2%</code> fear vs. <code>37.1x</code> code, and <code>FIPS 203&ndash;205</code> / <code>BIP-360</code> / NSA <code>CNSA 2.0</code>.</td>
+            <td>Fairshake ($136.93M), 9 OCC trust bank charters, 53-day 41-rule blitz, MN <code>SF 3868</code> BTM ban, 28,046 CFPB complaints, 74.2% fear vs. 37.1x code, and <code>FIPS 203&ndash;205</code> / <code>BIP-360</code> / NSA <code>CNSA 2.0</code>.</td>
           </tr>
         </tbody>
       </table>
     </div>
-
-    {% include substack-callout.html %}
   </section>
+
+  {% include substack-callout.html %}
 </div>

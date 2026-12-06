@@ -12,38 +12,46 @@ description: "Essays and field notes by Jim Krider on public filings, market str
     <p class="post-subtitle">Primary-source investigations, engineering notes, and archival history.</p>
   </header>
 
-  <section class="site-section" aria-label="Published essays">
-    <div class="filter-bar" role="group" aria-label="Filter essays by project track">
-      <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">All Writing</button>
-      <button class="filter-btn" type="button" data-filter="schedule-k" aria-pressed="false">Schedule K</button>
-      <button class="filter-btn" type="button" data-filter="genealogy" aria-pressed="false">Genealogy</button>
-      <button class="filter-btn" type="button" data-filter="open-source" aria-pressed="false">Open Source</button>
+  <section class="writing-feed section-split" aria-labelledby="essays-heading">
+    <div class="section-sidebar">
+      <span class="section-kicker">Archive</span>
+      <h2 class="section-title" id="essays-heading">Published Essays</h2>
+      <p class="section-desc">Filter dispatches by project track, or follow new Monday installments via Substack and RSS.</p>
     </div>
 
-    <ul class="post-card-list" id="unified-list">
-      {% for post in site.posts %}
-      <li class="post-card post-item" data-track="{{ post.track | default: 'open-source' }}">
-        <div class="essay-meta">
-          {% if post.category_label %}<span class="meta-pill">{{ post.category_label }}</span>{% endif %}
-          <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time>
-          {% if post.reading_time %} &middot; {{ post.reading_time }}{% endif %}
-        </div>
-        <h2 class="essay-title">
-          <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
-        </h2>
-        {% if post.description %}
-        <p class="essay-excerpt">{{ post.description }}</p>
-        {% endif %}
-      </li>
-      {% endfor %}
-    </ul>
+    <div class="section-content">
+      <div class="filter-bar" role="group" aria-label="Filter essays by project track">
+        <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">All Writing</button>
+        <button class="filter-btn" type="button" data-filter="schedule-k" aria-pressed="false">Schedule K</button>
+        <button class="filter-btn" type="button" data-filter="genealogy" aria-pressed="false">Genealogy</button>
+        <button class="filter-btn" type="button" data-filter="open-source" aria-pressed="false">Open Source</button>
+      </div>
 
-    <p id="unified-empty" class="empty-track-note" hidden>
-      No essays in this track yet &mdash; check <a href="{{ '/projects/' | relative_url }}">Projects</a> for dataset scope.
-    </p>
+      <ul class="post-card-list" id="unified-list">
+        {% for post in site.posts %}
+        <li class="post-card post-item" data-track="{{ post.track | default: 'open-source' }}">
+          <div class="essay-meta">
+            {% if post.category_label %}<span class="meta-pill">{{ post.category_label }}</span>{% endif %}
+            <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time>
+            {% if post.reading_time %} &middot; {{ post.reading_time }}{% endif %}
+          </div>
+          <h3 class="essay-title">
+            <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+          </h3>
+          {% if post.description %}
+          <p class="essay-excerpt">{{ post.description }}</p>
+          {% endif %}
+        </li>
+        {% endfor %}
+      </ul>
+
+      <p id="unified-empty" class="empty-track-note" hidden>
+        No essays in this track yet &mdash; check <a href="{{ '/projects/' | relative_url }}">Projects</a> for dataset scope.
+      </p>
+
+      {% include substack-callout.html %}
+    </div>
   </section>
-
-  {% include substack-callout.html %}
 </div>
 
 <script>

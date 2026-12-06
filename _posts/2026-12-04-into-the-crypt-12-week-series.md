@@ -32,30 +32,30 @@ Once you start pulling real records to answer that question, though, meme coins 
 To understand why a retail token spikes on a Tuesday afternoon, you have to trace the dollar rails feeding the trade. Tracing those rails pulls you straight out of meme-coin land and into the rest of the financial system:
 
 - **Stablecoins and U.S. Treasuries:** Retail crypto trading settles in dollar stablecoins, which means tracing Tether and Circle—and discovering that two stablecoin issuers now sit alongside foreign central banks as major buyers of short-dated U.S. Treasury bills (tracked via Treasury International Capital, or `TIC`, data).
-- **Wall Street's plumbing:** Tracking spot liquidity leads straight into SEC Electronic Data Gathering, Analysis, and Retrieval (`EDGAR`) `13F-HR` institutional holdings, `N-CEN` authorized participant rosters, `N-PORT` and `N-MFP3` fund filings, options positioning, and corporate balance-sheet treasuries operating under Financial Accounting Standards Board (`FASB`) Accounting Standards Update (`ASU`) `2023-08`.
+- **Wall Street's plumbing:** Tracking spot liquidity leads straight into SEC Electronic Data Gathering, Analysis, and Retrieval (`EDGAR`) `13F-HR` institutional holdings, `N-CEN` authorized participant rosters, `N-PORT` and `N-MFP3` fund filings, options positioning, and corporate balance-sheet treasuries operating under Financial Accounting Standards Board (`FASB`) Accounting Standards Update (`ASU`) 2023-08.
 - **Lawsuits, bankruptcies, and federal rules:** Following retail losses lands you inside Chapter 11 dockets (`FTX`, `Mt. Gox`, `Celsius`, `Genesis`), FBI Internet Crime Complaint Center (`IC3`) and Consumer Financial Protection Bureau (`CFPB` `CCDB`) logs, state Bitcoin ATM bans, Office of the Comptroller of the Currency (`OCC`) national trust bank charters, and the Federal Register.
 - **Physical power grids:** Following Bitcoin mining economics after China's 2021 ban leads straight into Electric Reliability Council of Texas (`ERCOT`) and `PJM` Interconnection queues, Federal Energy Regulatory Commission (`FERC`) nuclear co-location disputes, and public miners signing long-term AI compute leases.
 
 What began as a meme-coin study inside [Schedule K](https://jimkrider.github.io/research/) turned into a full market-structure investigation spanning 1982 to 2026.
 
-## The 12-Part Chronological Monday Schedule (`1982–2026`)
+## The 12-Part Chronological Monday Schedule (1982–2026)
 
-The series runs as twelve chronological weekly dispatches from **1982 through 2026**. **Part 1 (`1982–2008`)** is live now, with **Parts 2–12** publishing every Monday from **December 14, 2026** through **February 22, 2027**:
+The series runs as twelve chronological weekly dispatches from **1982 through 2026**. **Part 1 (1982–2008)** is live now, with **Parts 2–12** publishing every Monday from **December 14, 2026** through **February 22, 2027**:
 
 | Part | Span | Release Date | Chronological Scope & Primary Sources |
 | :--- | :--- | :--- | :--- |
-| [**Part 1**](https://jimkrider.github.io/2026/12/04/into-the-crypt-part-1a-origins-and-china-hash-rate-exodus/) | `1982–2008` | **Live · Dec 6, 2026** | Chaum blind signatures (`US 4,759,063`), Brands, Ferguson, Okamoto, Mondex, 1996 NSA *How to Make a Mint*, Fed/FDIC/FinCEN rules, Hashcash, `b-money`, `RPOW`, `Bit Gold`, *U.S. v. E-Gold*, and Satoshi's Oct. 2008 whitepaper. |
-| **Part 2** | `2009–2013` | Mon, Dec 14, 2026 | Bitcoin Block 0, the 2010 `184.4B` overflow bug, Litecoin Scrypt, first halving, FinCEN `FIN-2013-G001`, Liberty Reserve `§ 311`, Silk Road, and Dogecoin. |
-| **Part 3** | `2014–2016` | Mon, Dec 21, 2026 | Mt. Gox (`850,000 BTC`), IRS `Notice 2014-21`, Tether & Ethereum whitepapers, NYDFS `BitLicense`, `ERC-20`, Lightning Network, and The DAO fork. |
-| **Part 4** | `2017–2019` | Mon, Dec 28, 2026 | SEC Section 21(a) DAO Report (`34-81207`), Winklevoss spot ETP denials, CME/Cboe Bitcoin futures, the 2018 winter, FinCEN `FIN-2019-G001`, and FATF Travel Rule. |
-| **Part 5** | `2020–2021` | Mon, Jan 4, 2027 | OCC `IL 1170/1172/1174`, China's `YinFa [2021] No. 237` `-42.7%` hash-rate exodus, CFTC *In re Tether* (`$41M`), and `BITO` futures ETF. |
-| **Part 6** | `2022` | Mon, Jan 11, 2027 | Terra/UST, 3AC, Voyager, Celsius, and FTX collapses (`$75.57B` claims across eight `2014–2024` estates), `§ 502(b)` petition-date caps, `SAB 121`, and OFAC Tornado Cash sanctions. |
-| **Part 7** | `2023` | Mon, Jan 18, 2027 | Silvergate/SVB/Signature closures, *Grayscale v. SEC*, EU `MiCA`, `FASB ASU 2023-08`, and `$0.00` L1 51% losses vs. `$13.30B` custody/bridge heists (`71.9%` DPRK). |
-| **Part 8** | `2024` | Mon, Jan 25, 2027 | Spot BTC/ETH ETPs (`175` global ETPs), 10-quarter `13F` ramp (`50.3%` `IBIT` options), `$43.05B` `N-CEN` APs, SEC `MIDAS` dark-pool flow, and *Van Loon*. |
-| **Part 9** | `2024–2025` | Mon, Feb 1, 2027 | 26-year Treasury `TIC` flip (`60.2%` private), Tether (`$132.4B`) & Circle (`$62.5B`) T-bills, `$8.65B` tokenized Treasuries, `$925.55B` remittances, and 32-country banking rails. |
-| **Part 10** | `2025` | Mon, Feb 8, 2027 | `SAB 122`, CRA repeal, EO `14178/14233`, `GENIUS Act`, `1,016,578 BTC` across 8 corporate treasuries, `606` Form D/ADV funds (`$111.03B`), `$11.55B` M&A, and `$14.3B` Chen Zhi seizure. |
-| **Part 11** | `2025–2026` | Mon, Feb 15, 2027 | `+33.7%` electricity inflation, `607 GW` ISO queues (`410 GW` `ERCOT`), FERC `EL25-49`, `$128.18B` miner AI/HPC leases, and Linux Foundation `x402` USDC rails. |
-| **Part 12** | `2026` | Mon, Feb 22, 2027 | Fairshake (`$136.93M`), 9 OCC trust charters, 53-day 41-rule blitz, MN `SF 3868` BTM ban, `28,046` CFPB complaints, `74.2%` fear vs. `37.1x` code, and `FIPS 203–205` / `BIP-360` / NSA `CNSA 2.0`. |
+| [**Part 1**](https://jimkrider.github.io/2026/12/04/into-the-crypt-part-1a-origins-and-china-hash-rate-exodus/) | 1982–2008 | **Live · Dec 6, 2026** | Chaum blind signatures (`US 4,759,063`), Brands, Ferguson, Okamoto, Mondex, 1996 NSA *How to Make a Mint*, Fed/FDIC/FinCEN rules, Hashcash, `b-money`, `RPOW`, `Bit Gold`, *U.S. v. E-Gold*, and Satoshi's Oct. 2008 whitepaper. |
+| **Part 2** | 2009–2013 | Mon, Dec 14, 2026 | Bitcoin Block 0, the 2010 184.4B overflow bug, Litecoin Scrypt, first halving, FinCEN `FIN-2013-G001`, Liberty Reserve `§ 311`, Silk Road, and Dogecoin. |
+| **Part 3** | 2014–2016 | Mon, Dec 21, 2026 | Mt. Gox (850,000 BTC), IRS `Notice 2014-21`, Tether & Ethereum whitepapers, NYDFS `BitLicense`, `ERC-20`, Lightning Network, and The DAO fork. |
+| **Part 4** | 2017–2019 | Mon, Dec 28, 2026 | SEC Section 21(a) DAO Report (34-81207), Winklevoss spot ETP denials, CME/Cboe Bitcoin futures, the 2018 winter, FinCEN `FIN-2019-G001`, and FATF Travel Rule. |
+| **Part 5** | 2020–2021 | Mon, Jan 4, 2027 | OCC `IL 1170/1172/1174`, China's `YinFa [2021] No. 237` -42.7% hash-rate exodus, CFTC *In re Tether* ($41M), and `BITO` futures ETF. |
+| **Part 6** | 2022 | Mon, Jan 11, 2027 | Terra/UST, 3AC, Voyager, Celsius, and FTX collapses ($75.57B claims across eight 2014–2024 estates), `§ 502(b)` petition-date caps, `SAB 121`, and OFAC Tornado Cash sanctions. |
+| **Part 7** | 2023 | Mon, Jan 18, 2027 | Silvergate/SVB/Signature closures, *Grayscale v. SEC*, EU `MiCA`, `FASB ASU 2023-08`, and $0.00 L1 51% losses vs. $13.30B custody/bridge heists (71.9% DPRK). |
+| **Part 8** | 2024 | Mon, Jan 25, 2027 | Spot BTC/ETH ETPs (`175` global ETPs), 10-quarter `13F` ramp (50.3% `IBIT` options), $43.05B `N-CEN` APs, SEC `MIDAS` dark-pool flow, and *Van Loon*. |
+| **Part 9** | 2024–2025 | Mon, Feb 1, 2027 | 26-year Treasury `TIC` flip (60.2% private), Tether ($132.4B) & Circle ($62.5B) T-bills, $8.65B tokenized Treasuries, $925.55B remittances, and 32-country banking rails. |
+| **Part 10** | 2025 | Mon, Feb 8, 2027 | `SAB 122`, CRA repeal, EO `14178/14233`, `GENIUS Act`, 1,016,578 BTC across 8 corporate treasuries, `606` Form D/ADV funds ($111.03B), $11.55B M&A, and $14.3B Chen Zhi seizure. |
+| **Part 11** | 2025–2026 | Mon, Feb 15, 2027 | +33.7% electricity inflation, 607 GW ISO queues (410 GW `ERCOT`), FERC `EL25-49`, $128.18B miner AI/HPC leases, and Linux Foundation `x402` USDC rails. |
+| **Part 12** | 2026 | Mon, Feb 22, 2027 | Fairshake ($136.93M), 9 OCC trust charters, 53-day 41-rule blitz, MN `SF 3868` BTM ban, 28,046 CFPB complaints, 74.2% fear vs. 37.1x code, and `FIPS 203–205` / `BIP-360` / NSA `CNSA 2.0`. |
 
 ## Where to Start
 
