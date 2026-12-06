@@ -813,11 +813,15 @@ button:focus-visible,
    Framed Data Tables & Archive Story Cards
    ========================================================================== */
 .table-card {
+  width: 100%;
+  max-width: 100%;
   background: #ffffff;
   border: 1px solid var(--border);
   border-radius: 10px;
   box-shadow: 0 2px 8px rgba(15, 23, 42, 0.035);
   overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin: 26px 0 32px;
 }
 
 .ledger-table,
@@ -836,7 +840,8 @@ button:focus-visible,
   box-shadow: 0 2px 8px rgba(15, 23, 42, 0.035);
 }
 
-.table-card .ledger-table {
+.table-card .ledger-table,
+.post-body .table-card table {
   margin: 0;
   border: none;
   box-shadow: none;
@@ -866,7 +871,8 @@ button:focus-visible,
 }
 
 .post-body td code {
-  white-space: nowrap;
+  white-space: normal;
+  word-break: break-word;
 }
 
 .post-body td[style*="right"],

@@ -7,13 +7,11 @@ description: "Research projects and open-source tools by Jim Krider: Schedule K,
 <section class="projects-hero">
   <div class="projects-hero-copy">
     <h1 class="post-title">Projects &amp; Research</h1>
-    <p class="post-subtitle">Primary-source datasets, family history, and open-source verification tools &mdash; jump into <a href="{{ '/research/' | relative_url }}">Schedule K</a>, the <a href="{{ '/archive/' | relative_url }}">1625&ndash;2026 genealogy archive</a>, or <a href="#open-source">open-source tools</a>.</p>
+    <p class="post-subtitle">Primary-source datasets, family history, and open-source verification tools &mdash; browse the three active tracks below or jump straight to the published essays.</p>
 
-    <div class="filter-bar" role="group" aria-label="Filter projects and writing">
-      <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">All Projects</button>
-      <button class="filter-btn" type="button" data-filter="schedule-k" aria-pressed="false">Schedule K</button>
-      <button class="filter-btn" type="button" data-filter="genealogy" aria-pressed="false">Genealogy</button>
-      <button class="filter-btn" type="button" data-filter="open-source" aria-pressed="false">Open Source</button>
+    <div class="home-actions">
+      <a class="btn-primary" href="#essays-heading">Jump to Writing &rarr;</a>
+      <a class="btn-secondary" href="#active-tracks-heading">3 Research Projects</a>
     </div>
   </div>
 
@@ -41,7 +39,7 @@ description: "Research projects and open-source tools by Jim Krider: Schedule K,
       <div class="theme-label">Market &amp; Regulatory Data</div>
       <h3 class="theme-name"><a href="{{ '/research/' | relative_url }}">Schedule K</a></h3>
       <p class="theme-copy">Ongoing 200M+ row market-wide dataset and entity graph spanning 6,126 U.S. ETFs, 5,000+ SEC 13F filers, Fed liquidity, derivatives, and regional power grids.</p>
-      <div class="theme-footer"><a href="{{ '/research/' | relative_url }}">Dataset</a>, <a href="{{ '/into-the-crypt/' | relative_url }}">12-week series &amp; Master Index &rarr;</a></div>
+      <div class="theme-footer"><a href="{{ '/research/' | relative_url }}">System Overview</a> &middot; <a href="{{ '/into-the-crypt/' | relative_url }}">Into the Crypt Series &rarr;</a></div>
     </div>
 
     <div class="theme-card track-genealogy" data-track="genealogy">
@@ -68,6 +66,13 @@ description: "Research projects and open-source tools by Jim Krider: Schedule K,
   </div>
 
   <div class="section-content">
+    <div class="filter-bar" role="group" aria-label="Filter essays by project track">
+      <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">All Writing</button>
+      <button class="filter-btn" type="button" data-filter="schedule-k" aria-pressed="false">Schedule K</button>
+      <button class="filter-btn" type="button" data-filter="genealogy" aria-pressed="false">Genealogy</button>
+      <button class="filter-btn" type="button" data-filter="open-source" aria-pressed="false">Open Source</button>
+    </div>
+
     <ul class="post-card-list" id="unified-list">
       {% for post in site.posts %}
       <li class="post-card post-item" data-track="{{ post.track | default: 'open-source' }}">
