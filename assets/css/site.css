@@ -1994,22 +1994,25 @@ button:focus-visible,
   white-space: nowrap;
 }
 
-/* === Into the Crypt 1982-2026 Timeline Spine === */
-.era-jump-bar { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0 1.25rem; }
-.era-pill { display: inline-flex; flex-direction: column; padding: 0.45rem 0.75rem; border: 1px solid var(--border, #dce4ee); border-radius: 6px; background: var(--surface, #fff); text-decoration: none; color: inherit; font-size: 0.85rem; }
+/* === Into the Crypt 12-Part Chronological Schedule === */
+.era-jump-bar { display: flex; flex-wrap: wrap; gap: 0.45rem; margin: 1rem 0 1.25rem; }
+.era-pill { display: inline-flex; flex-direction: column; padding: 0.4rem 0.65rem; border: 1px solid var(--border, #dce4ee); border-radius: 6px; background: var(--surface, #fff); text-decoration: none; color: inherit; font-size: 0.82rem; }
 .era-pill:hover { border-color: var(--accent, #1b365d); background: #f3f6fa; }
-.era-pill strong { font-size: 0.78rem; color: var(--accent, #1b365d); }
+.era-pill strong { font-size: 0.75rem; color: var(--accent, #1b365d); }
 .timeline-toolbar { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; justify-content: space-between; margin-bottom: 1rem; }
 .timeline-actions { display: flex; gap: 0.5rem; }
-.year-card { border: 1px solid var(--border, #dce4ee); border-radius: 8px; background: var(--surface, #fff); margin-bottom: 0.85rem; padding: 0.85rem 1rem; }
+.year-card { border: 1px solid var(--border, #dce4ee); border-radius: 8px; background: var(--surface, #fff); margin-bottom: 0.85rem; padding: 0.9rem 1.05rem; }
 .year-card summary { cursor: pointer; list-style: none; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem; }
 .year-card summary::-webkit-details-marker { display: none; }
-.year-heading { display: flex; align-items: baseline; gap: 0.65rem; }
-.year-num { font-size: 1.2rem; font-weight: 700; color: #1b365d; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
-.year-era-tag { font-size: 0.78rem; padding: 0.15rem 0.5rem; border-radius: 999px; background: #eef3f8; color: #1b365d; }
+.year-heading { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.6rem; }
+.year-num { font-size: 1.05rem; font-weight: 700; color: #1b365d; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+.year-era-tag { font-size: 0.78rem; padding: 0.15rem 0.5rem; border-radius: 999px; background: #eef3f8; color: #1b365d; font-weight: 600; }
 .year-metrics-strip { display: flex; flex-wrap: wrap; gap: 0.45rem; }
-.year-metric-pill { font-size: 0.78rem; padding: 0.18rem 0.5rem; border-radius: 4px; background: #f8fafc; border: 1px solid #e2e8f0; color: #334155; }
+.year-metric-pill { font-size: 0.78rem; padding: 0.18rem 0.55rem; border-radius: 4px; background: #f8fafc; border: 1px solid #e2e8f0; color: #334155; }
+.year-metric-pill.is-live { background: #e8f5e9; border-color: #bbf7d0; color: #14532d; font-weight: 600; }
 .year-card-body { margin-top: 0.85rem; padding-top: 0.85rem; border-top: 1px solid #e2e8f0; }
+.part-summary-copy { margin: 0 0 0.75rem; color: #334155; font-size: 0.94rem; line-height: 1.5; }
 .year-links-row { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.75rem; }
-.year-dispatch-pill { font-size: 0.8rem; padding: 0.25rem 0.6rem; border-radius: 4px; background: #1b365d; color: #fff; text-decoration: none; }
+.year-dispatch-pill { font-size: 0.82rem; padding: 0.28rem 0.65rem; border-radius: 4px; background: #1b365d; color: #fff; text-decoration: none; font-weight: 600; }
 .year-dispatch-pill:hover { opacity: 0.9; }
+.sr-only-anchor { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; }
