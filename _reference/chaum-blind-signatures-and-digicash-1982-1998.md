@@ -33,8 +33,8 @@ Chaum's mathematical trick—patented in `U.S. Patent No. 4,759,063` (*Blind Sig
 | Chaum (`CRYPTO '82`, `1982`) & `US 4,759,063` (`1983`/`1988`) | Blind RSA signatures (`r^v M mod N`) for untraceable bearer coins | Required **online** spent-serial verification at checkout to stop double-spending | Patented July 19, 1988; core mechanism behind DigiCash's `ecash` software |
 | Chaum, Fiat & Naor (`CRYPTO '88`, `1988`) | **Offline** double-spend detection via `2K` cut-and-choose identity shares | Every coin carried `2K` blinded terms, creating heavy storage and bandwidth bloat | Proved offline e-cash was possible without real-time bank clearing |
 | Okamoto & Ohta (`1991`), Eng & Okamoto (`1994`), Okamoto (`1995`) | Binary-tree divisible coins (`w = 2^l`, `O(log N)` storage) | Spending a node disabled ancestors/descendants; coins from one root remained linkable | Solved exact change without visiting the mint for every denomination |
-| Brands (`CRYPTO '93`) & Ferguson (`EUROCRYPT '93`) | Single-term **slope recovery** (`y = mx + b mod q`) for offline e-cash | Eliminated `2K` cut-and-choose bloat; double-spending leaked identity slope `m` | Audited as Protocols 2–4 in the 1996 NSA *How to Make a Mint* paper |
 | Chaum & Pedersen (`CRYPTO '92`, `1992`) | Hardware wallet **observer chips** & transferable offline cash | Transferable coins grew with every hop; real-time prevention needed tamper-resistant chips | Highlighted the hardware vs. software trust boundary in digital cash |
+| Brands (`CRYPTO '93`) & Ferguson (`EUROCRYPT '93`) | Single-term **slope recovery** (`y = mx + b mod q`) for offline e-cash | Eliminated `2K` cut-and-choose bloat; double-spending leaked identity slope `m` | Audited as Protocols 2–4 in the 1996 NSA *How to Make a Mint* paper |
 
 ## 2. Solving Offline Double-Spending: Cut-and-Choose vs. Slope Unmasking
 

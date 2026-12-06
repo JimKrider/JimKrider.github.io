@@ -87,18 +87,18 @@ Third came Proof-of-Work scarcity. Cynthia Dwork and Moni Naor (`1992`, *Pricing
 
 In November 1998, Wei Dai outlined `b-money`, proposing a broadcast ledger where participants created money by solving computational puzzles and maintained balances collectively. In August 2004, Hal Finney bridged Hashcash to transferable tokens with **Reusable Proofs of Work (`RPOW`)**, relying on an `IBM 4758` hardware security module (`HSM`) to sign off on transfers without double-spending. Finally, on December 27, 2005, Nick Szabo published **Bit Gold**, proposing a chain of proof-of-work strings timestamped into an unforgeable title registry without a central HSM.
 
-When I mapped Satoshi Nakamoto's citations onto the timeline, every single technical piece of the 2008 Bitcoin whitepaper came directly from this 1980–2002 lineage—seven of its eight formal references:
+When I mapped Satoshi Nakamoto's citations onto the timeline, all eight formal references in the 2008 Bitcoin whitepaper lined up chronologically from 1957 to 2002:
 
-| Whitepaper Ref | Year | Authors | Paper or Work Cited by Satoshi Nakamoto | Role in the 2008 Architecture |
+| Year | Whitepaper Ref | Authors | Paper or Work Cited by Satoshi Nakamoto | Role in the 2008 Architecture |
 | :--- | :--- | :--- | :--- | :--- |
-| Ref. `[7]` | 1980 | Ralph C. Merkle | *Protocols for Public Key Cryptosystems* | Merkle hash trees for compact transaction inclusion proofs. |
-| Ref. `[3]` | 1991 | Stuart Haber & W. Scott Stornetta | *How to Time-Stamp a Digital Document* | Linked cryptographic hash chain preventing backdated edits. |
-| Ref. `[4]` | 1993 | Dave Bayer, Stuart Haber & W. Scott Stornetta | *Improving the Efficiency and Reliability of Digital Time-Stamping* | Batching timestamped records inside Merkle trees (*Sequences II*, 1993). |
-| Ref. `[5]` | 1997 | Stuart Haber & W. Scott Stornetta | *Secure Names for Bit-Strings* | Hash-committed naming and integrity verification across blocks. |
-| Ref. `[1]` | 1998 | Wei Dai | *b-money* | Distributed consensus ledger & broadcast balance accounting. |
-| Ref. `[2]` | 1999 | H. Massias, X. Serret Avila & J.-J. Quisquater | *Design of a Secure Timestamping Service with Minimal Trust* | Minimal-trust timestamp ordering without a central clock authority. |
-| Ref. `[6]` | 2002 | Adam Back | *Hashcash — A Denial of Service Counter-Measure* | Adjustable SHA-based Proof-of-Work cost function. |
-| Ref. `[8]` | 1957 | William Feller | *An Introduction to Probability Theory and Its Applications* | Gambler's Ruin binomial math proving attacker catch-up decay. |
+| 1957 | Ref. `[8]` | William Feller | *An Introduction to Probability Theory and Its Applications* | Gambler's Ruin binomial math proving attacker catch-up decay. |
+| 1980 | Ref. `[7]` | Ralph C. Merkle | *Protocols for Public Key Cryptosystems* | Merkle hash trees for compact transaction inclusion proofs. |
+| 1991 | Ref. `[3]` | Stuart Haber & W. Scott Stornetta | *How to Time-Stamp a Digital Document* | Linked cryptographic hash chain preventing backdated edits. |
+| 1993 | Ref. `[4]` | Dave Bayer, Stuart Haber & W. Scott Stornetta | *Improving the Efficiency and Reliability of Digital Time-Stamping* | Batching timestamped records inside Merkle trees (*Sequences II*, 1993). |
+| 1997 | Ref. `[5]` | Stuart Haber & W. Scott Stornetta | *Secure Names for Bit-Strings* | Hash-committed naming and integrity verification across blocks. |
+| 1998 | Ref. `[1]` | Wei Dai | *b-money* | Distributed consensus ledger & broadcast balance accounting. |
+| 1999 | Ref. `[2]` | H. Massias, X. Serret Avila & J.-J. Quisquater | *Design of a Secure Timestamping Service with Minimal Trust* | Minimal-trust timestamp ordering without a central clock authority. |
+| 2002 | Ref. `[6]` | Adam Back | *Hashcash — A Denial of Service Counter-Measure* | Adjustable SHA-based Proof-of-Work cost function. |
 
 ## 4. Digital Gold, `18 U.S.C. § 1960` & October 31, 2008 (1996–2008)
 
