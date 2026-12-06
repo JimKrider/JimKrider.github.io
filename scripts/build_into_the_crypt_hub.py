@@ -36,17 +36,17 @@ NEW_MARKERS = [
 ]
 
 ESSAY_LINKS_BY_YEAR = {
-    1982: [("Part 1A: Origins & Hash-Rate Exodus", "/2026/12/04/into-the-crypt-part-1a-origins-and-china-hash-rate-exodus/")],
-    1985: [("Part 1A: Origins & Hash-Rate Exodus", "/2026/12/04/into-the-crypt-part-1a-origins-and-china-hash-rate-exodus/")],
+    1982: [("Part 1 (1982–2008): Pre-Bitcoin Digital Cash", "/2026/12/04/into-the-crypt-part-1a-origins-and-china-hash-rate-exodus/")],
+    1985: [("Part 1 (1982–2008): Pre-Bitcoin Digital Cash", "/2026/12/04/into-the-crypt-part-1a-origins-and-china-hash-rate-exodus/")],
+    1994: [("Part 1 (1982–2008): Pre-Bitcoin Digital Cash", "/2026/12/04/into-the-crypt-part-1a-origins-and-china-hash-rate-exodus/")],
     1996: [
-        ("Part 1A: Origins & Hash-Rate Exodus", "/2026/12/04/into-the-crypt-part-1a-origins-and-china-hash-rate-exodus/"),
+        ("Part 1 (1982–2008): Pre-Bitcoin Digital Cash", "/2026/12/04/into-the-crypt-part-1a-origins-and-china-hash-rate-exodus/"),
         ("Dossier: NSA 1996 Mint Audit", "/into-the-crypt/reference/nsa-1996-how-to-make-a-mint/"),
     ],
-    2008: [("Part 1A: Origins & Hash-Rate Exodus", "/2026/12/04/into-the-crypt-part-1a-origins-and-china-hash-rate-exodus/")],
-    2010: [("Part 1A: Origins & Hash-Rate Exodus", "/2026/12/04/into-the-crypt-part-1a-origins-and-china-hash-rate-exodus/")],
-    2014: [("Part 1A: Origins & Hash-Rate Exodus", "/2026/12/04/into-the-crypt-part-1a-origins-and-china-hash-rate-exodus/")],
+    2004: [("Part 1 (1982–2008): Pre-Bitcoin Digital Cash", "/2026/12/04/into-the-crypt-part-1a-origins-and-china-hash-rate-exodus/")],
+    2005: [("Part 1 (1982–2008): Pre-Bitcoin Digital Cash", "/2026/12/04/into-the-crypt-part-1a-origins-and-china-hash-rate-exodus/")],
+    2008: [("Part 1 (1982–2008): Pre-Bitcoin Digital Cash", "/2026/12/04/into-the-crypt-part-1a-origins-and-china-hash-rate-exodus/")],
     2021: [
-        ("Part 1A: Origins & Hash-Rate Exodus", "/2026/12/04/into-the-crypt-part-1a-origins-and-china-hash-rate-exodus/"),
         ("Dossier: CFTC Tether Docket 22-04", "/into-the-crypt/reference/cftc-tether-docket-22-04/"),
         ("Dossier: China YinFa [2021] No. 237", "/into-the-crypt/reference/china-yinfa-2021-237/"),
     ],
@@ -439,7 +439,7 @@ description: "Year-by-year primary-source chronological spine (1982–2026) and 
   </header>
 
   <div class="hub-intro-strip">
-    <strong>How this hub works:</strong> Browse chronologically from <a href="#year-1982">1982</a> to <a href="#year-2026">2026</a> below, filter by domain track, or jump to <a href="#master-index">Master Index</a> anchors. Read the <a href="{{{{ '/2026/12/04/into-the-crypt-12-week-series/' | relative_url }}}}">series origin &amp; timeline guide</a> or start with <a href="{{{{ '/2026/12/04/into-the-crypt-part-1a-origins-and-china-hash-rate-exodus/' | relative_url }}}}">Part 1A (1982&ndash;2021)</a>.
+    <strong>How this hub works:</strong> Browse chronologically from <a href="#year-1982">1982</a> to <a href="#year-2026">2026</a> below, filter by domain track, or jump to <a href="#master-index">Master Index</a> anchors. Read the <a href="{{{{ '/2026/12/04/into-the-crypt-12-week-series/' | relative_url }}}}">series origin &amp; timeline guide</a> or start with <a href="{{{{ '/2026/12/04/into-the-crypt-part-1a-origins-and-china-hash-rate-exodus/' | relative_url }}}}">Part 1 (1982&ndash;2008)</a>.
   </div>
 
 {timeline_html}

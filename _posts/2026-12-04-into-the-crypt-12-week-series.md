@@ -68,4 +68,4 @@ Every entry has a permanent `#anchor` URL (such as [`#term-meme-coins`](https://
 
 ## Where to Start
 
-Start reading [**Part 1A: Cryptographic Origins, Bitcoin & The 2021 China Hash-Rate Exodus**](https://jimkrider.github.io/2026/12/04/into-the-crypt-part-1a-origins-and-china-hash-rate-exodus/) today, or browse the live [**1982–2026 Yearly Timeline & Master Index**](https://jimkrider.github.io/into-the-crypt/) year by year.
+Start reading [**Part 1 (1982–2008): Blind Signatures, the 1996 NSA Mint Audit & The Fall of Digital Gold**](https://jimkrider.github.io/2026/12/04/into-the-crypt-part-1a-origins-and-china-hash-rate-exodus/) today, or browse the live [**1982–2026 Yearly Timeline & Master Index**](https://jimkrider.github.io/into-the-crypt/) year by year.
