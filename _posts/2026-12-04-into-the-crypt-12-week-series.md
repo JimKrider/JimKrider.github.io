@@ -1,14 +1,14 @@
 ---
 layout: post
-title: "Into the Crypt: From Meme Coins to Market Structure (12-Week Series & Master Index)"
-subtitle: "How an August meme-coin project turned into a 12-week primary-source investigation of crypto's plumbing."
+title: "Into the Crypt: From Meme Coins to Market Structure (1982–2026 Yearly Timeline & Master Index)"
+subtitle: "How an August meme-coin project turned into a 45-year chronological investigation of crypto's plumbing."
 date: 2026-12-04 16:00:00 -0500
 series_name: "Into the Crypt"
-series_part: "Series Roadmap & Master Index"
+series_part: "Series Roadmap · 1982–2026 Timeline Spine"
 category_label: "Schedule K"
 track: "schedule-k"
 reading_time: "5 min read"
-description: "How a meme-coin data project started in August grew into Into the Crypt, a 12-week primary-source research series anchored by a searchable Master Index of terms, people, protocols, statutes, and court dockets."
+description: "How a meme-coin data project started in August grew into Into the Crypt, a 1982–2026 year-by-year primary-source timeline and searchable Master Index of terms, people, protocols, statutes, and court dockets."
 primary_sources:
   - "Into the Crypt Series Hub & Searchable Master Index — https://jimkrider.github.io/into-the-crypt/"
   - "Schedule K Data Architecture — https://jimkrider.github.io/research/"
@@ -51,27 +51,21 @@ Before publishing the first narrative essay next week, I built a permanent, sear
 | **Laws, Agencies & Dockets** | Direct citations for the statutes, agency orders, and court cases shaping the market (`Howey`, `BitLicense`, `Grayscale v. SEC`, `GENIUS Act`, `Custodia Bank`, `Van Loon`, `MN SF 3868`, `FERC EL25-49`). |
 | **Events (1982–2026)** | Chronological inflection points linking early electronic-cash research to 2026 market structure. |
 
-Every entry has a permanent `#anchor` URL (such as [`#term-meme-coins`](https://jimkrider.github.io/into-the-crypt/#term-meme-coins) or [`#docket-ftx-22-11068`](https://jimkrider.github.io/into-the-crypt/#docket-ftx-22-11068)). As each weekly essay goes live, citations will link directly back to their entry in the index.
+Every entry has a permanent `#anchor` URL (such as [`#term-meme-coins`](https://jimkrider.github.io/into-the-crypt/#term-meme-coins) or [`#law-in-re-ftx-trading-ltd-22-11068`](https://jimkrider.github.io/into-the-crypt/#law-in-re-ftx-trading-ltd-22-11068)). As each dispatch goes live, citations link directly back to their entry in the timeline and index.
 
-## The 12-Week Publishing Schedule
+## The 1982–2026 Yearly Timeline Spine
 
-Rather than dropping a book-length archive all at once, **Into the Crypt** publishes as **12 weekly essays**—kicking off with Part 1A live today and releasing every **Monday** starting **December 14, 2026**, moving chronologically from cryptographic origins through regulation, Wall Street plumbing, sovereign debt, power grids, and what actually moves prices:
+*Update (December 6, 2026): Rather than organizing dispatches strictly around a 12-week thematic calendar that jumps back and forth across decades, the [**Into the Crypt Hub**](https://jimkrider.github.io/into-the-crypt/) now uses a single year-by-year chronological timeline from **1982 through 2026** (`45` annual nodes across `6` eras) as its main navigation spine. Essays and reference dossiers plug straight into the years they examine.*
 
-| Week | Date | Part | Essay Focus |
+| Era | Year Span | Chronological Scope & Primary Sources | Jump to Hub |
 | :--- | :--- | :--- | :--- |
-| **Week 1** | 2026-12-04 | **Part 1A (Live)** | [Cryptographic Origins, Bitcoin & The 2021 China Hash-Rate Exodus (1982–2021)](https://jimkrider.github.io/2026/12/04/into-the-crypt-part-1a-origins-and-china-hash-rate-exodus/) |
-| **Week 2** | 2026-12-14 | **Part 1B** | Contagion, Chapter 11 Recoveries & The $13.3B Custody Divide (2014–2026) |
-| **Week 3** | 2026-12-21 | **Part 2A** | The U.S. Federal Rulebook Pivot, OCC Charters & The GENIUS Act (2013–2026) |
-| **Week 4** | 2026-12-28 | **Part 2B** | The 53-Day Rulemaking Blitz, SEC Dockets & Global Banking Corridors (2020–2026) |
-| **Week 5** | 2027-01-04 | **Part 3A** | Spot ETPs, Authorized Participants & The 10-Quarter Form `13F` Ramp (2013–2026) |
-| **Week 6** | 2027-01-11 | **Part 3B** | Corporate Treasuries, $11.55B in M&A & TradFi Market Microstructure (2020–2026) |
-| **Week 7** | 2027-01-18 | **Part 4A** | Foreign Sovereign Debt Runoff & Stablecoins as a $195B Treasury Buyer (2000–2026) |
-| **Week 8** | 2027-01-25 | **Part 4B** | Tokenized Treasuries, Multi-Chain Settlement & Global FX Remittance Rails (2020–2026) |
-| **Week 9** | 2027-02-01 | **Part 5A** | Electricity Inflation, U.S. ISO Queues & The FERC Co-Location Showdown (2017–2026) |
-| **Week 10** | 2027-02-08 | **Part 5B** | The $128.18B AI Compute Lease Pivot & Agentic `x402` Payment Rails (2023–2026) |
-| **Week 11** | 2027-02-15 | **Part 6A** | Crypto Super PACs, VC Token Unlocks, MEV & Consumer Injury (2017–2026) |
-| **Week 12** | 2027-02-22 | **Part 6B** | Macro Correlations, 3,212 Days of Fear & What Actually Moves Prices (2017–2026) |
+| **Era I** | `1982–1995` | Chaum blind signatures, DigiCash, Haber-Stornetta timestamping, Okamoto-Ohta, Brands, Ferguson, Mondex, Shor's quantum algorithm, and the 1995 House *Future of Money* hearing. | [Explore 1982–1995](https://jimkrider.github.io/into-the-crypt/#year-1982) |
+| **Era II** | `1996–2007` | NSA *How to Make a Mint*, Fed Reg E (`61 FR 19696`), FDIC Op. 8, `e-gold`, Hashcash, Dai `b-money`, DigiCash Ch. 11, USA PATRIOT Act `§ 1960`, Finney `RPOW`, Szabo `Bit Gold`, and *U.S. v. E-Gold*. | [Explore 1996–2007](https://jimkrider.github.io/into-the-crypt/#year-1996) |
+| **Era III** | `2008–2013` | *E-Gold* `540 F. Supp. 2d 47`, Satoshi's Bitcoin whitepaper & Block 0, the 2010 `184.4B` bug, FinCEN `FIN-2013-G001`, Liberty Reserve `§ 311`, Silk Road, and Dogecoin's launch. | [Explore 2008–2013](https://jimkrider.github.io/into-the-crypt/#year-2008) |
+| **Era IV** | `2014–2019` | Mt. Gox insolvency, IRS `Notice 2014-21`, Ethereum & Tether whitepapers, NYDFS BitLicense, Lightning Network, SEC DAO Report, CME futures, and FATF Travel Rule. | [Explore 2014–2019](https://jimkrider.github.io/into-the-crypt/#year-2014) |
+| **Era V** | `2020–2023` | OCC `IL 1170/1172/1174`, China's `YinFa [2021] No. 237` mining ban, `$75.57B` in Chapter 11 claims, March 2023 bank failures, *Grayscale v. SEC*, EU MiCA, and `FASB ASU 2023-08`. | [Explore 2020–2023](https://jimkrider.github.io/into-the-crypt/#year-2020) |
+| **Era VI** | `2024–2026` | Spot BTC/ETH ETPs, 10-quarter `13F` ramp, `GENIUS Act`, 9 OCC trust charters, `$195B` stablecoin T-bills, `$128.18B` AI/HPC miner leases, `53`-day rulemaking blitz, and post-quantum `BIP-360` / `CNSA 2.0`. | [Explore 2024–2026](https://jimkrider.github.io/into-the-crypt/#year-2024) |
 
 ## Where to Start
 
-Start reading [**Part 1A: Cryptographic Origins, Bitcoin & The 2021 China Hash-Rate Exodus**](https://jimkrider.github.io/2026/12/04/into-the-crypt-part-1a-origins-and-china-hash-rate-exodus/) today, or explore the live [**Series Hub & Master Index**](https://jimkrider.github.io/into-the-crypt/) to search any term, person, protocol, or docket. Part 1B drops **Monday, December 14, 2026**.
+Start reading [**Part 1A: Cryptographic Origins, Bitcoin & The 2021 China Hash-Rate Exodus**](https://jimkrider.github.io/2026/12/04/into-the-crypt-part-1a-origins-and-china-hash-rate-exodus/) today, or browse the live [**1982–2026 Yearly Timeline & Master Index**](https://jimkrider.github.io/into-the-crypt/) year by year.
