@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "Into the Crypt: From Meme Coins to Market Structure (1982–2026 Yearly Timeline & Master Index)"
-subtitle: "How an August meme-coin project turned into a 45-year chronological investigation of crypto's plumbing."
+title: "Into the Crypt: From Meme Coins to Market Structure (12-Part Chronological Series & Master Index)"
+subtitle: "How an August meme-coin project turned into a 12-part chronological investigation of crypto's plumbing."
 date: 2026-12-04 16:00:00 -0500
 series_name: "Into the Crypt"
-series_part: "Series Roadmap · 1982–2026 Timeline Spine"
+series_part: "Series Roadmap · 12-Part Chronological Schedule"
 category_label: "Schedule K"
 track: "schedule-k"
 reading_time: "5 min read"
@@ -55,7 +55,7 @@ Every entry has a permanent `#anchor` URL (such as [`#term-meme-coins`](https://
 
 ## The 12-Part Chronological Monday Schedule (`1982–2026`)
 
-*Update (December 6, 2026): Rather than jumping back and forth across decades in a thematic outline—or crowding the hub with 45 separate year-by-year boxes—the [**Into the Crypt Hub**](https://jimkrider.github.io/into-the-crypt/) now runs as **12 chronological weekly parts** from **1982 through 2026**. **Part 1 (`1982–2008`)** is live today, and **Parts 2–12** publish every Monday starting **December 14, 2026** through **February 22, 2027**.*
+The series runs as twelve chronological weekly dispatches from **1982 through 2026** in the [**Into the Crypt Hub**](https://jimkrider.github.io/into-the-crypt/). **Part 1 (`1982–2008`)** is live now, with **Parts 2–12** publishing every Monday from **December 14, 2026** through **February 22, 2027**:
 
 | Part | Span | Release Date | Chronological Scope & Primary Sources | Jump to Hub |
 | :--- | :--- | :--- | :--- | :--- |

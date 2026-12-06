@@ -24,8 +24,6 @@ tags:
   - History
 ---
 
-*Chronology Note (Updated Dec. 6, 2026): Into the Crypt now follows a strict year-by-year timeline from 1982 through 2026. Part 1 covers the twenty-six years before Bitcoin's Genesis Block (`1982–2008`); the post-2008 chapters have been moved into their own chronological dispatches on the [1982–2026 Timeline Hub](https://jimkrider.github.io/into-the-crypt/).*
-
 When I started pulling primary sources for this series, I expected to begin in October 2008. Instead, buried near the end of a June 18, 1996 National Security Agency paper titled *How to Make a Mint: The Cryptography of Anonymous Electronic Cash* (`46 Am. U. L. Rev. 1131–1162`), I found the warning that explains why every centralized digital-cash experiment before Bitcoin eventually hit a wall: **if a central bank, company, or custodian holds the private signing key, a single compromise lets an attacker forge coins invisibly—and no amount of clever front-end cryptography saves you once the key leaks or a court shuts down the server.**
 
 Three NSA cryptographers—[Laurie Law, Susan Sabett, and Jerry Solinas](https://jimkrider.github.io/into-the-crypt/#person-laurie-law-susan-sabett-jerry-solinas)—wrote that twelve years before Satoshi Nakamoto posted the Bitcoin whitepaper. They were not speculating about science-fiction money. They were auditing six working academic electronic-cash architectures (`Chaum-Fiat-Naor`, `Brands`, `Ferguson`, `Okamoto-Ohta`, `Eng-Okamoto`, and `Stadler-Piveteau-Camenisch`) that researchers had been building since 1982, and they laid out the exact mathematical, hardware, and legal failure modes of digital bearer cash.
