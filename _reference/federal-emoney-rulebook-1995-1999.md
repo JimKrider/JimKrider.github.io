@@ -3,7 +3,7 @@ layout: reference
 title: "Stored-Value Cards, Bank Pilots & The First Federal E-Money Rulebook (1994–1999)"
 subtitle: "How Mondex, CyberCash, Congress, the Federal Reserve, the FDIC, the OCC, and FinCEN drew the first U.S. regulatory perimeter around electronic money—ten years before Bitcoin."
 defined_term: "Federal E-Money Rulebook (1994–1999)"
-permalink: /into-the-crypt/reference/federal-emoney-rulebook-1995-1999/
+permalink: /writing/reference/federal-emoney-rulebook-1995-1999/
 description: "Primary-source dossier on Mondex (1994), Citibank US Patent 5,453,601 (1995), CyberCash RFC 1898 (1996), House Banking Hearing Serial No. 104-42 (1995), Fed Reg E 61 FR 19696 (1996), FDIC General Counsel's Opinion No. 8 (61 FR 40490), BIS CPSS (1996), OCC CA #267 (1998), and FinCEN MSB Final Rule 64 FR 45438 (1999)."
 citation: "61 FR 19696 (May 2, 1996); 61 FR 40490 (Aug. 2, 1996); House Banking Serial No. 104-42 (Oct. 11, 1995); OCC CA #267 (Jan. 12, 1998); 64 FR 45438 (Aug. 20, 1999)"
 effective_date: "1994 through August 20, 1999 (FinCEN MSB Final Rule)"
@@ -43,4 +43,4 @@ Two structural lines drawn in 1996–1999 never disappeared:
 1. **Uninsured Bearer Risk (`FDIC Op. No. 8`):** In `61 FR 40490`, the FDIC divided stored-value systems into four legal buckets—`Bank Primary–Customer Account`, `Bank Primary–Reserve`, `Bank Secondary–Advance`, and `Bank Secondary–Pre-Acquisition`—and concluded that most pooled stored-value obligations were commercial liabilities of the issuer rather than FDIC-insured deposits. Two decades later, that exact distinction re-emerged in stablecoin reserve disclosures and bank-failure contagion.
 2. **The MSB Perimeter (`64 FR 45438`):** By codifying federal registration for money transmitters (`31 CFR 103.11`, later recodified at `31 CFR 1010.100(ff)`), FinCEN ensured that any centralized issuer or exchanger moving convertible value for customers fell under federal BSA supervision—a legal tripwire Congress reinforced in 2001 via Section 373 of the USA PATRIOT Act.
 
-For the full narrative context connecting these bank pilots and agency rules to early cryptographic cash and Bitcoin's 2008 launch, return to [*Into the Crypt — Part 1*](https://jimkrider.github.io/2026/12/04/into-the-crypt-part-1a-origins-and-china-hash-rate-exodus/).
+For the full narrative context connecting these bank pilots and agency rules to early cryptographic cash and Bitcoin's 2008 launch, return to [*Into the Crypt — Part 1*](https://jimkrider.github.io/writing/into-the-crypt-part-1/).

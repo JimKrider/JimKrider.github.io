@@ -17,13 +17,13 @@ kramdown:
   input: GFM
   syntax_highlighter: rouge
 
-permalink: /:year/:month/:day/:title/
+permalink: /writing/:title/
 timezone: America/New_York
 
 collections:
   reference:
     output: true
-    permalink: /into-the-crypt/reference/:name/
+    permalink: /writing/reference/:name/
 
 exclude:
   - vendor

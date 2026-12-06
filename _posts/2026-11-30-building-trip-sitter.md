@@ -2,6 +2,7 @@
 layout: post
 title: "Building Trip Sitter: Notes from 42 Runs Grounding AI Specs and Code"
 subtitle: "How a riff on Google's Elephant-Goldfish workflow grew into a Python AST claim parser, fresh-context reviewers, and shared guardrails across local and cloud sessions."
+permalink: /writing/building-trip-sitter/
 date: 2026-11-30 12:00:00 -0500
 last_modified_at: 2026-12-01 09:00:00 -0500
 category_label: "Open Source"
@@ -18,7 +19,7 @@ tags:
   - Software Engineering
 ---
 
-Over the past few weeks, while writing Python pipelines and documentation for [Schedule K](https://jimkrider.github.io/research/) — a 1.05B+-row market and regulatory database — and my [1625–2026 genealogy archive](https://jimkrider.github.io/archive/), I built **[Trip Sitter](https://github.com/JimKrider/trip-sitter)** (`v0.3.0`, Apache 2.0, pure Python 3.9+ standard library).
+Over the past few weeks, while writing Python pipelines and documentation for [Schedule K](https://jimkrider.github.io/projects/schedule-k/) — a 1.05B+-row market and regulatory database — and my [1625–2026 genealogy archive](https://jimkrider.github.io/projects/genealogy/), I built **[Trip Sitter](https://github.com/JimKrider/trip-sitter)** (`v0.3.0`, Apache 2.0, pure Python 3.9+ standard library).
 
 The build grew out of one recurring annoyance about ninety minutes into long AI coding sessions. For the first twenty minutes, a strong coding model feels like cheating. Ninety minutes in, once a session touches dozens of scripts, schemas, and formulas, quiet mistakes start slipping into specs and pull requests: an invented CLI flag (`--verify-sync`) missing from Python's `argparse`, `500ms` added to `30s` and written down as `"530s"`, a client header trusted across an auth boundary, or a schema edit that forgets three downstream manifests.
 

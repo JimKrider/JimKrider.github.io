@@ -2,10 +2,11 @@
 layout: post
 title: "Into the Crypt — Part 1 (1982–2008): Blind Signatures, the 1996 NSA Mint Audit & The Fall of Digital Gold"
 subtitle: "Twenty-six years of electronic cash before Bitcoin—from David Chaum's DigiCash, Mondex smart cards, and the 1996 NSA key-compromise warning to Hashcash, RPOW, Bit Gold, and the 2008 e-gold ruling."
-date: 2026-12-04 17:30:00 -0500
+permalink: /writing/into-the-crypt-part-1/
+date: 2026-12-06 09:00:00 -0500
 series_name: "Into the Crypt"
 series_part: "Part 1 · Pre-Bitcoin Digital Cash (1982–2008)"
-series_prev_url: "/2026/12/04/into-the-crypt-12-week-series/"
+series_prev_url: "/writing/into-the-crypt/"
 series_prev_label: "Series Introduction"
 series_next_note: "Part 2 (2009–2013) publishes Monday, Dec 14, 2026"
 category_label: "Schedule K"
@@ -117,8 +118,8 @@ Forty-six days after Lehman Brothers Holdings Inc. filed for Chapter 11 bankrupt
 
 Optional deep-dive dossiers on each primary-source pillar covered in Part 1:
 
-- [Blind Signatures, Slope Unmasking & The Chapter 11 of DigiCash (1982–1998)](https://jimkrider.github.io/into-the-crypt/reference/chaum-blind-signatures-and-digicash-1982-1998/)
-- [NSA (1996): How to Make a Mint — The Cryptography of Anonymous Electronic Cash](https://jimkrider.github.io/into-the-crypt/reference/nsa-1996-how-to-make-a-mint/)
-- [Stored-Value Cards, Bank Pilots & The First Federal E-Money Rulebook (1994–1999)](https://jimkrider.github.io/into-the-crypt/reference/federal-emoney-rulebook-1995-1999/)
-- [The Mintless Toolkit: Linked Timestamps, Proof-of-Work, RPOW & Bit Gold (1980–2005)](https://jimkrider.github.io/into-the-crypt/reference/mintless-toolkit-timestamps-pow-bit-gold-1980-2005/)
-- [Digital Gold on Trial: e-gold, USA PATRIOT Act Section 373 & 18 U.S.C. § 1960 (1996–2008)](https://jimkrider.github.io/into-the-crypt/reference/e-gold-patriot-act-and-section-1960-1996-2008/)
+- [Blind Signatures, Slope Unmasking & The Chapter 11 of DigiCash (1982–1998)](https://jimkrider.github.io/writing/reference/chaum-blind-signatures-and-digicash-1982-1998/)
+- [NSA (1996): How to Make a Mint — The Cryptography of Anonymous Electronic Cash](https://jimkrider.github.io/writing/reference/nsa-1996-how-to-make-a-mint/)
+- [Stored-Value Cards, Bank Pilots & The First Federal E-Money Rulebook (1994–1999)](https://jimkrider.github.io/writing/reference/federal-emoney-rulebook-1995-1999/)
+- [The Mintless Toolkit: Linked Timestamps, Proof-of-Work, RPOW & Bit Gold (1980–2005)](https://jimkrider.github.io/writing/reference/mintless-toolkit-timestamps-pow-bit-gold-1980-2005/)
+- [Digital Gold on Trial: e-gold, USA PATRIOT Act Section 373 & 18 U.S.C. § 1960 (1996–2008)](https://jimkrider.github.io/writing/reference/e-gold-patriot-act-and-section-1960-1996-2008/)

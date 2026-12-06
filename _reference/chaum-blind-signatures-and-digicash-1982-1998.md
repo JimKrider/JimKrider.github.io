@@ -3,7 +3,7 @@ layout: reference
 title: "Blind Signatures, Slope Unmasking & The Chapter 11 of DigiCash (1982–1998)"
 subtitle: "A primary-source technical and commercial breakdown of David Chaum's blind-signature e-cash, Brands and Ferguson's double-spend algebra, Okamoto's divisible trees, Mark Twain Bank's live dollar pilot, and DigiCash's 1998 bankruptcy."
 defined_term: "Chaum Blind Signatures & DigiCash (1982–1998)"
-permalink: /into-the-crypt/reference/chaum-blind-signatures-and-digicash-1982-1998/
+permalink: /writing/reference/chaum-blind-signatures-and-digicash-1982-1998/
 description: "Primary-source dossier covering David Chaum's CRYPTO '82 blind signatures, U.S. Patent 4,759,063 (1983/1988), Chaum-Fiat-Naor (1988), Brands and Ferguson (1993) slope unmasking, Okamoto-Ohta divisibility, Mark Twain Bank's eCash pilot (1995–1998), and In re DigiCash Inc. (Bankr. E.D. Mo. 98-53489)."
 citation: "David Chaum, CRYPTO '82 (1982); CACM 28(10):1030–1044 (Oct. 1985); U.S. Patent 4,759,063 (filed Aug. 22, 1983, granted July 19, 1988); In re DigiCash, Inc., Bankr. E.D. Mo. Case No. 98-53489 (Nov. 4, 1998)"
 effective_date: "1982 (CRYPTO '82) through November 4, 1998 (Chapter 11 petition)"
@@ -59,4 +59,4 @@ In the Mark Twain Bank architecture, DigiCash chose the **online** variant of Ch
 
 ## 4. Why DigiCash Still Matters
 
-DigiCash proved two lasting lessons documented in [*Into the Crypt — Part 1*](https://jimkrider.github.io/2026/12/04/into-the-crypt-part-1a-origins-and-china-hash-rate-exodus/). First, consumer payment privacy works mathematically—Chaum's blind signatures remain the foundation of modern privacy-preserving credentials and zero-knowledge token designs. Second, a digital currency tied to a single bank's private RSA signing key inherits every institutional constraint of correspondent banking: denomination key rotation, merchant onboarding friction, regulatory compliance, and single-entity insolvency risk.
+DigiCash proved two lasting lessons documented in [*Into the Crypt — Part 1*](https://jimkrider.github.io/writing/into-the-crypt-part-1/). First, consumer payment privacy works mathematically—Chaum's blind signatures remain the foundation of modern privacy-preserving credentials and zero-knowledge token designs. Second, a digital currency tied to a single bank's private RSA signing key inherits every institutional constraint of correspondent banking: denomination key rotation, merchant onboarding friction, regulatory compliance, and single-entity insolvency risk.

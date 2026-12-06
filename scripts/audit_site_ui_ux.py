@@ -105,8 +105,8 @@ def check_repo(repo_root: pathlib.Path) -> list[str]:
 
     # UI-05: Strict ascending chronological row order in chronological tables
     chrono_files = [
-        repo_root / "_posts/2026-12-04-into-the-crypt-12-week-series.md",
-        repo_root / "_posts/2026-12-04-into-the-crypt-part-1a-origins-and-china-hash-rate-exodus.md",
+        repo_root / "_posts/2026-12-04-into-the-crypt.md",
+        repo_root / "_posts/2026-12-06-into-the-crypt-part-1.md",
         repo_root / "_reference/chaum-blind-signatures-and-digicash-1982-1998.md",
         repo_root / "_reference/federal-emoney-rulebook-1995-1999.md",
         repo_root / "_reference/mintless-toolkit-timestamps-pow-bit-gold-1980-2005.md",
@@ -137,19 +137,23 @@ def check_repo(repo_root: pathlib.Path) -> list[str]:
             if years != sorted(years):
                 violations.append(f"UI-05: Non-chronological table rows in {p.relative_to(repo_root)} table {idx}: {years}")
 
-    # UI-06: Zero circular /into-the-crypt/ hub links and zero mid-essay reference jumps in Part 1
+    # UI-06: Zero stale/circular URLs and zero mid-essay reference jumps in Part 1
+    stale_url_re = re.compile(
+        r"((?<!/writing)/into-the-crypt/|/2026/12/04/|/2026/11/30/|\"/research/|\"/archive/|jimkrider\.github\.io/research/|jimkrider\.github\.io/archive/)"
+    )
     for p in sorted(repo_root.rglob("*")):
         if not p.is_file() or p.suffix not in {".html", ".md"} or "_site" in p.parts or ".git" in p.parts:
             continue
         rel = str(p.relative_to(repo_root))
-        if rel in {"into-the-crypt.html", "AGENTS.md"} or ".agents" in p.parts:
+        if rel in {"into-the-crypt.html", "AGENTS.md"} or ".agents" in p.parts or "redirects" in p.parts:
             continue
         txt = p.read_text(encoding="utf-8", errors="ignore")
-        if re.search(r"https?://[^)\"\s]*/into-the-crypt/(?!reference/)|/into-the-crypt/(?!reference/)", txt):
-            violations.append(f"UI-06: Circular /into-the-crypt/ hub link found in {rel}")
-    part1 = (repo_root / "_posts/2026-12-04-into-the-crypt-part-1a-origins-and-china-hash-rate-exodus.md").read_text(encoding="utf-8")
-    if "/into-the-crypt/reference/" in part1.split("## Further Reading")[0]:
-        violations.append("UI-06: Mid-essay /into-the-crypt/reference/ link found before ## Further Reading in Part 1")
+        m_stale = stale_url_re.search(txt)
+        if m_stale:
+            violations.append(f"UI-06: Stale URL '{m_stale.group(1)}' found in {rel}; use /writing/<slug>/ or /projects/<slug>/")
+    part1 = (repo_root / "_posts/2026-12-06-into-the-crypt-part-1.md").read_text(encoding="utf-8")
+    if "/writing/reference/" in part1.split("## Further Reading")[0]:
+        violations.append("UI-06: Mid-essay /writing/reference/ link found before ## Further Reading in Part 1")
 
     # UI-07: Consistent 4-item masthead nav & clean breadcrumbs
     for nav_item in ["'/'", "'/writing/'", "'/projects/'", "'/about/'"]:

@@ -3,14 +3,14 @@ layout: reference
 title: "CFTC Docket No. 22-04: In re Tether Holdings Limited (Oct. 15, 2021)"
 subtitle: "A primary-source breakdown of the CFTC's $41.0M enforcement order auditing Tether's 2016–2018 fiat reserve claims, 27.6% bank-account coverage, Bitfinex transfers, and the later shift to $132.4B in U.S. Treasuries."
 defined_term: "In re Tether Holdings Limited (CFTC Docket No. 22-04)"
-permalink: /into-the-crypt/reference/cftc-tether-docket-22-04/
+permalink: /writing/reference/cftc-tether-docket-22-04/
 description: "Primary-source reference dossier on In re Tether Holdings Limited (CFTC Docket No. 22-04, Oct. 15, 2021), detailing the $41.0M civil monetary penalty, 791-day reserve sample (218 backed vs. 573 short, 27.6%), Bitfinex inter-company transfers ($382.06M and $625M), audit gaps, and Tether's later $132.4B Treasury reserve shift."
 citation: "In re Tether Holdings Limited, Tether Operations Limited, Tether Limited, and Tether International Limited, CFTC Docket No. 22-04 (Order Instituting Proceedings Pursuant to Section 6(c) and (d) of the Commodity Exchange Act, Making Findings, and Imposing Remedial Sanctions, Oct. 15, 2021)"
 effective_date: "October 15, 2021"
 authority: "U.S. Commodity Futures Trading Commission (CFTC)"
 copyright_status: "Public Domain — U.S. federal agency administrative enforcement order (17 U.S.C. § 105)"
 series_parts: "Into the Crypt — Part 5 (2020–2021) & Part 9 (2024–2025)"
-parent_post_url: "/research/#into-the-crypt"
+parent_post_url: "/projects/schedule-k/#into-the-crypt"
 parent_post_label: "Schedule K — Into the Crypt"
 date: 2026-12-04 17:30:00 -0500
 last_modified_at: 2026-12-06
@@ -58,13 +58,13 @@ For derivatives and spot market-structure analysts, `Docket No. 22-04` also carr
 
 The institutional arc of Tether after October 2021 is one of the sharpest balance-sheet transformations in modern financial markets, and it is why `CFTC Docket No. 22-04` sits at the hinge between Volume 1 and Volume 4 of *Into the Crypt*.
 
-In the wake of the 2021 CFTC penalty, the 2022–2023 Federal Reserve rate-hiking cycle, and rising institutional scrutiny over commercial paper, Tether systematically wound down commercial-paper exposure and rotated its reserve base into short-dated U.S. Treasury bills. By the 2026 cutoffs documented in [Into the Crypt](https://jimkrider.github.io/research/#into-the-crypt) (Part 9), Tether's U.S. Treasury reserve holdings had grown to **$132.4B** — making an offshore stablecoin issuer a larger holder of short-dated U.S. sovereign debt than most foreign central banks, alongside regulated U.S. competitor **Circle**, whose `USDC` reserves hold roughly **$62.5B** inside the SEC-registered BlackRock `USDXX` money-market fund (disclosed monthly on `SEC Form N-MFP3`).
+In the wake of the 2021 CFTC penalty, the 2022–2023 Federal Reserve rate-hiking cycle, and rising institutional scrutiny over commercial paper, Tether systematically wound down commercial-paper exposure and rotated its reserve base into short-dated U.S. Treasury bills. By the 2026 cutoffs documented in [Into the Crypt](https://jimkrider.github.io/projects/schedule-k/#into-the-crypt) (Part 9), Tether's U.S. Treasury reserve holdings had grown to **$132.4B** — making an offshore stablecoin issuer a larger holder of short-dated U.S. sovereign debt than most foreign central banks, alongside regulated U.S. competitor **Circle**, whose `USDC` reserves hold roughly **$62.5B** inside the SEC-registered BlackRock `USDXX` money-market fund (disclosed monthly on `SEC Form N-MFP3`).
 
 At the same time, Tether's operational role in global enforcement shifted just as dramatically. When North Korea's *TraderTraitor / Lazarus Group* drained $6,360.0M ($6.36B) across ten blockchains from Binance hot wallets on October 29, 2026, Tether, Circle, and Arbitrum coordinated to freeze **~$3.0B** in stolen assets alongside $1.2B+ in DOJ forfeiture blocks. The same centralized issuer control that created reserve-opacity risk in 2016–2018 also gave Tether programmable blacklist and freeze hooks at the smart-contract layer.
 
 ## 5. Why It Matters in *Into the Crypt*
 
-In [Into the Crypt](https://jimkrider.github.io/research/#into-the-crypt), *In re Tether Holdings Limited* (`CFTC Docket No. 22-04`) anchors the transition from early cypherpunk protocols to real-world custodial intermediaries. Bitcoin solved decentralized scarcity on-chain, but crypto markets still needed a dollar unit of account to clear trades across offshore exchanges. Tether's 2014 whitepaper promised cryptographic transparency paired with audited fiat reserves; the CFTC's 2021 order proved that between September 2016 and November 2018, the on-chain token ledger ran far ahead of the off-chain bank controls (27.6% full-coverage days, $382.06M and $625M Bitfinex transfers, and zero completed audits).
+In [Into the Crypt](https://jimkrider.github.io/projects/schedule-k/#into-the-crypt), *In re Tether Holdings Limited* (`CFTC Docket No. 22-04`) anchors the transition from early cypherpunk protocols to real-world custodial intermediaries. Bitcoin solved decentralized scarcity on-chain, but crypto markets still needed a dollar unit of account to clear trades across offshore exchanges. Tether's 2014 whitepaper promised cryptographic transparency paired with audited fiat reserves; the CFTC's 2021 order proved that between September 2016 and November 2018, the on-chain token ledger ran far ahead of the off-chain bank controls (27.6% full-coverage days, $382.06M and $625M Bitfinex transfers, and zero completed audits).
 
 Understanding that early governance failure explains both why U.S. lawmakers later wrote strict 1-to-1 Treasury and cash reserve mandates into the 2025 `GENIUS Act` and why Tether's subsequent pivot into $132.4B of U.S. Treasury bills turned a former regulatory enforcement target into a structural buyer of U.S. sovereign debt:
 

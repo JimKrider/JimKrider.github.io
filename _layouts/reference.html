@@ -21,7 +21,7 @@ layout: layout
       "isPartOf": {
         "@type": "CreativeWorkSeries",
         "name": "Into the Crypt — Primary-Source Reference Dossiers",
-        "url": "{{ '/research/#into-the-crypt' | absolute_url }}"
+        "url": "{{ '/projects/schedule-k/#into-the-crypt' | absolute_url }}"
       }
     },
     {
@@ -37,7 +37,7 @@ layout: layout
           "@type": "ListItem",
           "position": 2,
           "name": {{ page.parent_post_label | default: "Into the Crypt — Part 1 (1982–2008)" | jsonify }},
-          "item": "{{ page.parent_post_url | default: '/2026/12/04/into-the-crypt-part-1a-origins-and-china-hash-rate-exodus/' | absolute_url }}"
+          "item": "{{ page.parent_post_url | default: '/writing/into-the-crypt-part-1/' | absolute_url }}"
         },
         {
           "@type": "ListItem",
@@ -52,7 +52,7 @@ layout: layout
       "name": {{ page.defined_term | default: page.title | jsonify }},
       "description": {{ page.description | jsonify }},
       "url": {{ canonical_url | jsonify }},
-      "inDefinedTermSet": "{{ '/research/#into-the-crypt' | absolute_url }}"
+      "inDefinedTermSet": "{{ '/projects/schedule-k/#into-the-crypt' | absolute_url }}"
     }
   ]
 }
@@ -62,7 +62,7 @@ layout: layout
   <nav class="breadcrumb" aria-label="Breadcrumb">
     <a href="{{ '/writing/' | relative_url }}">&larr; Writing</a>
     <span class="breadcrumb-sep">/</span>
-    <a href="{{ page.parent_post_url | default: '/2026/12/04/into-the-crypt-part-1a-origins-and-china-hash-rate-exodus/' | relative_url }}">{{ page.parent_post_label | default: "Into the Crypt — Part 1 (1982–2008)" }}</a>
+    <a href="{{ page.parent_post_url | default: '/writing/into-the-crypt-part-1/' | relative_url }}">{{ page.parent_post_label | default: "Into the Crypt — Part 1 (1982–2008)" }}</a>
     <span class="breadcrumb-sep">/</span>
     <span>Reference Dossier</span>
   </nav>
@@ -116,7 +116,7 @@ layout: layout
 
   <nav class="series-pager" aria-label="Dossier navigation">
     <div class="series-pager-prev">
-      <a href="{{ page.parent_post_url | default: '/2026/12/04/into-the-crypt-part-1a-origins-and-china-hash-rate-exodus/' | relative_url }}">&larr; {{ page.parent_post_label | default: "Into the Crypt — Part 1 (1982–2008)" }}</a>
+      <a href="{{ page.parent_post_url | default: '/writing/into-the-crypt-part-1/' | relative_url }}">&larr; {{ page.parent_post_label | default: "Into the Crypt — Part 1 (1982–2008)" }}</a>
     </div>
     <div class="series-pager-next">
       <a href="{{ '/writing/' | relative_url }}">All Writing &rarr;</a>

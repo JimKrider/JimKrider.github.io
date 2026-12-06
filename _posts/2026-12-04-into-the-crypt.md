@@ -2,10 +2,11 @@
 layout: post
 title: "Into the Crypt: From Meme Coins to Market Structure (12-Part Chronological Series)"
 subtitle: "How a narrow meme-coin study inside Schedule K turned into a 12-part chronological investigation of crypto's plumbing."
+permalink: /writing/into-the-crypt/
 date: 2026-12-04 16:00:00 -0500
 series_name: "Into the Crypt"
 series_part: "Series Introduction · 12-Part Chronological Schedule"
-series_next_url: "/2026/12/04/into-the-crypt-part-1a-origins-and-china-hash-rate-exodus/"
+series_next_url: "/writing/into-the-crypt-part-1/"
 series_next_label: "Part 1 (1982–2008): Blind Signatures, the 1996 NSA Mint Audit & The Fall of Digital Gold"
 category_label: "Schedule K"
 track: "schedule-k"
@@ -18,7 +19,7 @@ tags:
   - Research
 ---
 
-This series started with a much narrower question inside [Schedule K](https://jimkrider.github.io/research/): **what is actually happening underneath meme coins?**
+This series started with a much narrower question inside [Schedule K](https://jimkrider.github.io/projects/schedule-k/): **what is actually happening underneath meme coins?**
 
 I was not interested in predicting which dog token would double overnight. I wanted to see the mechanics—who was launching tokens, where the liquidity was coming from, how much value validators and launchpads were extracting on the way through, and what showed up in court dockets and consumer complaint logs once the retail hype cooled off.
 
@@ -33,7 +34,7 @@ To understand why a retail token spikes on a Tuesday afternoon, you have to trac
 - **Lawsuits, bankruptcies, and federal rules:** Following retail losses lands you inside Chapter 11 bankruptcy dockets (FTX, Mt. Gox, Celsius, Genesis), FBI and CFPB consumer complaint logs, state Bitcoin ATM bans, national trust bank charters, and federal rulemaking notices.
 - **Physical power grids:** Following Bitcoin mining economics after China's 2021 ban leads straight into Texas and mid-Atlantic power-grid queues, federal nuclear co-location disputes, and public miners signing long-term AI data-center leases.
 
-What began as a meme-coin study inside [Schedule K](https://jimkrider.github.io/research/) turned into a full market-structure investigation spanning 1982 to 2026.
+What began as a meme-coin study inside [Schedule K](https://jimkrider.github.io/projects/schedule-k/) turned into a full market-structure investigation spanning 1982 to 2026.
 
 ## The 12-Part Chronological Monday Schedule (1982–2026)
 
@@ -41,7 +42,7 @@ The series runs as twelve chronological weekly dispatches from **1982 through 20
 
 | Part | Years | Release Date | What It Covers |
 | :--- | :--- | :--- | :--- |
-| [**Part 1**](https://jimkrider.github.io/2026/12/04/into-the-crypt-part-1a-origins-and-china-hash-rate-exodus/) | 1982–2008 | **Live · Dec 6, 2026** | How early cryptographic cash, smart-card bank trials, the 1996 NSA audit, and the federal shutdown of e-gold led to Bitcoin's 2008 whitepaper. |
+| [**Part 1**](https://jimkrider.github.io/writing/into-the-crypt-part-1/) | 1982–2008 | **Live · Dec 6, 2026** | How early cryptographic cash, smart-card bank trials, the 1996 NSA audit, and the federal shutdown of e-gold led to Bitcoin's 2008 whitepaper. |
 | **Part 2** | 2009–2013 | Mon, Dec 14, 2026 | Bitcoin's launch, an early 184-billion-coin bug, the first mining halving, FinCEN's first crypto rules, the Silk Road and Liberty Reserve takedowns, and Dogecoin. |
 | **Part 3** | 2014–2016 | Mon, Dec 21, 2026 | Mt. Gox's collapse, IRS property tax rules, the birth of Tether and Ethereum, New York's BitLicense, Lightning payment channels, and The DAO hack. |
 | **Part 4** | 2017–2019 | Mon, Dec 28, 2026 | The SEC's first token enforcement report, early Bitcoin ETF rejections, regulated CME futures, the 2018 crash, and global anti-money-laundering travel rules. |

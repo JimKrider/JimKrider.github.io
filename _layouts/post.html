@@ -6,7 +6,10 @@ layout: layout
     <a href="{{ '/writing/' | relative_url }}">&larr; Writing</a>
     {% if page.track == 'schedule-k' %}
     <span class="breadcrumb-sep">/</span>
-    <a href="{{ '/research/' | relative_url }}">Schedule K</a>
+    <a href="{{ '/projects/schedule-k/' | relative_url }}">Schedule K</a>
+    {% elsif page.track == 'genealogy' %}
+    <span class="breadcrumb-sep">/</span>
+    <a href="{{ '/projects/genealogy/' | relative_url }}">Genealogy</a>
     {% elsif page.category_label %}
     <span class="breadcrumb-sep">/</span>
     <span>{{ page.category_label }}</span>

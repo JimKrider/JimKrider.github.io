@@ -3,7 +3,7 @@ layout: reference
 title: "Digital Gold on Trial: e-gold, USA PATRIOT Act Section 373 & 18 U.S.C. § 1960 (1996–2008)"
 subtitle: "How e-gold built the first multi-billion-dollar internet currency backed by vaulted bullion, why Section 373 of the 2001 USA PATRIOT Act turned unlicensed digital transmission into a strict-liability felony, and how Judge Collyer's May 2008 opinion sealed the fate of centralized digital currencies."
 defined_term: "e-gold, Section 373 & 18 U.S.C. § 1960 (1996–2008)"
-permalink: /into-the-crypt/reference/e-gold-patriot-act-and-section-1960-1996-2008/
+permalink: /writing/reference/e-gold-patriot-act-and-section-1960-1996-2008/
 description: "Primary-source legal dossier on e-gold Ltd. and Gold & Silver Reserve (1996), USA PATRIOT Act Title III Section 373 (Pub. L. 107-56, Oct. 26, 2001) amending 18 U.S.C. § 1960, GoldAge Inc. (July 2006) and Liberty Reserve's incorporation, the April 2007 D.D.C. indictment (07-cr-109), and United States v. E-Gold, Ltd., 540 F. Supp. 2d 47 (D.D.C. May 8, 2008)."
 citation: "Pub. L. 107-56, § 373, 115 Stat. 339 (Oct. 26, 2001); 18 U.S.C. § 1960; U.S. v. E-Gold, Ltd., Crim. No. 07-109 (D.D.C. Apr. 24, 2007); 540 F. Supp. 2d 47 (D.D.C. May 8, 2008)"
 effective_date: "November 1996 through July 2008"
@@ -45,4 +45,4 @@ Enforcement moved from third-party exchangers to the core issuer in less than tw
 
 e-gold and its principals pleaded guilty in **July 2008** ($3.7M+ in forfeitures and fines), three months before Satoshi Nakamoto published the Bitcoin whitepaper on October 31, 2008. *U.S. v. E-Gold* proved that any digital currency anchored by an identifiable corporate issuer, central server, or custodial vault sits inside `18 U.S.C. § 1960`—a statutory reality that later drove Bitcoin's decentralized design and, in 2013, FinCEN's `FIN-2013-G001` guidance and the Section 311 takedown of Budovsky's `Liberty Reserve`.
 
-For the full pre-Bitcoin arc connecting e-gold to DigiCash, the 1996 NSA audit, and Satoshi's October 2008 paper, return to [*Into the Crypt — Part 1*](https://jimkrider.github.io/2026/12/04/into-the-crypt-part-1a-origins-and-china-hash-rate-exodus/).
+For the full pre-Bitcoin arc connecting e-gold to DigiCash, the 1996 NSA audit, and Satoshi's October 2008 paper, return to [*Into the Crypt — Part 1*](https://jimkrider.github.io/writing/into-the-crypt-part-1/).

@@ -3,14 +3,14 @@ layout: reference
 title: "China PBoC Notice YinFa [2021] No. 237 & NDRC Order No. 1283 (Sept. 24, 2021)"
 subtitle: "A primary-source breakdown of Mainland China's three-stage cryptocurrency prohibition (2013–2021), all ten signatory agencies, the -42.7% Bitcoin hash-rate exodus, and the Hong Kong Cap. 656 / Project mBridge split."
 defined_term: "China PBoC Notice YinFa [2021] No. 237"
-permalink: /into-the-crypt/reference/china-yinfa-2021-237/
+permalink: /writing/reference/china-yinfa-2021-237/
 description: "Primary-source reference dossier on Mainland China's 10-agency crypto ban (YinFa [2021] No. 237) and NDRC mining elimination order (FaGaiYunXing [2021] No. 1283), tracing the 2013–2021 three-stage crackdown, April–Nov. 2021 hash-rate and MVRV telemetry, provincial shutoffs, ERCOT/PJM relocation, and Hong Kong Cap. 656 / BIS Project mBridge."
 citation: "People's Bank of China et al., Notice on Further Preventing and Resolving Risks of Speculation in Virtual Currency Trading (YinFa [2021] No. 237); National Development and Reform Commission et al., Notice on Rectifying Virtual Currency 'Mining' Activities (FaGaiYunXing [2021] No. 1283), Sept. 24, 2021"
 effective_date: "September 24, 2021 (following Dec. 5, 2013 YinFa [2013] No. 289, Sept. 4, 2017 ICO ban, and May 21, 2021 FSDC order)"
 authority: "People's Bank of China (PBoC), Supreme People's Court (SPC), Supreme People's Procuratorate (SPP), NDRC & 7 Partner Ministries"
 copyright_status: "Official Public Regulatory Record — People's Republic of China ministerial circulars (publicly promulgated statutory and administrative notices)"
 series_parts: "Into the Crypt — Part 5 (2020–2021) & Part 11 (2025–2026)"
-parent_post_url: "/research/#into-the-crypt"
+parent_post_url: "/projects/schedule-k/#into-the-crypt"
 parent_post_label: "Schedule K — Into the Crypt"
 date: 2026-12-04 17:30:00 -0500
 last_modified_at: 2026-12-06
@@ -70,6 +70,6 @@ Meanwhile, Beijing drew a sharp jurisdictional boundary between mainland retail 
 
 ## 5. Why It Matters in *Into the Crypt*
 
-In [Into the Crypt](https://jimkrider.github.io/research/#into-the-crypt), `YinFa [2021] No. 237` and `FaGaiYunXing [2021] No. 1283` serve as the ultimate real-world stress test of decentralized consensus. For years, skeptics argued that a single sovereign state hosting a majority of Bitcoin's mining hardware could kill or capture the network by cutting electricity. In the summer of 2021, the world's second-largest economy ran that exact experiment across four provinces and ten national ministries. The network lost 42.7% of its hash rate in six weeks, recalibrated difficulty, relocated its industrial base to `ERCOT` and `PJM`, and scaled past 1,052.23 EH/s (1.05 ZH/s) by November 2026 — proving that base-layer Proof-of-Work infrastructure is geographically portable in a way centralized banks and domestic exchanges never were.
+In [Into the Crypt](https://jimkrider.github.io/projects/schedule-k/#into-the-crypt), `YinFa [2021] No. 237` and `FaGaiYunXing [2021] No. 1283` serve as the ultimate real-world stress test of decentralized consensus. For years, skeptics argued that a single sovereign state hosting a majority of Bitcoin's mining hardware could kill or capture the network by cutting electricity. In the summer of 2021, the world's second-largest economy ran that exact experiment across four provinces and ten national ministries. The network lost 42.7% of its hash rate in six weeks, recalibrated difficulty, relocated its industrial base to `ERCOT` and `PJM`, and scaled past 1,052.23 EH/s (1.05 ZH/s) by November 2026 — proving that base-layer Proof-of-Work infrastructure is geographically portable in a way centralized banks and domestic exchanges never were.
 
 *Public-record note: Circular `YinFa [2021] No. 237` and NDRC `FaGaiYunXing [2021] No. 1283` are official, publicly promulgated ministerial regulatory notices of the People's Republic of China.*

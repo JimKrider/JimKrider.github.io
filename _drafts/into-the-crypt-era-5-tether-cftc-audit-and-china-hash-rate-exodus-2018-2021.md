@@ -10,7 +10,7 @@ track: "schedule-k"
 
 Mt. Gox's collapse made traditional banks even more reluctant to wire dollars in and out of crypto exchanges. Eight months later, in October 2014, Tether Limited (originally launched as *Realcoin* by co-founders Brock Pierce, Reeve Collins, and Craig Sellars) offered a workaround on Bitcoin's Omni Layer—detailed in its whitepaper *Tether: Fiat Currencies on the Bitcoin Blockchain*—with a promise of tokens backed 1-to-1 by audited fiat reserves.
 
-Traders adopted `USDt` rapidly as the dollar rail between offshore venues, but the reserve promise did not hold up under regulatory scrutiny. On October 15, 2021, the CFTC issued its administrative settlement order in *In re Tether Holdings Limited* ([CFTC Docket No. 22-04](https://jimkrider.github.io/into-the-crypt/reference/cftc-tether-docket-22-04/)), imposing a **$41.0M civil monetary penalty**.
+Traders adopted `USDt` rapidly as the dollar rail between offshore venues, but the reserve promise did not hold up under regulatory scrutiny. On October 15, 2021, the CFTC issued its administrative settlement order in *In re Tether Holdings Limited* ([CFTC Docket No. 22-04](https://jimkrider.github.io/writing/reference/cftc-tether-docket-22-04/)), imposing a **$41.0M civil monetary penalty**.
 
 The order documented two core facts about what actually sat behind `USDt` during its formative growth phase:
 
@@ -26,11 +26,11 @@ That 2021 enforcement order is the direct historical bridge to Volume 4 of this 
 
 For most of Bitcoin's first decade, the physical compute securing the network sat overwhelmingly inside mainland China. Mining operators built megawatt-scale facilities next to seasonal hydroelectric dams in Sichuan and Yunnan during the wet summer months, then trucked racks of ASICs north to coal-fired baseload grids in Xinjiang and Inner Mongolia for the winter.
 
-Beijing dismantled that dominance in three deliberate stages ([Read Full Reference Dossier](https://jimkrider.github.io/into-the-crypt/reference/china-yinfa-2021-237/)):
+Beijing dismantled that dominance in three deliberate stages ([Read Full Reference Dossier](https://jimkrider.github.io/writing/reference/china-yinfa-2021-237/)):
 
 1. **Stage 1 — Banking Ring-Fence (Dec. 5, 2013):** The People's Bank of China issued `YinFa [2013] No. 289`, prohibiting commercial banks and payment institutions from pricing, clearing, or insuring Bitcoin.
 2. **Stage 2 — ICO & Domestic Exchange Shutdown (Sept. 4, 2017):** Seven Chinese ministries banned Initial Coin Offerings (`ICOs`) and shut down domestic RMB-to-crypto exchanges, pushing spot trading onto offshore venues and stablecoin rails.
-3. **Stage 3 — Provincial Power Cutoffs & 10-Agency Total Ban (`May–Sept. 2021`):** On May 21, 2021, China's State Council Financial Stability and Development Committee (`FSDC`) ordered provincial authorities to crack down on Bitcoin mining and trading. Four months later, on September 24, 2021, the People's Bank of China and nine ministries and judicial authorities (`CAC`, `SPC`, `SPP`, `MIIT`, `MPS`, `SAMR`, `CBIRC`, `CSRC`, and `SAFE`) issued [**Circular `YinFa [2021] No. 237`**](https://jimkrider.github.io/into-the-crypt/reference/china-yinfa-2021-237/), paired with the National Development and Reform Commission (`NDRC`) industrial mining elimination order (`FaGaiYunXing [2021] No. 1283`). Every domestic crypto transaction, offshore exchange service offered online to mainland residents, and provincial mining power allocation became illegal.
+3. **Stage 3 — Provincial Power Cutoffs & 10-Agency Total Ban (`May–Sept. 2021`):** On May 21, 2021, China's State Council Financial Stability and Development Committee (`FSDC`) ordered provincial authorities to crack down on Bitcoin mining and trading. Four months later, on September 24, 2021, the People's Bank of China and nine ministries and judicial authorities (`CAC`, `SPC`, `SPP`, `MIIT`, `MPS`, `SAMR`, `CBIRC`, `CSRC`, and `SAFE`) issued [**Circular `YinFa [2021] No. 237`**](https://jimkrider.github.io/writing/reference/china-yinfa-2021-237/), paired with the National Development and Reform Commission (`NDRC`) industrial mining elimination order (`FaGaiYunXing [2021] No. 1283`). Every domestic crypto transaction, offshore exchange service offered online to mainland residents, and provincial mining power allocation became illegal.
 
 ### Inside the 44-Day Physical Shock (Apr. – Nov. 2021)
 

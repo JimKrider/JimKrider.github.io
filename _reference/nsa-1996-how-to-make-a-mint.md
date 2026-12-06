@@ -3,7 +3,7 @@ layout: reference
 title: "NSA (1996): How to Make a Mint — The Cryptography of Anonymous Electronic Cash"
 subtitle: "A primary-source technical breakdown of Law, Sabett, and Solinas's 1996 NSA cryptanalysis of blind-signature digital cash, double-spend unmasking, hardware observers, and key-escrow failure modes."
 defined_term: "How to Make a Mint: The Cryptography of Anonymous Electronic Cash (NSA, 1996)"
-permalink: /into-the-crypt/reference/nsa-1996-how-to-make-a-mint/
+permalink: /writing/reference/nsa-1996-how-to-make-a-mint/
 description: "Primary-source reference dossier on the 1996 NSA study How to Make a Mint (46 Am. U. L. Rev. 1131–1162) by Laurie Law, Susan Sabett, and Jerry Solinas, covering Protocols 1–5, double-spend algebra, transferability bloat, binary-tree divisibility, hardware observers, key compromise, and fair blind escrow."
 citation: "Laurie Law, Susan Sabett & Jerry Solinas, How to Make a Mint: The Cryptography of Anonymous Electronic Cash, National Security Agency Office of Information Security Research and Technology (June 18, 1996), reprinted in 46 Am. U. L. Rev. 1131–1162 (1997)"
 effective_date: "June 18, 1996 (NSA release); 1997 (American University Law Review)"
@@ -59,6 +59,6 @@ Citing von Solms and Naccache (1992) and the 1996 National Research Council cryp
 
 ## 5. Why It Matters in *Into the Crypt* Part 1
 
-In [Into the Crypt — Part 1 (1982–2008)](https://jimkrider.github.io/2026/12/04/into-the-crypt-part-1a-origins-and-china-hash-rate-exodus/), *How to Make a Mint* explains why Satoshi Nakamoto's October 31, 2008 Bitcoin design abandoned blind-signature banks altogether. By replacing secret denomination keys with a public, hash-chained `UTXO` ledger ordered by `SHA-256` Proof-of-Work, Bitcoin eliminated bank key compromise, transferability bloat, binary-tree linkability, and hardware observer chips in one move — trading untraceable anonymity for **pseudonymous public verification**. That public transaction graph is why law enforcement later traced 11 major sovereign forfeitures, from Silk Road (2013–2021) to the 127,271 BTC Prince Holding Group action (2025), without any blind-signature escrow key.
+In [Into the Crypt — Part 1 (1982–2008)](https://jimkrider.github.io/writing/into-the-crypt-part-1/), *How to Make a Mint* explains why Satoshi Nakamoto's October 31, 2008 Bitcoin design abandoned blind-signature banks altogether. By replacing secret denomination keys with a public, hash-chained `UTXO` ledger ordered by `SHA-256` Proof-of-Work, Bitcoin eliminated bank key compromise, transferability bloat, binary-tree linkability, and hardware observer chips in one move — trading untraceable anonymity for **pseudonymous public verification**. That public transaction graph is why law enforcement later traced 11 major sovereign forfeitures, from Silk Road (2013–2021) to the 127,271 BTC Prince Holding Group action (2025), without any blind-signature escrow key.
 
 *Public-domain note: As a work prepared by officers or employees of the United States Government (National Security Agency) as part of their official duties, the June 18, 1996 NSA text is in the public domain under `17 U.S.C. § 105`.*
