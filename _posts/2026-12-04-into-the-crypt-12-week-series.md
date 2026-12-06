@@ -42,20 +42,20 @@ What began as a meme-coin study inside [Schedule K](https://jimkrider.github.io/
 
 The series runs as twelve chronological weekly dispatches from **1982 through 2026**. **Part 1 (1982–2008)** is live now, with **Parts 2–12** publishing every Monday from **December 14, 2026** through **February 22, 2027**:
 
-| Part | Span | Release Date | Chronological Scope & Primary Sources |
+| Part | Years | Release Date | What It Covers |
 | :--- | :--- | :--- | :--- |
-| [**Part 1**](https://jimkrider.github.io/2026/12/04/into-the-crypt-part-1a-origins-and-china-hash-rate-exodus/) | 1982–2008 | **Live · Dec 6, 2026** | Chaum blind signatures (`US 4,759,063`), Brands, Ferguson, Okamoto, Mondex, 1996 NSA *How to Make a Mint*, Fed/FDIC/FinCEN rules, Hashcash, `b-money`, `RPOW`, `Bit Gold`, *U.S. v. E-Gold*, and Satoshi's Oct. 2008 whitepaper. |
-| **Part 2** | 2009–2013 | Mon, Dec 14, 2026 | Bitcoin Block 0, the 2010 184.4B overflow bug, Litecoin Scrypt, first halving, FinCEN `FIN-2013-G001`, Liberty Reserve `§ 311`, Silk Road, and Dogecoin. |
-| **Part 3** | 2014–2016 | Mon, Dec 21, 2026 | Mt. Gox (850,000 BTC), IRS `Notice 2014-21`, Tether & Ethereum whitepapers, NYDFS `BitLicense`, `ERC-20`, Lightning Network, and The DAO fork. |
-| **Part 4** | 2017–2019 | Mon, Dec 28, 2026 | SEC Section 21(a) DAO Report (34-81207), Winklevoss spot ETP denials, CME/Cboe Bitcoin futures, the 2018 winter, FinCEN `FIN-2019-G001`, and FATF Travel Rule. |
-| **Part 5** | 2020–2021 | Mon, Jan 4, 2027 | OCC `IL 1170/1172/1174`, China's `YinFa [2021] No. 237` -42.7% hash-rate exodus, CFTC *In re Tether* ($41M), and `BITO` futures ETF. |
-| **Part 6** | 2022 | Mon, Jan 11, 2027 | Terra/UST, 3AC, Voyager, Celsius, and FTX collapses ($75.57B claims across eight 2014–2024 estates), `§ 502(b)` petition-date caps, `SAB 121`, and OFAC Tornado Cash sanctions. |
-| **Part 7** | 2023 | Mon, Jan 18, 2027 | Silvergate/SVB/Signature closures, *Grayscale v. SEC*, EU `MiCA`, `FASB ASU 2023-08`, and $0.00 L1 51% losses vs. $13.30B custody/bridge heists (71.9% DPRK). |
-| **Part 8** | 2024 | Mon, Jan 25, 2027 | Spot BTC/ETH ETPs (`175` global ETPs), 10-quarter `13F` ramp (50.3% `IBIT` options), $43.05B `N-CEN` APs, SEC `MIDAS` dark-pool flow, and *Van Loon*. |
-| **Part 9** | 2024–2025 | Mon, Feb 1, 2027 | 26-year Treasury `TIC` flip (60.2% private), Tether ($132.4B) & Circle ($62.5B) T-bills, $8.65B tokenized Treasuries, $925.55B remittances, and 32-country banking rails. |
-| **Part 10** | 2025 | Mon, Feb 8, 2027 | `SAB 122`, CRA repeal, EO `14178/14233`, `GENIUS Act`, 1,016,578 BTC across 8 corporate treasuries, `606` Form D/ADV funds ($111.03B), $11.55B M&A, and $14.3B Chen Zhi seizure. |
-| **Part 11** | 2025–2026 | Mon, Feb 15, 2027 | +33.7% electricity inflation, 607 GW ISO queues (410 GW `ERCOT`), FERC `EL25-49`, $128.18B miner AI/HPC leases, and Linux Foundation `x402` USDC rails. |
-| **Part 12** | 2026 | Mon, Feb 22, 2027 | Fairshake ($136.93M), 9 OCC trust charters, 53-day 41-rule blitz, MN `SF 3868` BTM ban, 28,046 CFPB complaints, 74.2% fear vs. 37.1x code, and `FIPS 203–205` / `BIP-360` / NSA `CNSA 2.0`. |
+| [**Part 1**](https://jimkrider.github.io/2026/12/04/into-the-crypt-part-1a-origins-and-china-hash-rate-exodus/) | 1982–2008 | **Live · Dec 6, 2026** | How early cryptographic cash, smart-card bank trials, the 1996 NSA audit, and the federal shutdown of e-gold led to Bitcoin's 2008 whitepaper. |
+| **Part 2** | 2009–2013 | Mon, Dec 14, 2026 | Bitcoin's launch, an early 184-billion-coin bug, the first mining halving, FinCEN's first crypto rules, the Silk Road and Liberty Reserve takedowns, and Dogecoin. |
+| **Part 3** | 2014–2016 | Mon, Dec 21, 2026 | Mt. Gox's collapse, IRS property tax rules, the birth of Tether and Ethereum, New York's BitLicense, Lightning payment channels, and The DAO hack. |
+| **Part 4** | 2017–2019 | Mon, Dec 28, 2026 | The SEC's first token enforcement report, early Bitcoin ETF rejections, regulated CME futures, the 2018 crash, and global anti-money-laundering travel rules. |
+| **Part 5** | 2020–2021 | Mon, Jan 4, 2027 | U.S. bank custody green lights, China's mining ban driving hash power to North America, the CFTC's audit of Tether's dollar reserves, and the first Bitcoin futures ETF. |
+| **Part 6** | 2022 | Mon, Jan 11, 2027 | The $75.6B wave of crypto bankruptcies (Terra, Celsius, Voyager, FTX), why Chapter 11 froze customer claims at petition-day prices, and U.S. sanctions on crypto mixers. |
+| **Part 7** | 2023 | Mon, Jan 18, 2027 | The March 2023 bank failures (Silvergate, SVB, Signature), the court ruling that forced spot ETFs through, Europe's MiCA framework, and $13.3B in exchange and bridge hacks. |
+| **Part 8** | 2024 | Mon, Jan 25, 2027 | How Wall Street's spot Bitcoin and Ether ETFs actually work underneath—institutional 13F filings, authorized participants, options hedging, and dark-pool flows. |
+| **Part 9** | 2024–2025 | Mon, Feb 1, 2027 | How foreign central banks stepped back from U.S. debt while Tether and Circle became $195B buyers of U.S. Treasury bills alongside global dollar remittance rails. |
+| **Part 10** | 2025 | Mon, Feb 8, 2027 | The federal stablecoin law, public companies putting over 1 million Bitcoin on corporate balance sheets, $111B in private crypto funds, $11.6B in M&A, and record seizures. |
+| **Part 11** | 2025–2026 | Mon, Feb 15, 2027 | Rising electricity bills, 607 GW of U.S. power-grid queues, nuclear co-location battles, public Bitcoin miners signing $128B in AI data-center leases, and machine payment rails. |
+| **Part 12** | 2026 | Mon, Feb 22, 2027 | $136.9M in midterm Super PAC spending, new national trust bank charters, state Bitcoin ATM bans, 28,000+ consumer complaints, what actually moves prices, and post-quantum upgrades. |
 
 ## Where to Start
 
