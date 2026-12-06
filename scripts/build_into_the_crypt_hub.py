@@ -321,8 +321,16 @@ def main() -> int:
     mi_section = mi_section.replace("Showing 201 of 201 markers", f"Showing {total_markers} of {total_markers} markers")
     mi_section = mi_section.replace("All (201)", f"All ({total_markers})")
 
-    # Preserve original Master Index JS and add Timeline JS
+    # Preserve original Master Index JS (strip any previously appended timeline_js) and add Timeline JS once
     orig_script = orig_html[mi_script_start:]
+    tl_marker = "\n<script>\n(function() {\n  var yearCards = Array.prototype.slice.call"
+    if tl_marker in orig_script:
+        orig_script = orig_script[: orig_script.index(tl_marker)].rstrip()
+    elif "var yearCards = Array.prototype.slice.call" in orig_script:
+        idx_yc = orig_script.index("var yearCards = Array.prototype.slice.call")
+        idx_sc = orig_script.rfind("<script>", 0, idx_yc)
+        if idx_sc != -1:
+            orig_script = orig_script[:idx_sc].rstrip()
     timeline_js = """
 <script>
 (function() {
