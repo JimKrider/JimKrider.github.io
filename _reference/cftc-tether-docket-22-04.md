@@ -9,9 +9,9 @@ citation: "In re Tether Holdings Limited, Tether Operations Limited, Tether Limi
 effective_date: "October 15, 2021"
 authority: "U.S. Commodity Futures Trading Commission (CFTC)"
 copyright_status: "Public Domain — U.S. federal agency administrative enforcement order (17 U.S.C. § 105)"
-series_parts: "Into the Crypt — Part 1A (Vol. 1, Chapter 3) & Part 4A (Vol. 4)"
+series_parts: "Into the Crypt — Part 5 (2020–2021) & Part 9 (2024–2025)"
 date: 2026-12-04 17:30:00 -0500
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 On October 15, 2021, the U.S. Commodity Futures Trading Commission (`CFTC`) issued an administrative settlement order in *In re Tether Holdings Limited, Tether Operations Limited, Tether Limited, and Tether International Limited* (`CFTC Docket No. 22-04`), imposing a **$41.0M ($41,000,000) civil monetary penalty** and a cease-and-desist order under the Commodity Exchange Act (`CEA`).

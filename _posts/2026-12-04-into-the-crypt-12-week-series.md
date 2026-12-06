@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Into the Crypt: From Meme Coins to Market Structure (12-Part Chronological Series & Master Index)"
+title: "Into the Crypt: From Meme Coins to Market Structure (12-Part Chronological Series)"
 subtitle: "How a narrow meme-coin study inside Schedule K turned into a 12-part chronological investigation of crypto's plumbing."
 date: 2026-12-04 16:00:00 -0500
 series_name: "Into the Crypt"
@@ -8,9 +8,9 @@ series_part: "Series Roadmap · 12-Part Chronological Schedule"
 category_label: "Schedule K"
 track: "schedule-k"
 reading_time: "5 min read"
-description: "How a meme-coin study inside Schedule K grew into Into the Crypt, a 12-part chronological primary-source series and searchable Master Index (1982–2026)."
+description: "How a meme-coin study inside Schedule K grew into Into the Crypt, a 12-part chronological primary-source series and companion reference dossier collection (1982–2026)."
 primary_sources:
-  - "Into the Crypt Series Hub & Searchable Master Index — https://jimkrider.github.io/into-the-crypt/"
+  - "Into the Crypt Series Hub — https://jimkrider.github.io/into-the-crypt/"
   - "Schedule K Data Architecture — https://jimkrider.github.io/research/"
   - "Primary public filings: SEC EDGAR (13F-HR, N-CEN, N-PORT, N-MFP3), Federal Register, U.S. Treasury TIC, FERC EL25-49, FBI IC3, CFPB CCDB, and Chapter 11 dockets"
 tags:
@@ -37,21 +37,17 @@ To understand why a retail token spikes on a Tuesday afternoon, you have to trac
 
 What began as a meme-coin study inside [Schedule K](https://jimkrider.github.io/research/) turned into a full market-structure investigation spanning 1982 to 2026.
 
-## Why I Built the Master Index First
+## Companion Primary-Source Reference Dossiers
 
-If you spend a few months reading crypto filings, the hardest part is not finding opinions—it is keeping track of the actual nouns. One paragraph of market coverage will casually reference `YinFa [2021] No. 237`, `Section 502(b)`, `SAB 122`, `EIP-7702`, `GENIUS Act`, `Jito MEV`, and `FERC EL25-49` without explaining what any of them are or how they connect.
+If you spend a few months reading crypto filings, the hardest part is not finding opinions—it is keeping the underlying primary documents straight without drowning every essay in twenty-page footnotes.
 
-Alongside Part 1 today, I built a permanent, searchable [**Master Index**](https://jimkrider.github.io/into-the-crypt/) to serve as the reference spine for the entire series. You can filter it by keyword or category across five buckets:
+Instead of burying patents, Federal Register rulemakings, cryptographic papers, and court opinions inside a single giant glossary list, each weekly installment in [**Into the Crypt**](https://jimkrider.github.io/into-the-crypt/) breaks out its core primary-source pillars into standalone **Reference Dossiers**. Alongside Part 1 (`1982–2008`) today, five full primary-source dossiers are live:
 
-| Index Category | What You Will Find |
-| :--- | :--- |
-| **Terminology** | Plain-English definitions for technical, accounting, and market-structure terms (`Blind Signatures`, `51% Attack`, Market-Value-to-Realized-Value (`MVRV`), `ASU 2023-08`, Continuous Net Settlement (`CNS`) Fails-to-Deliver, High-Quality Liquid Assets (`HQLA`), Locational Marginal Pricing (`LMP`), Maximal Extractable Value (`MEV`), `x402`, and more). |
-| **People** | Cryptographers, founders, litigants, and state actors—from `David Chaum`, `Adam Back`, `Hal Finney`, and `Satoshi Nakamoto` to `Do Kwon`, `Roman Storm`, `Chen Zhi`, and `Lazarus / TraderTraitor`. |
-| **Companies & Protocols** | Exchanges, stablecoin issuers, exchange-traded product (`ETP`) sponsors, banks, DeFi venues, meme-coin launchpads, miners, grid operators, and Super PACs (`Coinbase`, `Binance`, `Tether`, `Circle`, `BlackRock`, `Pump.fun`, `Jito`, `IREN`, `ERCOT`, `Fairshake`). |
-| **Laws & Dockets** | Direct citations for the statutes, agency orders, and court cases shaping the market (`Howey`, New York Department of Financial Services (`NYDFS`) `BitLicense`, `Grayscale v. SEC`, `GENIUS Act`, `Custodia Bank`, `Van Loon`, `MN SF 3868`, `FERC EL25-49`). |
-| **Events (1982–2026)** | Chronological inflection points linking early electronic-cash research to 2026 market structure. |
-
-Every entry has a permanent `#anchor` URL (such as [`#term-meme-coins`](https://jimkrider.github.io/into-the-crypt/#term-meme-coins) or [`#law-in-re-ftx-trading-ltd-22-11068`](https://jimkrider.github.io/into-the-crypt/#law-in-re-ftx-trading-ltd-22-11068)). As each dispatch goes live, citations link directly back to their entry in the timeline and index.
+- [Blind Signatures, Slope Unmasking & The Chapter 11 of DigiCash (1982–1998)](https://jimkrider.github.io/into-the-crypt/reference/chaum-blind-signatures-and-digicash-1982-1998/)
+- [NSA (1996): How to Make a Mint — The Cryptography of Anonymous Electronic Cash](https://jimkrider.github.io/into-the-crypt/reference/nsa-1996-how-to-make-a-mint/)
+- [Stored-Value Cards, Bank Pilots & The First Federal E-Money Rulebook (1994–1999)](https://jimkrider.github.io/into-the-crypt/reference/federal-emoney-rulebook-1995-1999/)
+- [The Mintless Toolkit: Linked Timestamps, Proof-of-Work, RPOW & Bit Gold (1980–2005)](https://jimkrider.github.io/into-the-crypt/reference/mintless-toolkit-timestamps-pow-bit-gold-1980-2005/)
+- [Digital Gold on Trial: e-gold, USA PATRIOT Act Section 373 & 18 U.S.C. § 1960 (1996–2008)](https://jimkrider.github.io/into-the-crypt/reference/e-gold-patriot-act-and-section-1960-1996-2008/)
 
 ## The 12-Part Chronological Monday Schedule (`1982–2026`)
 
@@ -74,4 +70,4 @@ The series runs as twelve chronological weekly dispatches from **1982 through 20
 
 ## Where to Start
 
-Start reading [**Part 1 (1982–2008): Blind Signatures, the 1996 NSA Mint Audit & The Fall of Digital Gold**](https://jimkrider.github.io/2026/12/04/into-the-crypt-part-1a-origins-and-china-hash-rate-exodus/) today, or browse the live [**12-Part Chronological Schedule & Master Index**](https://jimkrider.github.io/into-the-crypt/).
+Start reading [**Part 1 (1982–2008): Blind Signatures, the 1996 NSA Mint Audit & The Fall of Digital Gold**](https://jimkrider.github.io/2026/12/04/into-the-crypt-part-1a-origins-and-china-hash-rate-exodus/) today, or browse the live [**12-Part Chronological Schedule & Reference Dossiers**](https://jimkrider.github.io/into-the-crypt/).

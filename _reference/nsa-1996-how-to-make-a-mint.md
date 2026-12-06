@@ -9,9 +9,9 @@ citation: "Laurie Law, Susan Sabett & Jerry Solinas, How to Make a Mint: The Cry
 effective_date: "June 18, 1996 (NSA release); 1997 (American University Law Review)"
 authority: "National Security Agency (NSA), Office of Information Security Research and Technology"
 copyright_status: "Public Domain — U.S. federal government work authored by NSA employees in their official capacity (17 U.S.C. § 105)"
-series_parts: "Into the Crypt — Part 1A (Vol. 1, Chapter 1)"
+series_parts: "Into the Crypt — Part 1 (1982–2008)"
 date: 2026-12-04 17:30:00 -0500
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 On June 18, 1996 — more than twelve years before Satoshi Nakamoto posted the Bitcoin whitepaper to the Cryptography Mailing List — three researchers inside the National Security Agency's Office of Information Security Research and Technology released an unclassified 32-page cryptanalysis of anonymous electronic cash. Written by Laurie Law, Susan Sabett, and Jerry Solinas and reprinted the next year in *The American University Law Review* (`Vol. 46:1131–1162`), *How to Make a Mint: The Cryptography of Anonymous Electronic Cash* is a methodical engineering audit of six academic digital-cash architectures published between 1982 and 1995: `Chaum-Fiat-Naor`, `Brands`, `Ferguson`, `Okamoto-Ohta`, `Eng-Okamoto`, and `Stadler-Piveteau-Camenisch`.
@@ -57,8 +57,8 @@ On key management (`pp. 1157–1158`), **bank signing-key compromise** is catast
 
 Citing von Solms and Naccache (1992) and the 1996 National Research Council cryptography report (`pp. 1158–1162`), Law, Sabett, and Solinas warned that untraceable remote electronic cash invites money laundering, tax evasion, kidnapping ransom, blackmail, extortion, and `"information warfare"`. They evaluated **fair blind key escrow (`Stadler-Piveteau-Camenisch`, `EUROCRYPT '95`)** — encrypting withdrawal and deposit tags for court-ordered forward or backward tracing — and concluded that payment networks should protect consumer **privacy** without granting **untraceable anonymity**.
 
-## 5. Why It Matters in *Into the Crypt* Part 1A
+## 5. Why It Matters in *Into the Crypt* Part 1
 
-In [Into the Crypt — Part 1A](https://jimkrider.github.io/into-the-crypt/), *How to Make a Mint* explains why Satoshi Nakamoto's October 31, 2008 Bitcoin design abandoned blind-signature banks altogether. By replacing secret denomination keys with a public, hash-chained `UTXO` ledger ordered by `SHA-256` Proof-of-Work, Bitcoin eliminated bank key compromise, transferability bloat, binary-tree linkability, and hardware observer chips in one move — trading untraceable anonymity for **pseudonymous public verification**. That public transaction graph is why law enforcement later traced 11 major sovereign forfeitures, from Silk Road (2013–2021) to the 127,271 BTC Prince Holding Group action (2025), without any blind-signature escrow key.
+In [Into the Crypt — Part 1 (1982–2008)](https://jimkrider.github.io/2026/12/04/into-the-crypt-part-1a-origins-and-china-hash-rate-exodus/), *How to Make a Mint* explains why Satoshi Nakamoto's October 31, 2008 Bitcoin design abandoned blind-signature banks altogether. By replacing secret denomination keys with a public, hash-chained `UTXO` ledger ordered by `SHA-256` Proof-of-Work, Bitcoin eliminated bank key compromise, transferability bloat, binary-tree linkability, and hardware observer chips in one move — trading untraceable anonymity for **pseudonymous public verification**. That public transaction graph is why law enforcement later traced 11 major sovereign forfeitures, from Silk Road (2013–2021) to the 127,271 BTC Prince Holding Group action (2025), without any blind-signature escrow key.
 
 *Public-domain note: As a work prepared by officers or employees of the United States Government (National Security Agency) as part of their official duties, the June 18, 1996 NSA text is in the public domain under `17 U.S.C. § 105`.*

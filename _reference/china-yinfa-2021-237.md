@@ -9,9 +9,9 @@ citation: "People's Bank of China et al., Notice on Further Preventing and Resol
 effective_date: "September 24, 2021 (following Dec. 5, 2013 YinFa [2013] No. 289, Sept. 4, 2017 ICO ban, and May 21, 2021 FSDC order)"
 authority: "People's Bank of China (PBoC), Supreme People's Court (SPC), Supreme People's Procuratorate (SPP), NDRC & 7 Partner Ministries"
 copyright_status: "Official Public Regulatory Record — People's Republic of China ministerial circulars (publicly promulgated statutory and administrative notices)"
-series_parts: "Into the Crypt — Part 1A (Vol. 1, Chapter 4) & Part 2B (Vol. 2)"
+series_parts: "Into the Crypt — Part 5 (2020–2021) & Part 11 (2025–2026)"
 date: 2026-12-04 17:30:00 -0500
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 On September 24, 2021, ten Chinese central-government ministries, financial regulators, and supreme judicial organs jointly promulgated **Circular `YinFa [2021] No. 237`** (*Notice on Further Preventing and Resolving Risks of Speculation in Virtual Currency Trading*), paired the same day with the National Development and Reform Commission's (`NDRC`) industrial mining elimination directive, **`FaGaiYunXing [2021] No. 1283`**. Together, the two notices closed an eight-year regulatory arc that began in December 2013 and triggered the largest physical migration of computing hardware in the history of public blockchains.
