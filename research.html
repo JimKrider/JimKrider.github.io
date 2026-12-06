@@ -22,7 +22,7 @@ description: "Schedule K is a market-wide data collection and entity-graph proje
       <strong>Schedule K</strong> is an ongoing data-engineering and research system I've been building across the corners of the market I find most interesting. Rather than treating each topic as a one-off spreadsheet, the goal has been to collect and structure a deep, reusable database where companies, funds, custodians, regulators, and physical infrastructure all link together cleanly.
     </p>
     <p>
-      Under the hood, the database brings together more than 200 million rows of primary records &mdash; spanning 6,126 U.S. ETFs and 5,000+ institutional SEC 13F filers, corporate disclosures, options and derivatives positioning, Federal Reserve liquidity and multi-century macro panels (1789&ndash;2026), federal contract awards, regional power-grid pricing (<code>ERCOT</code>, <code>PJM</code>, <code>MISO</code>), FX regimes, and on-chain wallet clusters &mdash; tied together with deterministic entity crosswalks (<code>CIK</code>, <code>LEI</code>, <code>FIGI</code>, <code>CUSIP</code>, <code>UEI</code>).
+      Under the hood, the unified DuckDB router indexes <strong>1.05 billion+ rows</strong> across <strong>231 compressed Parquet datasets</strong> (195 canonical tables across a 17-layer knowledge graph and 35 data pillars) &mdash; spanning 441M+ rows of SEC XBRL financial statements and footnotes, 215M+ rows of institutional <code>13F</code> and <code>N-PORT</code> fund holdings across 6,126 U.S. ETFs, 5.71M UK Companies House registrants, 78M+ Bank for International Settlements (<code>BIS</code>) and G10 central-bank liquidity series, multi-decade options and short-volume microstructure, federal contract outlays, regional power grids (<code>ERCOT</code>, <code>PJM</code>, <code>MISO</code>, <code>CAISO</code>), and labeled L1 wallet clusters &mdash; joined deterministically across eight universal crosswalks.
     </p>
     <p>
       The essays I publish here are the surface layer of that work. Each writing series pulls from specific connected slices of the database, and the <a href="{{ '/projects/#open-source' | relative_url }}">open-source tools</a> I release come directly out of verifying and linking those datasets.
@@ -46,29 +46,29 @@ description: "Schedule K is a market-wide data collection and entity-graph proje
         </thead>
         <tbody>
           <tr>
-            <td><strong>Entity &amp; Identifier Crosswalks</strong></td>
-            <td><code>CIK</code>, <code>LEI</code>, <code>FIGI</code>, <code>CUSIP</code>, <code>UEI</code>, and <code>DTI</code> registries across corporate issuers, funds, and custodians.</td>
-            <td>Acts as the shared spine so a filing, a derivatives contract, a power-grid site, and an on-chain wallet resolve to the same legal entity without fuzzy-match collisions.</td>
+            <td><strong>Entity &amp; Identifier Crosswalks (8 Crosswalks)</strong></td>
+            <td><code>8</code> materialized crosswalks (<code>CIK</code>, <code>LEI</code>, 1940 Act <code>Series_ID</code>/<code>Class_ID</code>, <code>FIGI</code>, <code>CUSIP</code>, <code>ISIN</code>, <code>UEI</code>, <code>FDIC_Cert</code>/<code>RSSD_ID</code>, <code>EPA</code>/<code>EIA</code> plant IDs, <code>DTI</code>) plus <code>5.71M</code> UK Companies House entities.</td>
+            <td>Resolves corporate parents, subsidiaries, fund share classes, banks, power plants, and digital-asset venues to canonical entity IDs (<code>FtM_ID</code>) without fuzzy-match collisions.</td>
           </tr>
           <tr>
-            <td><strong>SEC Filings &amp; Fund Ownership</strong></td>
-            <td><code>13F-HR</code>, <code>N-PORT</code>, <code>N-CEN</code>, <code>Form 4</code>, and <code>S-1</code> disclosures across 5,000+ institutional filers and 6,126 U.S. ETFs.</td>
-            <td>Maps fund-of-funds look-through weights and authorized participant (AP) creation/redemption flows into underlying equities, treasuries, and digital-asset trusts.</td>
+            <td><strong>SEC Filings, XBRL &amp; Fund Ownership</strong></td>
+            <td><code>400.8M</code> XBRL footnote rows &amp; <code>40.9M</code> statement rows (<code>2009&ndash;2026</code>), <code>132.8M</code> <code>N-PORT</code> holdings (<code>2019&ndash;2026</code>), <code>82.3M</code> <code>13F</code> holdings (<code>1999&ndash;2026</code>), <code>N-CEN</code>, <code>Form 3/4/5</code>, <code>SC 13D/13G</code>, <code>Form D</code>/<code>ADV</code>, and <code>6,126</code> U.S. ETFs.</td>
+            <td>Computes Leontief fund-of-funds (<code>FoF</code>) look-through weights, authorized participant (<code>AP</code>) creation/redemption flows, insider activity, and corporate balance-sheet exposures.</td>
           </tr>
           <tr>
-            <td><strong>Macro, FX &amp; Historical Regimes</strong></td>
-            <td>Federal Reserve liquidity (<code>WALCL</code>, <code>TGA</code>, <code>RRP</code>), H.15 yields, 23 currency pairs, and boom-bust / press-panic panels back to 1789.</td>
-            <td>Supplies the dollar-liquidity and rate backdrop for ETF flows, corporate treasury issuance, and historical market-structure comparisons.</td>
+            <td><strong>Macro, Central-Bank Plumbing &amp; Historical Regimes</strong></td>
+            <td><code>78.1M</code> <code>BIS</code> global liquidity/credit rows, <code>33.1M</code> Philly Fed real-time macro vintages, <code>22.8M</code> G10 central-bank series, <code>2.17M</code> Fed <code>GSW</code> yield-curve rows, <code>WALCL - TGA - RRP</code>, <code>23</code> FX pairs, <code>8.8M</code> Kenneth French factor rows (<code>1926&ndash;2026</code>), and boom-bust / press panels back to <code>1789</code>.</td>
+            <td>Supplies the sovereign debt, dollar-liquidity, rate, and multi-century regime backdrop for ETF flows, treasury issuance, and cross-currency arbitrage.</td>
           </tr>
           <tr>
-            <td><strong>Derivatives &amp; On-Chain Custody</strong></td>
-            <td>Perpetual funding/OI, CME futures basis, CFTC COT, options gamma exposure (<code>GEX</code>), and labeled L1 custody wallet clusters.</td>
-            <td>Links exchange/custodian reserve movements and options hedging directly to SEC-filed ETFs and corporate treasury balance sheets.</td>
+            <td><strong>Derivatives, Microstructure &amp; On-Chain Custody</strong></td>
+            <td><code>43.1M</code> SEC <code>CNS</code> Fails-to-Deliver rows, FINRA <code>Reg SHO</code> daily short volume (<code>2009&ndash;2026</code>), SEC <code>MIDAS</code> &amp; <code>Rule 606</code>, Cboe options <code>GEX</code> &amp; volatility (<code>1990&ndash;2026</code>), CFTC <code>COT</code> (<code>1986&ndash;2026</code>), CME basis, perpetuals, and labeled L1 UTXO custody clusters.</td>
+            <td>Links settlement fails, dealer gamma positioning, futures basis, and L1 exchange/custodian reserve movements directly to SEC-filed funds and corporate treasuries.</td>
           </tr>
           <tr>
-            <td><strong>Fiscal Outlays &amp; Power Grids</strong></td>
-            <td>Treasury outlays, USAspending contract awards, and regional power-grid pricing across <code>ERCOT</code>, <code>PJM</code>, <code>MISO</code>, and <code>CAISO</code>.</td>
-            <td>Ties physical energy and compute economics (miners, data centers, and federal contractors) back to public company filings and equity sectors.</td>
+            <td><strong>Fiscal Outlays, Trade &amp; Power Grids</strong></td>
+            <td>Treasury <code>MTS</code>/<code>DTS</code> outlays and auctions (<code>1979&ndash;2026</code>), <code>USAspending</code> federal contract awards (<code>UEI</code>), <code>BTS</code> freight/port velocity, and regional ISO queues &amp; nodal <code>LMP</code> pricing (<code>ERCOT</code>, <code>PJM</code>, <code>MISO</code>, <code>CAISO</code>, <code>EIA-930</code>).</td>
+            <td>Connects physical electricity breakevens, data-center/miner grid queues, freight velocity, and federal procurement back to public company filings.</td>
           </tr>
         </tbody>
       </table>
