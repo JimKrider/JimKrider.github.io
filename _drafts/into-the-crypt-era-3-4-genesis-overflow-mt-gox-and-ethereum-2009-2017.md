@@ -28,7 +28,7 @@ Their solution was moving high-frequency payments off-chain into 2-of-2 multisig
 
 ### The GitHub Reality Check: 37.1x Infrastructure vs. Meme Coins
 
-Because this entire Schedule K project started back in August with meme coins, one of the first empirical questions I wanted to check in public GitHub data was whether open-source engineering actually mirrored the speculative noise on social media.
+Because this series began by examining meme coins inside Schedule K, one of the first empirical questions I wanted to check in public GitHub data was whether open-source engineering actually mirrored the speculative noise on social media.
 
 The numbers are not even close. Across 14 annual repository creation cohorts from 2013 through 2026, GitHub records **191,688 crypto infrastructure repositories** (core consensus clients, Layer-2 rollups, custody/MPC rails, wallets, and security verifiers) compared to **5,167 meme-coin repositories**—a lifetime engineering ratio of **37.1x**.
 

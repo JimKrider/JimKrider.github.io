@@ -1,14 +1,14 @@
 ---
 layout: post
 title: "Into the Crypt: From Meme Coins to Market Structure (12-Part Chronological Series & Master Index)"
-subtitle: "How an August meme-coin project turned into a 12-part chronological investigation of crypto's plumbing."
+subtitle: "How a narrow meme-coin study inside Schedule K turned into a 12-part chronological investigation of crypto's plumbing."
 date: 2026-12-04 16:00:00 -0500
 series_name: "Into the Crypt"
 series_part: "Series Roadmap · 12-Part Chronological Schedule"
 category_label: "Schedule K"
 track: "schedule-k"
 reading_time: "5 min read"
-description: "How a meme-coin data project started in August grew into Into the Crypt, a 1982–2026 year-by-year primary-source timeline and searchable Master Index of terms, people, protocols, statutes, and court dockets."
+description: "How a meme-coin study inside Schedule K grew into Into the Crypt, a 12-part chronological primary-source series and searchable Master Index (1982–2026)."
 primary_sources:
   - "Into the Crypt Series Hub & Searchable Master Index — https://jimkrider.github.io/into-the-crypt/"
   - "Schedule K Data Architecture — https://jimkrider.github.io/research/"
@@ -20,7 +20,7 @@ tags:
   - Research
 ---
 
-Back in August, this project started with a much narrower question: **what is actually happening underneath meme coins?**
+This series started with a much narrower question inside [Schedule K](https://jimkrider.github.io/research/): **what is actually happening underneath meme coins?**
 
 I was not interested in predicting which dog token would double overnight. I wanted to see the mechanics—who was launching tokens, where the liquidity was coming from, how much value validators and launchpads were extracting on the way through, and what showed up in court dockets and consumer complaint logs once the retail hype cooled off.
 
@@ -35,7 +35,7 @@ To understand why a retail token spikes on a Tuesday afternoon, you have to trac
 - **Lawsuits, bankruptcies, and federal rules:** Following retail losses lands you inside Chapter 11 dockets (`FTX`, `Mt. Gox`, `Celsius`, `Genesis`), FBI Internet Crime Complaint Center (`IC3`) and Consumer Financial Protection Bureau (`CFPB` `CCDB`) logs, state Bitcoin ATM bans, Office of the Comptroller of the Currency (`OCC`) national trust bank charters, and the Federal Register.
 - **Physical power grids:** Following Bitcoin mining economics after China's 2021 ban leads straight into Electric Reliability Council of Texas (`ERCOT`) and `PJM` Interconnection queues, Federal Energy Regulatory Commission (`FERC`) nuclear co-location disputes, and public miners signing long-term AI compute leases.
 
-What started in August as a meme-coin study inside [Schedule K](https://jimkrider.github.io/research/) turned into a full market-structure investigation spanning 1982 to 2026.
+What began as a meme-coin study inside [Schedule K](https://jimkrider.github.io/research/) turned into a full market-structure investigation spanning 1982 to 2026.
 
 ## Why I Built the Master Index First
 
