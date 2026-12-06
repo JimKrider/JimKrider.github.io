@@ -10,6 +10,8 @@ effective_date: "September 24, 2021 (following Dec. 5, 2013 YinFa [2013] No. 289
 authority: "People's Bank of China (PBoC), Supreme People's Court (SPC), Supreme People's Procuratorate (SPP), NDRC & 7 Partner Ministries"
 copyright_status: "Official Public Regulatory Record — People's Republic of China ministerial circulars (publicly promulgated statutory and administrative notices)"
 series_parts: "Into the Crypt — Part 5 (2020–2021) & Part 11 (2025–2026)"
+parent_post_url: "/research/#into-the-crypt"
+parent_post_label: "Schedule K — Into the Crypt"
 date: 2026-12-04 17:30:00 -0500
 last_modified_at: 2026-12-06
 ---
@@ -66,8 +68,8 @@ The hardware expelled from Sichuan, Xinjiang, Inner Mongolia, and Yunnan did not
 
 Meanwhile, Beijing drew a sharp jurisdictional boundary between mainland retail prohibition and controlled cross-border financial experimentation. While `YinFa [2021] No. 237` remained strictly enforced across the mainland, Chinese state financial institutions participated in the Bank for International Settlements (`BIS`) wholesale central bank digital currency platform **`Project mBridge`** alongside the Hong Kong Monetary Authority (`HKMA`). Hong Kong simultaneously built a licensed institutional digital-asset corridor, enacting the **`Hong Kong Stablecoins Ordinance (Cap. 656)`**, effective **August 1, 2025**.
 
-## 5. Why It Matters in *Into the Crypt* Part 1A
+## 5. Why It Matters in *Into the Crypt*
 
-In [Into the Crypt — Part 1A](https://jimkrider.github.io/into-the-crypt/), `YinFa [2021] No. 237` and `FaGaiYunXing [2021] No. 1283` serve as the ultimate real-world stress test of decentralized consensus. For years, skeptics argued that a single sovereign state hosting a majority of Bitcoin's mining hardware could kill or capture the network by cutting electricity. In the summer of 2021, the world's second-largest economy ran that exact experiment across four provinces and ten national ministries. The network lost 42.7% of its hash rate in six weeks, recalibrated difficulty, relocated its industrial base to `ERCOT` and `PJM`, and scaled past 1,052.23 EH/s (1.05 ZH/s) by November 2026 — proving that base-layer Proof-of-Work infrastructure is geographically portable in a way centralized banks and domestic exchanges never were.
+In [Into the Crypt](https://jimkrider.github.io/research/#into-the-crypt), `YinFa [2021] No. 237` and `FaGaiYunXing [2021] No. 1283` serve as the ultimate real-world stress test of decentralized consensus. For years, skeptics argued that a single sovereign state hosting a majority of Bitcoin's mining hardware could kill or capture the network by cutting electricity. In the summer of 2021, the world's second-largest economy ran that exact experiment across four provinces and ten national ministries. The network lost 42.7% of its hash rate in six weeks, recalibrated difficulty, relocated its industrial base to `ERCOT` and `PJM`, and scaled past 1,052.23 EH/s (1.05 ZH/s) by November 2026 — proving that base-layer Proof-of-Work infrastructure is geographically portable in a way centralized banks and domestic exchanges never were.
 
 *Public-record note: Circular `YinFa [2021] No. 237` and NDRC `FaGaiYunXing [2021] No. 1283` are official, publicly promulgated ministerial regulatory notices of the People's Republic of China.*

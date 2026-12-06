@@ -1,0 +1,80 @@
+---
+layout: layout
+title: "Writing"
+permalink: /writing/
+description: "Essays and field notes by Jim Krider on public filings, market structure (Schedule K), genealogy, and open-source tools."
+---
+
+<div class="subpage-shell">
+  <header class="post-header">
+    <span class="section-kicker">Essays &amp; Field Notes</span>
+    <h1 class="post-title">Writing</h1>
+    <p class="post-subtitle">Primary-source investigations, engineering notes, and archival history.</p>
+  </header>
+
+  <section class="site-section" aria-label="Published essays">
+    <div class="filter-bar" role="group" aria-label="Filter essays by project track">
+      <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">All Writing</button>
+      <button class="filter-btn" type="button" data-filter="schedule-k" aria-pressed="false">Schedule K</button>
+      <button class="filter-btn" type="button" data-filter="genealogy" aria-pressed="false">Genealogy</button>
+      <button class="filter-btn" type="button" data-filter="open-source" aria-pressed="false">Open Source</button>
+    </div>
+
+    <ul class="post-card-list" id="unified-list">
+      {% for post in site.posts %}
+      <li class="post-card post-item" data-track="{{ post.track | default: 'open-source' }}">
+        <div class="essay-meta">
+          {% if post.category_label %}<span class="meta-pill">{{ post.category_label }}</span>{% endif %}
+          <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time>
+          {% if post.reading_time %} &middot; {{ post.reading_time }}{% endif %}
+        </div>
+        <h2 class="essay-title">
+          <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+        </h2>
+        {% if post.description %}
+        <p class="essay-excerpt">{{ post.description }}</p>
+        {% endif %}
+      </li>
+      {% endfor %}
+    </ul>
+
+    <p id="unified-empty" class="empty-track-note" hidden>
+      No essays in this track yet &mdash; check <a href="{{ '/projects/' | relative_url }}">Projects</a> for dataset scope.
+    </p>
+  </section>
+
+  {% include substack-callout.html %}
+</div>
+
+<script>
+  (function () {
+    var buttons = document.querySelectorAll('.filter-bar .filter-btn');
+    var items = document.querySelectorAll('#unified-list .post-item');
+    var emptyNote = document.getElementById('unified-empty');
+    var validTracks = { 'schedule-k': true, 'genealogy': true, 'open-source': true };
+
+    function applyFilter(target) {
+      buttons.forEach(function (b) {
+        var isMatch = (b.getAttribute('data-filter') === target);
+        b.classList.toggle('active', isMatch);
+        b.setAttribute('aria-pressed', isMatch ? 'true' : 'false');
+      });
+      var shown = 0;
+      items.forEach(function (li) {
+        var match = (target === 'all') || (li.getAttribute('data-track') === target);
+        li.hidden = !match;
+        if (match) shown += 1;
+      });
+      if (emptyNote) emptyNote.hidden = (shown > 0);
+    }
+
+    buttons.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        applyFilter(btn.getAttribute('data-filter'));
+      });
+    });
+
+    var hash = (window.location.hash || '').replace('#', '');
+    if (validTracks[hash]) applyFilter(hash);
+  })();
+</script>

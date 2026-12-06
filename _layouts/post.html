@@ -3,8 +3,11 @@ layout: layout
 ---
 <article class="post-article">
   <nav class="breadcrumb" aria-label="Breadcrumb">
-    <a href="{{ '/projects/' | relative_url }}">&larr; Projects &amp; Research</a>
-    {% if page.category_label %}
+    <a href="{{ '/writing/' | relative_url }}">&larr; Writing</a>
+    {% if page.track == 'schedule-k' %}
+    <span class="breadcrumb-sep">/</span>
+    <a href="{{ '/research/' | relative_url }}">Schedule K</a>
+    {% elsif page.category_label %}
     <span class="breadcrumb-sep">/</span>
     <span>{{ page.category_label }}</span>
     {% endif %}
@@ -31,6 +34,23 @@ layout: layout
   <div class="post-body">
     {{ content }}
   </div>
+
+  {% if page.series_prev_url or page.series_next_url or page.series_next_note %}
+  <nav class="series-pager" aria-label="Series navigation" style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px; padding:16px 0; margin:28px 0; border-top:1px solid #DCE4EE; border-bottom:1px solid #DCE4EE; font-size:0.95rem;">
+    <div>
+      {% if page.series_prev_url %}
+      <a href="{{ page.series_prev_url | relative_url }}">&larr; {{ page.series_prev_label | default: 'Previous' }}</a>
+      {% endif %}
+    </div>
+    <div style="text-align:right; margin-left:auto;">
+      {% if page.series_next_url %}
+      <a href="{{ page.series_next_url | relative_url }}">Next: {{ page.series_next_label | default: 'Next Part' }} &rarr;</a>
+      {% elsif page.series_next_note %}
+      <span style="color:#475569;">{{ page.series_next_note }}</span>
+      {% endif %}
+    </div>
+  </nav>
+  {% endif %}
 
   {% if page.primary_sources %}
   <section class="sources-ledger" aria-label="Sources and code referenced">

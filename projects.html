@@ -1,18 +1,13 @@
 ---
 layout: layout
-title: "Projects & Research"
+title: "Projects"
 description: "Research projects and open-source tools by Jim Krider: Schedule K, a 14-generation family archive, and Python verification utilities."
 ---
 
 <section class="projects-hero">
   <div class="projects-hero-copy">
-    <h1 class="post-title">Projects &amp; Research</h1>
-    <p class="post-subtitle">Primary-source datasets, family history, and open-source verification tools &mdash; browse the three active tracks below or jump straight to the published essays.</p>
-
-    <div class="home-actions">
-      <a class="btn-primary" href="#essays-heading">Jump to Writing &rarr;</a>
-      <a class="btn-secondary" href="#active-tracks-heading">3 Research Projects</a>
-    </div>
+    <h1 class="post-title">Projects</h1>
+    <p class="post-subtitle">Primary-source datasets, family history, and open-source verification tools.</p>
   </div>
 
   <figure class="hawk-stage">
@@ -39,7 +34,7 @@ description: "Research projects and open-source tools by Jim Krider: Schedule K,
       <div class="theme-label">Market &amp; Regulatory Data</div>
       <h3 class="theme-name"><a href="{{ '/research/' | relative_url }}">Schedule K</a></h3>
       <p class="theme-copy">Ongoing 200M+ row market-wide dataset and entity graph spanning 6,126 U.S. ETFs, 5,000+ SEC 13F filers, Fed liquidity, derivatives, and regional power grids.</p>
-      <div class="theme-footer"><a href="{{ '/research/' | relative_url }}">System Overview</a> &middot; <a href="{{ '/into-the-crypt/' | relative_url }}">Into the Crypt Series &rarr;</a></div>
+      <div class="theme-footer"><a href="{{ '/research/' | relative_url }}">Schedule K overview &amp; series &rarr;</a></div>
     </div>
 
     <div class="theme-card track-genealogy" data-track="genealogy">
@@ -57,88 +52,3 @@ description: "Research projects and open-source tools by Jim Krider: Schedule K,
     </div>
   </div>
 </section>
-
-<section class="site-section section-split" aria-labelledby="essays-heading">
-  <div class="section-sidebar">
-    <span class="section-kicker">Archive</span>
-    <h2 class="section-title" id="essays-heading">Essays &amp; Field Notes</h2>
-    <p class="section-desc">Published deep dives and engineering notes filtered by project track.</p>
-  </div>
-
-  <div class="section-content">
-    <div class="filter-bar" role="group" aria-label="Filter essays by project track">
-      <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">All Writing</button>
-      <button class="filter-btn" type="button" data-filter="schedule-k" aria-pressed="false">Schedule K</button>
-      <button class="filter-btn" type="button" data-filter="genealogy" aria-pressed="false">Genealogy</button>
-      <button class="filter-btn" type="button" data-filter="open-source" aria-pressed="false">Open Source</button>
-    </div>
-
-    <ul class="post-card-list" id="unified-list">
-      {% for post in site.posts %}
-      <li class="post-card post-item" data-track="{{ post.track | default: 'open-source' }}">
-        <div class="essay-meta">
-          {% if post.category_label %}<span class="meta-pill">{{ post.category_label }}</span>{% endif %}
-          <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time>
-          {% if post.reading_time %} &middot; {{ post.reading_time }}{% endif %}
-        </div>
-        <h3 class="essay-title">
-          <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
-        </h3>
-        {% if post.description %}
-        <p class="essay-excerpt">{{ post.description }}</p>
-        {% endif %}
-      </li>
-      {% endfor %}
-    </ul>
-
-    <p id="unified-empty" class="empty-track-note" hidden>
-      First essays for this track are in progress &mdash; open the project card above for dataset scope and upcoming parts.
-    </p>
-  </div>
-</section>
-
-<script>
-  (function () {
-    var buttons = document.querySelectorAll('.filter-bar .filter-btn');
-    var cards = document.querySelectorAll('#project-cards .theme-card');
-    var items = document.querySelectorAll('#unified-list .post-item');
-    var emptyNote = document.getElementById('unified-empty');
-    var validTracks = { 'schedule-k': true, 'genealogy': true, 'open-source': true };
-
-    function applyFilter(target) {
-      buttons.forEach(function (b) {
-        var isMatch = (b.getAttribute('data-filter') === target);
-        b.classList.toggle('active', isMatch);
-        b.setAttribute('aria-pressed', isMatch ? 'true' : 'false');
-      });
-      cards.forEach(function (card) {
-        card.hidden = (target !== 'all') && (card.getAttribute('data-track') !== target);
-      });
-      var shown = 0;
-      items.forEach(function (li) {
-        var match = (target === 'all') || (li.getAttribute('data-track') === target);
-        li.hidden = !match;
-        if (match) shown += 1;
-      });
-      if (emptyNote) emptyNote.hidden = (shown > 0);
-    }
-
-    buttons.forEach(function (btn) {
-      btn.addEventListener('click', function () {
-        var target = btn.getAttribute('data-filter');
-        applyFilter(target);
-        if (history.replaceState) {
-          history.replaceState(null, '', target === 'all' ? window.location.pathname : '#' + target);
-        }
-      });
-    });
-
-    function syncFromHash() {
-      var hash = (window.location.hash || '').replace('#', '');
-      applyFilter(validTracks[hash] ? hash : 'all');
-    }
-
-    window.addEventListener('hashchange', syncFromHash);
-    syncFromHash();
-  })();
-</script>

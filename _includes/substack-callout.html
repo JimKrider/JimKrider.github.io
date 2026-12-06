@@ -3,11 +3,11 @@
     <div class="substack-eyebrow">Weekly Series Dispatch</div>
     <h3 class="substack-heading">Get each <em>Into the Crypt</em> installment by email</h3>
     <p>
-      All 12 weekly essays publish first on <a href="{{ '/into-the-crypt/' | relative_url }}">jimkrider.github.io</a> alongside standalone primary-source reference dossiers.
+      All 12 weekly essays publish first on <a href="{{ '/writing/' | relative_url }}">jimkrider.github.io</a>, with email delivery on Substack as each Monday installment goes live.
       {% if site.substack_url and site.substack_url != "" %}
-      Subscribe on Substack for email delivery as each Monday installment goes live, or follow via RSS.
+      Subscribe on Substack or follow via RSS.
       {% else %}
-      Weekly Monday email dispatches are live alongside the 12-week schedule &mdash; bookmark the hub or subscribe via RSS today.
+      Bookmark the writing feed or subscribe via RSS today.
       {% endif %}
     </p>
   </div>
@@ -15,7 +15,7 @@
     {% if site.substack_url and site.substack_url != "" %}
     <a class="btn-primary" href="{{ site.substack_url }}" target="_blank" rel="noopener noreferrer">Subscribe on Substack</a>
     {% else %}
-    <a class="btn-primary" href="{{ '/into-the-crypt/' | relative_url }}">View 12-Week Schedule</a>
+    <a class="btn-primary" href="{{ '/writing/' | relative_url }}">View All Writing</a>
     {% endif %}
     <a class="btn-secondary" href="{{ '/atom.xml' | relative_url }}">RSS Feed</a>
   </div>

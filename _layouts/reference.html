@@ -21,7 +21,7 @@ layout: layout
       "isPartOf": {
         "@type": "CreativeWorkSeries",
         "name": "Into the Crypt — Primary-Source Reference Dossiers",
-        "url": "{{ '/into-the-crypt/' | absolute_url }}"
+        "url": "{{ '/research/#into-the-crypt' | absolute_url }}"
       }
     },
     {
@@ -30,24 +30,18 @@ layout: layout
         {
           "@type": "ListItem",
           "position": 1,
-          "name": "Projects & Research",
-          "item": "{{ '/projects/' | absolute_url }}"
+          "name": "Writing",
+          "item": "{{ '/writing/' | absolute_url }}"
         },
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Into the Crypt",
-          "item": "{{ '/into-the-crypt/' | absolute_url }}"
+          "name": {{ page.parent_post_label | default: "Into the Crypt — Part 1 (1982–2008)" | jsonify }},
+          "item": "{{ page.parent_post_url | default: '/2026/12/04/into-the-crypt-part-1a-origins-and-china-hash-rate-exodus/' | absolute_url }}"
         },
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "Reference",
-          "item": "{{ '/into-the-crypt/#reference-dossiers' | absolute_url }}"
-        },
-        {
-          "@type": "ListItem",
-          "position": 4,
           "name": {{ page.title | jsonify }},
           "item": {{ canonical_url | jsonify }}
         }
@@ -58,7 +52,7 @@ layout: layout
       "name": {{ page.defined_term | default: page.title | jsonify }},
       "description": {{ page.description | jsonify }},
       "url": {{ canonical_url | jsonify }},
-      "inDefinedTermSet": "{{ '/into-the-crypt/' | absolute_url }}"
+      "inDefinedTermSet": "{{ '/research/#into-the-crypt' | absolute_url }}"
     }
   ]
 }
@@ -66,13 +60,11 @@ layout: layout
 
 <div class="subpage-shell hub-shell">
   <nav class="breadcrumb" aria-label="Breadcrumb">
-    <a href="{{ '/projects/' | relative_url }}">&larr; Projects &amp; Research</a>
+    <a href="{{ '/writing/' | relative_url }}">&larr; Writing</a>
     <span class="breadcrumb-sep">/</span>
-    <a href="{{ '/into-the-crypt/' | relative_url }}">Into the Crypt</a>
+    <a href="{{ page.parent_post_url | default: '/2026/12/04/into-the-crypt-part-1a-origins-and-china-hash-rate-exodus/' | relative_url }}">{{ page.parent_post_label | default: "Into the Crypt — Part 1 (1982–2008)" }}</a>
     <span class="breadcrumb-sep">/</span>
-    <a href="{{ '/into-the-crypt/#reference-dossiers' | relative_url }}">Reference</a>
-    <span class="breadcrumb-sep">/</span>
-    <span>{{ page.title }}</span>
+    <span>Reference Dossier</span>
   </nav>
 
   <header class="post-header">

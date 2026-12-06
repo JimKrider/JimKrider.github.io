@@ -4,13 +4,14 @@ title: "Into the Crypt: From Meme Coins to Market Structure (12-Part Chronologic
 subtitle: "How a narrow meme-coin study inside Schedule K turned into a 12-part chronological investigation of crypto's plumbing."
 date: 2026-12-04 16:00:00 -0500
 series_name: "Into the Crypt"
-series_part: "Series Roadmap · 12-Part Chronological Schedule"
+series_part: "Series Introduction · 12-Part Chronological Schedule"
+series_next_url: "/2026/12/04/into-the-crypt-part-1a-origins-and-china-hash-rate-exodus/"
+series_next_label: "Part 1 (1982–2008): Blind Signatures, the 1996 NSA Mint Audit & The Fall of Digital Gold"
 category_label: "Schedule K"
 track: "schedule-k"
 reading_time: "5 min read"
-description: "How a meme-coin study inside Schedule K grew into Into the Crypt, a 12-part chronological primary-source series and companion reference dossier collection (1982–2026)."
+description: "How a meme-coin study inside Schedule K grew into Into the Crypt, a 12-part chronological primary-source series (1982–2026)."
 primary_sources:
-  - "Into the Crypt Series Hub — https://jimkrider.github.io/into-the-crypt/"
   - "Schedule K Data Architecture — https://jimkrider.github.io/research/"
   - "Primary public filings: SEC EDGAR (13F-HR, N-CEN, N-PORT, N-MFP3), Federal Register, U.S. Treasury TIC, FERC EL25-49, FBI IC3, CFPB CCDB, and Chapter 11 dockets"
 tags:
@@ -37,37 +38,25 @@ To understand why a retail token spikes on a Tuesday afternoon, you have to trac
 
 What began as a meme-coin study inside [Schedule K](https://jimkrider.github.io/research/) turned into a full market-structure investigation spanning 1982 to 2026.
 
-## Companion Primary-Source Reference Dossiers
-
-If you spend a few months reading crypto filings, the hardest part is not finding opinions—it is keeping the underlying primary documents straight without drowning every essay in twenty-page footnotes.
-
-Instead of burying patents, Federal Register rulemakings, cryptographic papers, and court opinions inside a single giant glossary list, each weekly installment in [**Into the Crypt**](https://jimkrider.github.io/into-the-crypt/) breaks out its core primary-source pillars into standalone **Reference Dossiers**. Alongside Part 1 (`1982–2008`) today, five full primary-source dossiers are live:
-
-- [Blind Signatures, Slope Unmasking & The Chapter 11 of DigiCash (1982–1998)](https://jimkrider.github.io/into-the-crypt/reference/chaum-blind-signatures-and-digicash-1982-1998/)
-- [NSA (1996): How to Make a Mint — The Cryptography of Anonymous Electronic Cash](https://jimkrider.github.io/into-the-crypt/reference/nsa-1996-how-to-make-a-mint/)
-- [Stored-Value Cards, Bank Pilots & The First Federal E-Money Rulebook (1994–1999)](https://jimkrider.github.io/into-the-crypt/reference/federal-emoney-rulebook-1995-1999/)
-- [The Mintless Toolkit: Linked Timestamps, Proof-of-Work, RPOW & Bit Gold (1980–2005)](https://jimkrider.github.io/into-the-crypt/reference/mintless-toolkit-timestamps-pow-bit-gold-1980-2005/)
-- [Digital Gold on Trial: e-gold, USA PATRIOT Act Section 373 & 18 U.S.C. § 1960 (1996–2008)](https://jimkrider.github.io/into-the-crypt/reference/e-gold-patriot-act-and-section-1960-1996-2008/)
-
 ## The 12-Part Chronological Monday Schedule (`1982–2026`)
 
-The series runs as twelve chronological weekly dispatches from **1982 through 2026** in the [**Into the Crypt Hub**](https://jimkrider.github.io/into-the-crypt/). **Part 1 (`1982–2008`)** is live now, with **Parts 2–12** publishing every Monday from **December 14, 2026** through **February 22, 2027**:
+The series runs as twelve chronological weekly dispatches from **1982 through 2026**. **Part 1 (`1982–2008`)** is live now, with **Parts 2–12** publishing every Monday from **December 14, 2026** through **February 22, 2027**:
 
 | Part | Span | Release Date | Chronological Scope & Primary Sources |
 | :--- | :--- | :--- | :--- |
 | [**Part 1**](https://jimkrider.github.io/2026/12/04/into-the-crypt-part-1a-origins-and-china-hash-rate-exodus/) | `1982–2008` | **Live · Dec 6, 2026** | Chaum blind signatures (`US 4,759,063`), Brands, Ferguson, Okamoto, Mondex, 1996 NSA *How to Make a Mint*, Fed/FDIC/FinCEN rules, Hashcash, `b-money`, `RPOW`, `Bit Gold`, *U.S. v. E-Gold*, and Satoshi's Oct. 2008 whitepaper. |
-| [**Part 2**](https://jimkrider.github.io/into-the-crypt/#part-2) | `2009–2013` | Mon, Dec 14, 2026 | Bitcoin Block 0, the 2010 `184.4B` overflow bug, Litecoin Scrypt, first halving, FinCEN `FIN-2013-G001`, Liberty Reserve `§ 311`, Silk Road, and Dogecoin. |
-| [**Part 3**](https://jimkrider.github.io/into-the-crypt/#part-3) | `2014–2016` | Mon, Dec 21, 2026 | Mt. Gox (`850,000 BTC`), IRS `Notice 2014-21`, Tether & Ethereum whitepapers, NYDFS `BitLicense`, `ERC-20`, Lightning Network, and The DAO fork. |
-| [**Part 4**](https://jimkrider.github.io/into-the-crypt/#part-4) | `2017–2019` | Mon, Dec 28, 2026 | SEC Section 21(a) DAO Report (`34-81207`), Winklevoss spot ETP denials, CME/Cboe Bitcoin futures, the 2018 winter, FinCEN `FIN-2019-G001`, and FATF Travel Rule. |
-| [**Part 5**](https://jimkrider.github.io/into-the-crypt/#part-5) | `2020–2021` | Mon, Jan 4, 2027 | OCC `IL 1170/1172/1174`, China's `YinFa [2021] No. 237` `-42.7%` hash-rate exodus, CFTC *In re Tether* (`$41M`), and `BITO` futures ETF. |
-| [**Part 6**](https://jimkrider.github.io/into-the-crypt/#part-6) | `2022` | Mon, Jan 11, 2027 | Terra/UST, 3AC, Voyager, Celsius, and FTX collapses (`$75.57B` claims across eight `2014–2024` estates), `§ 502(b)` petition-date caps, `SAB 121`, and OFAC Tornado Cash sanctions. |
-| [**Part 7**](https://jimkrider.github.io/into-the-crypt/#part-7) | `2023` | Mon, Jan 18, 2027 | Silvergate/SVB/Signature closures, *Grayscale v. SEC*, EU `MiCA`, `FASB ASU 2023-08`, and `$0.00` L1 51% losses vs. `$13.30B` custody/bridge heists (`71.9%` DPRK). |
-| [**Part 8**](https://jimkrider.github.io/into-the-crypt/#part-8) | `2024` | Mon, Jan 25, 2027 | Spot BTC/ETH ETPs (`175` global ETPs), 10-quarter `13F` ramp (`50.3%` `IBIT` options), `$43.05B` `N-CEN` APs, SEC `MIDAS` dark-pool flow, and *Van Loon*. |
-| [**Part 9**](https://jimkrider.github.io/into-the-crypt/#part-9) | `2024–2025` | Mon, Feb 1, 2027 | 26-year Treasury `TIC` flip (`60.2%` private), Tether (`$132.4B`) & Circle (`$62.5B`) T-bills, `$8.65B` tokenized Treasuries, `$925.55B` remittances, and 32-country banking rails. |
-| [**Part 10**](https://jimkrider.github.io/into-the-crypt/#part-10) | `2025` | Mon, Feb 8, 2027 | `SAB 122`, CRA repeal, EO `14178/14233`, `GENIUS Act`, `1,016,578 BTC` across 8 corporate treasuries, `606` Form D/ADV funds (`$111.03B`), `$11.55B` M&A, and `$14.3B` Chen Zhi seizure. |
-| [**Part 11**](https://jimkrider.github.io/into-the-crypt/#part-11) | `2025–2026` | Mon, Feb 15, 2027 | `+33.7%` electricity inflation, `607 GW` ISO queues (`410 GW` `ERCOT`), FERC `EL25-49`, `$128.18B` miner AI/HPC leases, and Linux Foundation `x402` USDC rails. |
-| [**Part 12**](https://jimkrider.github.io/into-the-crypt/#part-12) | `2026` | Mon, Feb 22, 2027 | Fairshake (`$136.93M`), 9 OCC trust charters, 53-day 41-rule blitz, MN `SF 3868` BTM ban, `28,046` CFPB complaints, `74.2%` fear vs. `37.1x` code, and `FIPS 203–205` / `BIP-360` / NSA `CNSA 2.0`. |
+| **Part 2** | `2009–2013` | Mon, Dec 14, 2026 | Bitcoin Block 0, the 2010 `184.4B` overflow bug, Litecoin Scrypt, first halving, FinCEN `FIN-2013-G001`, Liberty Reserve `§ 311`, Silk Road, and Dogecoin. |
+| **Part 3** | `2014–2016` | Mon, Dec 21, 2026 | Mt. Gox (`850,000 BTC`), IRS `Notice 2014-21`, Tether & Ethereum whitepapers, NYDFS `BitLicense`, `ERC-20`, Lightning Network, and The DAO fork. |
+| **Part 4** | `2017–2019` | Mon, Dec 28, 2026 | SEC Section 21(a) DAO Report (`34-81207`), Winklevoss spot ETP denials, CME/Cboe Bitcoin futures, the 2018 winter, FinCEN `FIN-2019-G001`, and FATF Travel Rule. |
+| **Part 5** | `2020–2021` | Mon, Jan 4, 2027 | OCC `IL 1170/1172/1174`, China's `YinFa [2021] No. 237` `-42.7%` hash-rate exodus, CFTC *In re Tether* (`$41M`), and `BITO` futures ETF. |
+| **Part 6** | `2022` | Mon, Jan 11, 2027 | Terra/UST, 3AC, Voyager, Celsius, and FTX collapses (`$75.57B` claims across eight `2014–2024` estates), `§ 502(b)` petition-date caps, `SAB 121`, and OFAC Tornado Cash sanctions. |
+| **Part 7** | `2023` | Mon, Jan 18, 2027 | Silvergate/SVB/Signature closures, *Grayscale v. SEC*, EU `MiCA`, `FASB ASU 2023-08`, and `$0.00` L1 51% losses vs. `$13.30B` custody/bridge heists (`71.9%` DPRK). |
+| **Part 8** | `2024` | Mon, Jan 25, 2027 | Spot BTC/ETH ETPs (`175` global ETPs), 10-quarter `13F` ramp (`50.3%` `IBIT` options), `$43.05B` `N-CEN` APs, SEC `MIDAS` dark-pool flow, and *Van Loon*. |
+| **Part 9** | `2024–2025` | Mon, Feb 1, 2027 | 26-year Treasury `TIC` flip (`60.2%` private), Tether (`$132.4B`) & Circle (`$62.5B`) T-bills, `$8.65B` tokenized Treasuries, `$925.55B` remittances, and 32-country banking rails. |
+| **Part 10** | `2025` | Mon, Feb 8, 2027 | `SAB 122`, CRA repeal, EO `14178/14233`, `GENIUS Act`, `1,016,578 BTC` across 8 corporate treasuries, `606` Form D/ADV funds (`$111.03B`), `$11.55B` M&A, and `$14.3B` Chen Zhi seizure. |
+| **Part 11** | `2025–2026` | Mon, Feb 15, 2027 | `+33.7%` electricity inflation, `607 GW` ISO queues (`410 GW` `ERCOT`), FERC `EL25-49`, `$128.18B` miner AI/HPC leases, and Linux Foundation `x402` USDC rails. |
+| **Part 12** | `2026` | Mon, Feb 22, 2027 | Fairshake (`$136.93M`), 9 OCC trust charters, 53-day 41-rule blitz, MN `SF 3868` BTM ban, `28,046` CFPB complaints, `74.2%` fear vs. `37.1x` code, and `FIPS 203–205` / `BIP-360` / NSA `CNSA 2.0`. |
 
 ## Where to Start
 
-Start reading [**Part 1 (1982–2008): Blind Signatures, the 1996 NSA Mint Audit & The Fall of Digital Gold**](https://jimkrider.github.io/2026/12/04/into-the-crypt-part-1a-origins-and-china-hash-rate-exodus/) today, or browse the live [**12-Part Chronological Schedule & Reference Dossiers**](https://jimkrider.github.io/into-the-crypt/).
+Continue straight to [**Part 1 (1982–2008): Blind Signatures, the 1996 NSA Mint Audit & The Fall of Digital Gold**](https://jimkrider.github.io/2026/12/04/into-the-crypt-part-1a-origins-and-china-hash-rate-exodus/).
