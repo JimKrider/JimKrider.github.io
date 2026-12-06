@@ -25,7 +25,7 @@ NEW_MARKERS = [
     ("org-digicash", "Companies & Protocols", "DigiCash B.V.", "Chaum Blind-Signature E-Cash Issuer (1989–1998)", "Amsterdam firm founded by David Chaum to commercialize blind-signed ecash; piloted with Mark Twain Bank in 1995 before filing Chapter 11 in Nov. 1998.", "Netherlands / Missouri", "Timeline 1989–1998", "cat-org"),
     ("org-e-gold", "Companies & Protocols", "e-gold", "Bullion-Backed Digital Gold Currency (1996–2008)", "Digital currency launched by Douglas Jackson backed 100% by allocated gold bullion; indicted under 18 U.S.C. 1960 in April 2007.", "Nevis / Florida", "Timeline 1996–2008", "cat-org"),
     ("org-liberty-reserve", "Companies & Protocols", "Liberty Reserve", "Costa Rica Centralized Digital Currency (2006–2013)", "Centralized digital currency founded by Arthur Budovsky in 2006; shut down by DOJ and designated under FinCEN Section 311 (78 FR 34169) in May 2013.", "Costa Rica / SDNY", "Timeline 2006, 2013", "cat-org"),
-    ("org-mondex", "Companies & Protocols", "Mondex", "Smart-Card Stored-Value Purse (1994–1998)", "National Westminster Bank / MasterCard electronic purse piloted in Swindon, UK (1994) and audited in the 1996 NSA paper and OCC CA #267 (1998).", "United Kingdom / US", "Timeline 1994–1998", "cat-org"),
+    ("org-mondex", "Companies & Protocols", "Mondex", "Smart-Card Stored-Value Purse (1994–1998)", "National Westminster Bank / MasterCard electronic purse piloted in Swindon, UK (1994) and audited in the 1996 NSA paper.", "United Kingdom / US", "Timeline 1994–1998", "cat-org"),
     ("person-stefan-brands", "People", "Stefan Brands", "Cryptographer & Offline E-Cash Author (1993)", "Authored the single-term offline electronic cash protocol audited as Protocol 2 in the NSA's 1996 How to Make a Mint paper.", "Netherlands / Canada", "Timeline 1993, 1996", "cat-person"),
     ("person-tatsuaki-okamoto", "People", "Tatsuaki Okamoto", "Cryptographer & Divisible E-Cash Co-Author (1991–1995)", "Co-authored Okamoto-Ohta (1991) and Eng-Okamoto (1994) divisible electronic cash protocols audited by the NSA in 1996.", "Japan (NTT)", "Timeline 1991–1996", "cat-person"),
     ("term-rpow", "Terminology", "RPOW", "Reusable Proofs of Work (Hal Finney, 2004)", "Hardware-attested system converting Hashcash proof-of-work tokens into transferable signed units via an IBM 4758 HSM.", "Pre-Bitcoin PoW", "Timeline 2004", "cat-terminology"),
@@ -292,7 +292,7 @@ def main() -> int:
     total_markers = len(terms_list)
     ld_obj["@graph"][0]["name"] = "Into the Crypt — 1982–2026 Chronological Timeline & Master Index"
     ld_obj["@graph"][0]["description"] = f"45-year primary-source chronological spine (1982-2026) and {total_markers}-marker Master Index covering cryptographic origins, digital gold, regulation, ETPs, stablecoins, and power grids."
-    ld_obj["@graph"][0]["numberOfItems"] = timeline["total_events"]
+    ld_obj["@graph"][0]["numberOfItems"] = len(ld_obj["@graph"][0].get("itemListElement", []))
 
     # Extract original Master Index section
     mi_start = orig_html.index('  <section class="site-section" id="master-index"')

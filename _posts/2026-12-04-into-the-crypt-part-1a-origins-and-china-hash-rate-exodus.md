@@ -11,7 +11,7 @@ reading_time: "18 min read"
 description: "Part 1 of Into the Crypt (1982–2008): primary-source history from Chaum's 1982 blind signatures, Mondex, DigiCash, and the 1996 NSA electronic-cash audit through Hashcash, RPOW, Bit Gold, e-gold's 2008 federal plea, and Satoshi's October 2008 whitepaper."
 primary_sources:
   - "David Chaum (CRYPTO '82; CACM Oct. 1985; U.S. Patent 4,759,063) & Chaum, Fiat & Naor (CRYPTO '88)"
-  - "Stefan Brands (CRYPTO '93), Niels Ferguson (EUROCRYPT '93), Okamoto-Ohta (1991), Eng-Okamoto (1994), Okamoto (1995) & Mondex (U.S. Patent 5,453,601)"
+  - "Stefan Brands (CRYPTO '93), Niels Ferguson (EUROCRYPT '93), Okamoto-Ohta (1991), Eng-Okamoto (1994), Okamoto (1995) & Mondex Smart-Card Purse (1994)"
   - "NSA Law, Sabett & Solinas, 'How to Make a Mint' (June 18, 1996; 46 Am. U. L. Rev. 1131)"
   - "Fed Reg E Proposal (61 FR 19696), FDIC Opinion No. 8 (61 FR 40490), FinCEN MSB Rule (64 FR 45438) & USA PATRIOT Act Sec. 373"
   - "Haber-Stornetta (1991, 1997), Dwork-Naor (1992), Back Hashcash (1997/2002), Dai b-money (1998), Finney RPOW (2004), Szabo Bit Gold (2005)"
@@ -53,7 +53,7 @@ In the commercial world, builders pressed ahead anyway:
 | 1982–1988 | Blind Signatures & Offline E-Cash | David Chaum, Amos Fiat & Moni Naor | Blind RSA (`r^v M mod N`) & `cut-and-choose` | Granted U.S. Patent `4,759,063` (July 19, 1988); laid the mathematical base for DigiCash. |
 | 1989–1994 | [`DigiCash B.V.`](https://jimkrider.github.io/into-the-crypt/#org-digicash) & First Web `ecash` | David Chaum | Blind-signed bearer tokens over TCP/IP | Founded in Amsterdam (1989); executed first World Wide Web `ecash` trial in 1994. |
 | 1991–1995 | Divisible & Single-Term Offline Cash | Tatsuaki Okamoto, Stefan Brands & Niels Ferguson | Binary-tree denominations & slope recovery | Eliminated `2K` coin bloat; audited as Protocols 2–4 in the 1996 NSA paper. |
-| 1994 | [`Mondex`](https://jimkrider.github.io/into-the-crypt/#org-mondex) Smart-Card Purse | NatWest, Midland Bank & Tim Jones / Graham Higgins | Tamper-resistant smart-card chip (`US 5,453,601`) | Piloted in Swindon, UK; later backed by Office of the Comptroller of the Currency (`OCC`) Conditional Approval `#267` (Jan. 1998). |
+| 1994 | [`Mondex`](https://jimkrider.github.io/into-the-crypt/#org-mondex) Smart-Card Purse | NatWest, Midland Bank & Tim Jones / Graham Higgins | Tamper-resistant smart-card chip purse | Piloted in Swindon, UK (1994); separately, Citibank patented an electronic-monetary system (`U.S. Patent 5,453,601`, granted 1995) and Office of the Comptroller of the Currency (`OCC`) Conditional Approval `#267` (Jan. 12, 1998) authorized Zions First National Bank's digital-signature certification authority subsidiary. |
 | 1995 | [Mark Twain Bank](https://jimkrider.github.io/into-the-crypt/#org-mark-twain-bank-1995-ecash-pilot) Pilot & House Hearing | Mark Twain Bank (St. Louis) & U.S. House Banking | First live U.S. dollar `ecash` bank accounts | Ran 1995–1998; Congress opened *The Future of Money* hearings (`Serial No. 104-42`) on Oct. 11, 1995. |
 | 1996–1998 | CyberCash & `DigiCash` Insolvency | CyberCash Inc. (`RFC 1898`) & `DigiCash Inc.` | Server-mediated micropayments & Chapter 11 | DigiCash filed Chapter 11 (`Bankr. E.D. Mo. 98-53489`) on Nov. 4, 1998 after slow bank adoption. |
 
@@ -95,7 +95,7 @@ When I mapped Satoshi Nakamoto's citations onto the timeline, every single techn
 | :--- | :--- | :--- | :--- | :--- |
 | Ref. `[7]` | 1980 | Ralph C. Merkle | *Protocols for Public Key Cryptosystems* | Merkle hash trees for compact transaction inclusion proofs. |
 | Ref. `[3]` | 1991 | Stuart Haber & W. Scott Stornetta | *How to Time-Stamp a Digital Document* | Linked cryptographic hash chain preventing backdated edits. |
-| Ref. `[4]` | 1992 | Dave Bayer, Stuart Haber & W. Scott Stornetta | *Improving the Efficiency and Reliability of Digital Time-Stamping* | Batching timestamped records inside Merkle trees. |
+| Ref. `[4]` | 1993 | Dave Bayer, Stuart Haber & W. Scott Stornetta | *Improving the Efficiency and Reliability of Digital Time-Stamping* | Batching timestamped records inside Merkle trees (*Sequences II*, 1993). |
 | Ref. `[5]` | 1997 | Stuart Haber & W. Scott Stornetta | *Secure Names for Bit-Strings* | Hash-committed naming and integrity verification across blocks. |
 | Ref. `[1]` | 1998 | Wei Dai | *b-money* | Distributed consensus ledger & broadcast balance accounting. |
 | Ref. `[2]` | 1999 | H. Massias, X. Serret Avila & J.-J. Quisquater | *Design of a Secure Timestamping Service with Minimal Trust* | Minimal-trust timestamp ordering without a central clock authority. |
