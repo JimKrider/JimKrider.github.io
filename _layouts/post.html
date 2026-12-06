@@ -46,7 +46,7 @@ layout: layout
       {% if page.series_next_url %}
       <a href="{{ page.series_next_url | relative_url }}">Next: {{ page.series_next_label | default: 'Next Part' }} &rarr;</a>
       {% elsif page.series_next_note %}
-      <span class="series-pager-muted">{{ page.series_next_note }}</span>
+      <span class="series-pager-muted">{{ page.series_next_note }}{% if site.substack_url and site.substack_url != "" %} &middot; <a href="{{ site.substack_url }}" target="_blank" rel="noopener noreferrer">Subscribe on Substack</a>{% endif %}</span>
       {% endif %}
     </div>
   </nav>
@@ -62,6 +62,4 @@ layout: layout
     </ul>
   </section>
   {% endif %}
-
-  {% include substack-callout.html %}
 </article>

@@ -11,9 +11,6 @@ category_label: "Schedule K"
 track: "schedule-k"
 reading_time: "5 min read"
 description: "How a meme-coin study inside Schedule K grew into Into the Crypt, a 12-part chronological primary-source series (1982–2026)."
-primary_sources:
-  - "Schedule K Data Architecture — https://jimkrider.github.io/research/"
-  - "Primary public filings: SEC EDGAR (13F-HR, N-CEN, N-PORT, N-MFP3), Federal Register, U.S. Treasury TIC, FERC EL25-49, FBI IC3, CFPB CCDB, and Chapter 11 dockets"
 tags:
   - Schedule K
   - Crypto
@@ -31,10 +28,10 @@ Once you start pulling real records to answer that question, though, meme coins 
 
 To understand why a retail token spikes on a Tuesday afternoon, you have to trace the dollar rails feeding the trade. Tracing those rails pulls you straight out of meme-coin land and into the rest of the financial system:
 
-- **Stablecoins and U.S. Treasuries:** Retail crypto trading settles in dollar stablecoins, which means tracing Tether and Circle—and discovering that two stablecoin issuers now sit alongside foreign central banks as major buyers of short-dated U.S. Treasury bills (tracked via Treasury International Capital, or `TIC`, data).
-- **Wall Street's plumbing:** Tracking spot liquidity leads straight into SEC Electronic Data Gathering, Analysis, and Retrieval (`EDGAR`) `13F-HR` institutional holdings, `N-CEN` authorized participant rosters, `N-PORT` and `N-MFP3` fund filings, options positioning, and corporate balance-sheet treasuries operating under Financial Accounting Standards Board (`FASB`) Accounting Standards Update (`ASU`) 2023-08.
-- **Lawsuits, bankruptcies, and federal rules:** Following retail losses lands you inside Chapter 11 dockets (`FTX`, `Mt. Gox`, `Celsius`, `Genesis`), FBI Internet Crime Complaint Center (`IC3`) and Consumer Financial Protection Bureau (`CFPB` `CCDB`) logs, state Bitcoin ATM bans, Office of the Comptroller of the Currency (`OCC`) national trust bank charters, and the Federal Register.
-- **Physical power grids:** Following Bitcoin mining economics after China's 2021 ban leads straight into Electric Reliability Council of Texas (`ERCOT`) and `PJM` Interconnection queues, Federal Energy Regulatory Commission (`FERC`) nuclear co-location disputes, and public miners signing long-term AI compute leases.
+- **Stablecoins and U.S. Treasuries:** Retail crypto trading settles in dollar stablecoins, which means tracing Tether and Circle—and finding that two stablecoin issuers now sit alongside foreign central banks as major buyers of short-term U.S. Treasury bills.
+- **Wall Street's plumbing:** Tracking spot liquidity leads into institutional SEC filings, ETF creation and redemption desks, money-market funds, options hedging, and public companies holding crypto on their balance sheets under fair-value accounting rules.
+- **Lawsuits, bankruptcies, and federal rules:** Following retail losses lands you inside Chapter 11 bankruptcy dockets (FTX, Mt. Gox, Celsius, Genesis), FBI and CFPB consumer complaint logs, state Bitcoin ATM bans, national trust bank charters, and federal rulemaking notices.
+- **Physical power grids:** Following Bitcoin mining economics after China's 2021 ban leads straight into Texas and mid-Atlantic power-grid queues, federal nuclear co-location disputes, and public miners signing long-term AI data-center leases.
 
 What began as a meme-coin study inside [Schedule K](https://jimkrider.github.io/research/) turned into a full market-structure investigation spanning 1982 to 2026.
 
@@ -56,7 +53,3 @@ The series runs as twelve chronological weekly dispatches from **1982 through 20
 | **Part 10** | 2025 | Mon, Feb 8, 2027 | The federal stablecoin law, public companies putting over 1 million Bitcoin on corporate balance sheets, $111B in private crypto funds, $11.6B in M&A, and record seizures. |
 | **Part 11** | 2025–2026 | Mon, Feb 15, 2027 | Rising electricity bills, 607 GW of U.S. power-grid queues, nuclear co-location battles, public Bitcoin miners signing $128B in AI data-center leases, and machine payment rails. |
 | **Part 12** | 2026 | Mon, Feb 22, 2027 | $136.9M in midterm Super PAC spending, new national trust bank charters, state Bitcoin ATM bans, 28,000+ consumer complaints, what actually moves prices, and post-quantum upgrades. |
-
-## Where to Start
-
-Continue straight to [**Part 1 (1982–2008): Blind Signatures, the 1996 NSA Mint Audit & The Fall of Digital Gold**](https://jimkrider.github.io/2026/12/04/into-the-crypt-part-1a-origins-and-china-hash-rate-exodus/).

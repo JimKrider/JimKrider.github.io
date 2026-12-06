@@ -20,6 +20,10 @@ NUM_PILL_RE = re.compile(
     r"|(?:1[6-9]\d{2}|20\d{2})"
     r"|(?:\d{1,3}(?:,\d{3})+)"
     r"|(?:[0-9]{1,3})"
+    r"|(?:(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sept?|Oct|Nov|Dec)\.?[^`\n]{0,30}\d{4})"
+    r"|(?:Ref\.\s*\[\d+\])"
+    r"|(?:CRYPTO\s*'\d{2}|EUROCRYPT\s*'\d{2})"
+    r"|(?:DigiCash|e-gold|Mondex|EDGAR|FDIC|FinCEN|MSBs?)"
     r")$"
 )
 
@@ -181,6 +185,53 @@ def check_repo(repo_root: pathlib.Path) -> list[str]:
     if "overflow-x: auto" not in css_txt:
         violations.append("UI-10: .table-card must preserve overflow-x: auto")
 
+    # UI-11: No double footers or stacked end-of-page callout/source blocks
+    for rel_path, content_txt in [
+        ("writing.html", writing_txt),
+        ("research.html", research_txt),
+        ("_layouts/post.html", post_layout_txt),
+        ("_layouts/reference.html", ref_layout_txt),
+    ]:
+        if "substack-callout" in content_txt:
+            violations.append(f"UI-11: {rel_path} must not include substack-callout.html (.site-footer already handles Substack & RSS)")
+
+    pager_match = re.search(r"\.series-pager\s*\{([^}]*)\}", css_txt)
+    if pager_match and "border-bottom: 1px" in pager_match.group(1):
+        violations.append("UI-11: .series-pager must not set border-bottom (collides with .site-footer border-top)")
+
+    for p in sorted((repo_root / "_posts").glob("*.md")):
+        ptxt = p.read_text(encoding="utf-8", errors="ignore")
+        rel = str(p.relative_to(repo_root))
+        if "## Further Reading" in ptxt and "primary_sources:" in ptxt:
+            violations.append(f"UI-11: {rel} has both '## Further Reading' and 'primary_sources:' (duplicate bottom sources)")
+        if "## Where to Start" in ptxt and "series_next_url:" in ptxt:
+            violations.append(f"UI-11: {rel} has both '## Where to Start' and 'series_next_url:' (duplicate next-part link)")
+
+    # UI-12: No internal schema jargon or stale 200M+ count on public overview pages/posts
+    jargon_tokens = [
+        "200M+",
+        "FtM_ID",
+        "FDIC_Cert",
+        "RSSD_ID",
+        "Series_ID",
+        "Class_ID",
+        "Leontief",
+        "WALCL",
+        "MTS/DTS",
+        "Electronic Data Gathering, Analysis, and Retrieval",
+    ]
+    for p in (
+        [repo_root / "index.html", repo_root / "projects.html", repo_root / "research.html", repo_root / "archive.html", repo_root / "about.html"]
+        + sorted((repo_root / "_posts").glob("*.md"))
+    ):
+        if not p.exists():
+            continue
+        rel = str(p.relative_to(repo_root))
+        ptxt = p.read_text(encoding="utf-8", errors="ignore")
+        for tok in jargon_tokens:
+            if tok in ptxt:
+                violations.append(f"UI-12: Internal jargon or stale count '{tok}' found in {rel}")
+
     return violations
 
 
@@ -192,7 +243,7 @@ def main() -> int:
         for v in violations:
             print(" -", v)
         return 1
-    print("UI/UX AUDIT: PASS (0 violations across UI-01..UI-10)")
+    print("UI/UX AUDIT: PASS (0 violations across UI-01..UI-12)")
     return 0
 
 

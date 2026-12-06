@@ -114,5 +114,12 @@ layout: layout
     {{ content }}
   </div>
 
-  {% include substack-callout.html %}
+  <nav class="series-pager" aria-label="Dossier navigation">
+    <div class="series-pager-prev">
+      <a href="{{ page.parent_post_url | default: '/2026/12/04/into-the-crypt-part-1a-origins-and-china-hash-rate-exodus/' | relative_url }}">&larr; {{ page.parent_post_label | default: "Into the Crypt — Part 1 (1982–2008)" }}</a>
+    </div>
+    <div class="series-pager-next">
+      <a href="{{ '/writing/' | relative_url }}">All Writing &rarr;</a>
+    </div>
+  </nav>
 </div>
