@@ -23,7 +23,7 @@ description: "Schedule K is a market-wide data collection and entity-graph proje
       <strong>Schedule K</strong> is an ongoing data-engineering and research system I've been building across the corners of the market I find most interesting. Rather than treating each topic as a one-off spreadsheet, the goal has been to collect and structure a deep, reusable database where companies, funds, custodians, regulators, and physical infrastructure all link together cleanly.
     </p>
     <p>
-      Under the hood, the database indexes <strong>1.05 billion+ rows</strong> across <strong>231 datasets</strong> &mdash; spanning 441M+ rows of SEC corporate financial statements and footnotes, 215M+ rows of institutional holdings across 6,126 U.S. ETFs, 5.71M UK companies, 78M+ international banking and central-bank liquidity series, multi-decade options and short-sale data, federal contract awards, regional power grids, and tracked digital-asset wallets.
+      Under the hood, the database indexes <strong>1.65 billion+ rows</strong> across <strong>562 datasets</strong> &mdash; linking 28.44M registered companies, nonprofits, and regulated establishments across 235+ jurisdictions, 3.81M executives, insiders, and beneficial owners across 6.12M entity relationships, 441.7M rows of SEC corporate financial statements and footnotes, 215.1M rows of institutional holdings across 6,126 U.S. ETFs, 452.5M central-bank and historical macro rows, multi-decade U.S., U.K., and Japanese equity and options data, federal contract awards, regional power grids, and tracked digital-asset wallets.
     </p>
     <p>
       The essays I publish here are the surface layer of that work. Each writing series pulls from specific connected slices of the database, and the <a href="https://github.com/JimKrider/trip-sitter">open-source tools</a> I release come directly out of verifying and linking those datasets.
@@ -47,28 +47,28 @@ description: "Schedule K is a market-wide data collection and entity-graph proje
         </thead>
         <tbody>
           <tr>
-            <td><strong>Company &amp; Asset Registries</strong></td>
-            <td>Eight standardized crosswalks matching SEC company IDs, global legal-entity codes, fund share classes, CUSIP/ISIN tickers, bank charters, power-plant IDs, and 5.71M UK Companies House entities.</td>
-            <td>Resolves corporate parents, subsidiaries, fund share classes, banks, power plants, and digital-asset venues to a single clean entity record without guesswork.</td>
+            <td><strong>Company, People &amp; Asset Registries</strong></td>
+            <td>28.44M registered organizations across 235+ jurisdictions (including 22.68M U.S. federal, state, healthcare, employer, and municipal records and 5.71M UK Companies House entities), 1.51M multi-tier U.S. business crosswalk links, and 3.81M executives, insiders, and beneficial owners across 6.12M relationships.</td>
+            <td>Resolves corporate parents, local establishments, fund share classes, banks, power plants, board interlocks, and offshore or insider links to clean entity and person records.</td>
           </tr>
           <tr>
             <td><strong>SEC Filings &amp; Fund Ownership</strong></td>
-            <td>441.7M corporate financial statement and footnote rows (2009&ndash;2026), 215.1M institutional 13F and N-PORT fund holdings (1999&ndash;2026), insider filings, and 6,126 U.S. ETFs.</td>
+            <td>441.7M corporate financial statement and footnote rows (2009&ndash;2026), 215.1M institutional 13F and N-PORT fund holdings (1999&ndash;2026), insider and private-offering filings, and 6,126 U.S. ETFs.</td>
             <td>Traces fund-of-funds ownership, ETF creation and redemption flows, insider trading, and corporate balance-sheet holdings back to the underlying companies.</td>
           </tr>
           <tr>
             <td><strong>Central Banks &amp; Historical Regimes</strong></td>
-            <td>78.1M international banking and credit rows, 33.1M historical U.S. macro revisions, 22.8M G10 central-bank series, Federal Reserve liquidity and yield curves, 23 currencies, and market history back to 1789.</td>
+            <td>452.5M central-bank and historical macro rows &mdash; spanning 152.4M international banking and credit records back to 1661, 60.0M IMF balance-of-payments and monetary series, 33.1M U.S. macro revisions, 22.8M G10 central-bank series back to 1600, Federal Reserve liquidity and yield curves, 23 currencies, and academic macrohistory back to 1789.</td>
             <td>Supplies the interest-rate, dollar-liquidity, and multi-century backdrop behind ETF flows, Treasury issuance, and cross-currency moves.</td>
           </tr>
           <tr>
-            <td><strong>Derivatives, Trading Plumbing &amp; Custody</strong></td>
-            <td>43.1M SEC settlement-fail records, daily FINRA short-sale volume (2009&ndash;2026), Cboe options positioning (1990&ndash;2026), CFTC futures positioning (1986&ndash;2026), and labeled blockchain custody wallets.</td>
+            <td><strong>Derivatives, Global Equities &amp; Custody</strong></td>
+            <td>27.6M U.S. stock and ETF price rows (1962&ndash;2026), 27.2M U.K. and Japanese historical equity rows (1949&ndash;2026), SEC settlement-fail records, daily FINRA short-sale volume (2009&ndash;2026), Cboe options positioning (1990&ndash;2026), CFTC futures positioning (1986&ndash;2026), and labeled blockchain custody wallets.</td>
             <td>Links settlement fails, dealer options hedging, futures pricing, and exchange wallet movements directly to SEC-filed funds and corporate treasuries.</td>
           </tr>
           <tr>
             <td><strong>Federal Spending, Freight &amp; Power Grids</strong></td>
-            <td>U.S. Treasury spending and debt auctions (1979&ndash;2026), federal contract awards, freight and port velocity, and U.S. power-grid queues and wholesale electricity prices (ERCOT, PJM, MISO, CAISO).</td>
+            <td>U.S. Treasury spending and debt auctions (1979&ndash;2026), federal contract awards, EPA facilities, EIA power plants, motor carriers, freight and port velocity, and U.S. power-grid queues and wholesale electricity prices (ERCOT, PJM, MISO, CAISO).</td>
             <td>Connects electricity breakevens, data-center and miner grid queues, freight bottlenecks, and federal contracts back to public company filings.</td>
           </tr>
         </tbody>
